@@ -441,6 +441,7 @@ spriteTypes = {
 		texturefile = "gfx/texticons/banners/texticon_Sappaya_Sapasathan.png"
 		legacy_lazy_load = no
 	}
+	
 	#Event Header
 	spriteType = {
 		name = "GFX_free_youth_header"

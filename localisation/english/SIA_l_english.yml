@@ -1256,7 +1256,7 @@
  thai_events.105.t: "Thamanat Cleared by the Constitutional Court"
  thai_events.105.d: "The Constitutional Court has delivered a ruling allowing Thamanat Prompow to retain his parliamentary seat and his position as Deputy Minister of Agriculture and Cooperatives.Following a petition filed by more than 50 opposition lawmakers, led by Move Forward Party leader Pita Limjaroenrat, challenging Thamanat's eligibility under the constitution, which prohibits anyone convicted of serious drug offenses from holding parliamentary or cabinet office.\n\nThe legal challenge stemmed from a 2019 investigative report by The Sydney Morning Herald, which brought Australian court records back into the international spotlight. Those records detailed a 1993 arrest in Sydney, Australia, where Thamanat then using the alias Manat Bophlom was implicated in a heroin trafficking case. He was arrested by Australian police and sentenced to four years in a New South Wales prison before being deported in 1997.\n\nThe Court reasoned that a judgment issued by an Australian court did not constitute a judgment by a Thai court, and that enforcing a foreign court's ruling or order within Thailand would conflict with the principles of judicial sovereignty. Consequently, Thamanat retained his status as a Member of Parliament and government minister."
  thai_events.105.a: "And he sang as he shoved that heroin in his tucker bag..."
-
+ 
  thai_events.110.t: "Lisa releases “LALISA”"
  thai_events.110.d: ""
  thai_events.110.a: ""
@@ -1264,11 +1264,11 @@
  thai_events.165.t: "Sek Loso Sentenced to Prison Time"
  thai_events.165.d: "Following lower court rulings in 2018 and 2020, the Supreme Court sentenced famous rock star Sek Loso to two years, 12 months, and 20 days in prison without suspension, concluding a nearly eight-year legal battle. Sek is convicted of illegal firearm possession, obstructing and threatening officials on duty, and drug abuse. The Supreme Court slightly reduced his sentence while rejecting his final appeal and claims of diminished responsibility.\n\nThe sentence stemmed from a December 2017 incident in which Sek fired a gun into the air multiple times at a temple following a concert celebrating the 250th anniversary of King Taksin the Great in Nakhon Si Thammarat, prompting police to issue an arrest warrant. When officers arrived at his Bangkok residence, Sek barricaded himself inside and went live on Facebook, brandishing a loaded gun and threatening to shoot if they broke down the door. Between broadcasts, he bizarrely posted a message pleading with Prime Minister Prayut Chan-o-cha to send soldiers to protect him from what he described as "harassing police". His actions prompted the deployment of a police commando unit to subdue him. He subsequently tested positive for meth in his system."
  thai_events.165.a: ""
-
+ 
  thai_events.166.t: "Sek Loso Released from Prison on Parole"
- thai_events.166.d: "The rock star Seksan “Sek Loso” Sukphimai has been granted special parole following a royal pardon decree and released from Khao Kling Temporary Prison in Phetchaburi province after being imprisoned for over a year.\n\nSek had been serving his prison sentence since May 20, 2025. Having served just over 13 months and completed a five-month correctional rehabilitation program, he qualified for parole for good behavior. Under the conditions of his parole, Sek must wear an electronic monitoring bracelet and report to probation officers for the remaining 17 months of his sentence.\n\nHis release drew a large crowd of fans and media, and he was warmly welcomed by family members, including his wife., Sek said he had experienced prison life like an ordinary inmate, learned new things, and become more mindful. He described the ordeal as a life lesson and a turning point marking a “new beginning.” "
+ thai_events.166.d: "The rock star Seksan "Sek Loso" Sukphimai has been granted special parole following a royal pardon decree and released from Khao Kling Temporary Prison in Phetchaburi province after being imprisoned for over a year.\n\nSek had been serving his prison sentence since May 20, 2025. Having served just over 13 months and completed a five-month correctional rehabilitation program, he qualified for parole for good behavior. Under the conditions of his parole, Sek must wear an electronic monitoring bracelet and report to probation officers for the remaining 17 months of his sentence.\n\nHis release drew a large crowd of fans and media, and he was warmly welcomed by family members, including his wife., Sek said he had experienced prison life like an ordinary inmate, learned new things, and become more mindful. He described the ordeal as a life lesson and a turning point marking a "new beginning." "
  thai_events.166.a: ""
-
+ 
  thai_events.167.t: "Thai Arya Party"
  thai_events.167.d: "Recently, the Thai Arya Party (also known as the Thai Aryan or Thai Arya Movement) has attracted some attention on the internet. It is an unregistered political party that uses imagery from Donald Trump's MAGA movement and adopts the slogan "Make Thailand Great Again." On its website and Facebook page, the party's administrators have expressed admiration for Field Marshal Plaek Phibunsongkhram in various posts\n\nThe party is particularly opposed to Chinese economic influence, which it views as an attempt by China to gain control over Thailand through economic expansion and the activities of Chinese grey-market businesses.\n\nIts website has sold MAGA-style red hats bearing the slogan "Make Thailand Great Again" for 390 baht. Despite its apparent right-wing political orientation, the movement has displayed some ideological contradictions. In one Facebook post, it quoted Chit Phumisak and praised him for his anti-Chinese stance, despite him being a Maoist communist. Furthermore, many members of its Discord server and Facebook page identify as left-wing or far-left. Overall, the movement appears to lack a coherent political orientation.\n\nIt seems this so called "political party" is less of a political party and more of an online space on Discord server and Facebook group page for Thai teenagers to larp about politics."
  thai_events.167.a: "Phibun Impressed"
@@ -1751,13 +1751,25 @@
  
  SIA_parliament_total_seats_header: "§Y--- Parliamentary Breakdown ---§!"
  SIA_parliament_speaker_header: "§YSpeaker of the House of Representatives§!"
- SIA_parliament_speaker_desc: "§YThe Speaker of the House of Representatives§! presides over meetings, maintains order during debates, ensures parliamentary rules are followed, and represents in official duties. The Speaker must act impartially and plays a key role in guiding the legislative process.\n\n§YCurrent Speaker§!: [SIA_speaker_active_name]\n\n§YSpeaker Political Party§!: [SIA_speaker_active_party]"
+ SIA_parliament_speaker_desc: "§YThe Speaker of the House of Representatives§!\n\n\n\n\n[SIA_speaker_banner]\n\n\n\n\n\npresides over meetings, maintains order during debates, ensures parliamentary rules are followed, and represents in official duties. The Speaker must act impartially and plays a key role in guiding the legislative process.\n\n§YCurrent Speaker§!: [SIA_speaker_active_name]\n\n§YSpeaker Political Party§!: [SIA_speaker_active_party]"
+ 
+ SIA_parliament_speaker_banner_2.1: "£GFX_SIA_house_speaker_banner_2_1"
+ SIA_parliament_speaker_banner_2.2: "£GFX_SIA_house_speaker_banner_2_2"
+ SIA_parliament_speaker_banner_4.1: "£GFX_SIA_house_speaker_banner_4_1"
+ SIA_parliament_speaker_banner_6.1: "£GFX_SIA_house_speaker_banner_6_1"
+ SIA_parliament_speaker_banner_11.1: "£GFX_SIA_house_speaker_banner_11_1"
  
  SIA_parliament_speaker_name_2.1: "Pichet Chuamuangpan"
+ SIA_parliament_speaker_name_2.2: "Wan Muhamad Noor Matha"
  SIA_parliament_speaker_name_4.1: "Chuan Leekpai"
+ SIA_parliament_speaker_name_6.1: "Sophon Saram"
+ SIA_parliament_speaker_name_11.1: "Witthaya Kaewparadai"
  
  SIA_parliament_speaker_party_ptp: "£GFX_phua_thai §RPheu Thai Party§!"
+ SIA_parliament_speaker_party_prachachat: "£GFX_prachachat §YPrachachat Party§!"
  SIA_parliament_speaker_party_dp: "£GFX_democrat §CDemocrat Party§!"
+ SIA_parliament_speaker_party_bjt: "£GFX_bhumjaithai §1Bhumjaithai Party§!"
+ SIA_parliament_speaker_party_utn: "£GFX_united_thai_nation §PUnited Thai Nation Party§!"
  
  
  

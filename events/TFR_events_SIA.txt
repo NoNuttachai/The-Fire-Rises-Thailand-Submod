@@ -731,6 +731,7 @@ country_event = { #Prayut wins 2023 Elections
 		SIA_increase_youth_status = yes
 		add_political_power = 30
 		add_ideas = SIA_prayut_chan_o_cha_utn_hog
+		
     }
 }
 country_event = { #Prayut steps down and Pirapan takes over
@@ -1386,6 +1387,7 @@ country_event = { # Coalition Formed
 				check_variable = { SIA_government_leader = 2 }
 			}
 			country_event = thai_ptp.1
+			set_variable = { SIA_house_speaker_var = 2.1 }
 			
 		}
 		else_if = {
@@ -1394,6 +1396,7 @@ country_event = { # Coalition Formed
 				has_country_flag = SIA_2023_elections
 			}
 			country_event = thai_prayut.8
+			set_variable = { SIA_house_speaker_var = 11.1 }
 		}
 		else_if = {
 			limit = {
@@ -1401,6 +1404,7 @@ country_event = { # Coalition Formed
 				has_country_flag = SIA_2027_elections
 			}
 			country_event = thai_prayut.36
+			set_variable = { SIA_house_speaker_var = 11.1 }
 		}
 		clr_country_flag = SIA_government_coalition_formation_ongoing
 		hidden_effect = {
