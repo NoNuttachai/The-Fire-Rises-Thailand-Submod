@@ -525,6 +525,14 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/report_bangchak_oil_refinery_explosion.png"
 	}
 	spriteType = {
+		name = "GFX_report_sek_loso_sentenced_to_prison"
+		texturefile = "gfx/event_pictures/report_sek_loso_sentenced_to_prison.png"
+	}
+	spriteType = {
+		name = "GFX_report_sek_loso_released_on_parole"
+		texturefile = "gfx/event_pictures/report_sek_loso_released_on_parole.png"
+	}
+	spriteType = {
 		name = "GFX_report_upscale_emergency"
 		texturefile = "gfx/event_pictures/report_upscale_emergency.png"
 	}

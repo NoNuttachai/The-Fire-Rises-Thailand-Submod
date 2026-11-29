@@ -60,12 +60,11 @@ on_actions = {
 				country_event = { id = thai_events.86 days = 58 random_days = 15 } # March 2020 Lopburi Monkey Gang War
 				country_event = { id = thai_events.87 days = 2521 } # 26 November 2026 - Bangchak Oil Refinery Explosion
 				country_event = { id = thai_events.100 days = 1705 random_days = 20 } # Septemb 2024 Moo Deng
-				country_event = { id = thai_events.102 days = 30 random_days = 64 } # February-April 2020 A Gray Silver Lining #thai_events.167 Thai Aryan Party
-				country_event = { id = thai_events.102 days = 1827 random_days = 730 } # Randomly from 1 JAN 2025 - 1 JAN 2627 Thai Aryan Party
-				country_event = { id = thai_events.102 days = 1827 random_days = 730 } # 1 JAN 2025 - 1 JAN 2627 Thai Aryan Party
+				country_event = { id = thai_events.102 days = 30 random_days = 64 } # February-April 2020 A Gray Silver Lining
 				country_event = { id = thai_events.103 days = 273 } # September 30 2020 General Apirat Retires
 				country_event = { id = thai_events.104 days = 1734 } # September 30 2023 General Narongpan Retires
 				country_event = { id = thai_events.105 days = 490 } # May 5, 2021 - Thamanat Cleared by the Constitutional Court
+				country_event = { id = thai_events.167 days = 1827 random_days = 730 } # Randomly from 1 JAN 2025 - 1 JAN 2627 Thai Aryan Party
 				
 				#Cambodia Skeleton
 				SIA_Cherdkiat_Atthakor = {
