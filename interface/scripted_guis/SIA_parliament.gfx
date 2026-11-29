@@ -65,12 +65,56 @@ spriteTypes = {
 		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/ptp_pichet.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_2_1"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/pichet.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_speaker_2.2" #Wan Muhamad Noor Matha
+		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/ptp_wan.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_2_2"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/wan.png"
+		legacy_lazy_load = no
+	}
 	#DP Speakers
 	spriteType = {
 		name = "GFX_SIA_speaker_4.1" #Chuan Leekpai
 		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/dp_chuan.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_4_1"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/chuan.png"
+		legacy_lazy_load = no
+	}
+	#BJT Speaker
+	spriteType = {
+		name = "GFX_SIA_speaker_6.1" #Sophon Saram
+		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/bjt_sophon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_6_1"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/sophon.png"
+		legacy_lazy_load = no
+	}
+	#UTN Speaker
+	spriteType = {
+		name = "GFX_SIA_speaker_11.1" #Witthaya Kaewparadai
+		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/utn_witthaya.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_11_1"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/witthaya.png"
+		legacy_lazy_load = no
+	}
+	
+	
 	# =============================================
 	# SEAT BAR — 3-color horizontal segments
 	# Each is a 1px-wide colored block; scaled by

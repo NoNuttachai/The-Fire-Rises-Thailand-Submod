@@ -12,15 +12,30 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = SIA_speaker_banner
+	text = {
+		localization_key = "SIA_parliament_speaker_banner_[?SIA_house_speaker_var]"
+	}
+}
+defined_text = {
 	name = SIA_speaker_active_party
 	text = {
 		trigger = {
 			OR = {
 				check_variable = { SIA_house_speaker_var = 2.1 }
+				
 			}
 		}
 		localization_key = "SIA_parliament_speaker_party_ptp"
-	}                       
+	}     
+text = {
+		trigger = {
+			OR = {
+				check_variable = { SIA_house_speaker_var = 2.2 }
+			}
+		}
+		localization_key = "SIA_parliament_speaker_party_prachachat"
+	}	
 	text = {
 		trigger = {
 			OR = {
@@ -28,6 +43,22 @@ defined_text = {
 			}
 		}
 		localization_key = "SIA_parliament_speaker_party_dp"
+	}
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { SIA_house_speaker_var = 6.1 }
+			}
+		}
+		localization_key = "SIA_parliament_speaker_party_bjt"
+	}
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { SIA_house_speaker_var = 11.1 }
+			}
+		}
+		localization_key = "SIA_parliament_speaker_party_utn"
 	}
 	text = {
 		localization_key = "SIA_parliament_speaker_party_dp"
