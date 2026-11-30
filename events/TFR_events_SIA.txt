@@ -3908,7 +3908,7 @@ country_event = {
 	}
 }
 country_event = { 
-    id = thai_events.103 #September 30, 2020 - General Apirat Retires
+    id = thai_events.103 #30 September 2020 - General Apirat Retires
     title = thai_events.103.t
     desc = thai_events.103.d
 	is_triggered_only = yes
@@ -3935,7 +3935,7 @@ country_event = {
 	}
 }
 country_event = { 
-    id = thai_events.104 #September 30, 2023 - General Narongpan Retires
+    id = thai_events.104 #30 September 2023 - General Narongpan Retires
     title = thai_events.104.t
     desc = thai_events.104.d
 	is_triggered_only = yes
@@ -3962,7 +3962,7 @@ country_event = {
 	}
 }
 country_event = { 
-    id = thai_events.105 #May 5, 2021 - Thamanat Cleared by the Constitutional Court
+    id = thai_events.105 #5 May 2021 - Thamanat Cleared by the Constitutional Court
     title = thai_events.105.t
     desc = thai_events.105.d
 	is_triggered_only = yes
@@ -3973,18 +3973,31 @@ country_event = {
 	}
 }
 country_event = { 
-    id = thai_events.165 #May 20 2025 = Rockstar Sek Loso sentenced to prison
+    id = thai_events.110 #10 September 2021 - Lalisa Song
+    title = thai_events.110.t
+    desc = thai_events.110.d
+	is_triggered_only = yes
+	picture = GFX_report_lalisa
+    option = {
+        name = thai_events.110.a
+		set_temp_variable = { income_var_temp = 1 }
+		add_income = yes
+	}
+}
+country_event = { 
+    id = thai_events.165 #20 May 2025 = Rockstar Sek Loso sentenced to prison
     title = thai_events.165.t
     desc = thai_events.165.d
 	is_triggered_only = yes
 	picture = GFX_report_sek_loso_sentenced_to_prison
     option = {
         name = thai_events.165.a
+		custom_effect_tooltip = thai_events_165_tt
 		
 	}
 }
 country_event = { 
-    id = thai_events.166 #June 24, 2026 = Rockstar Sek Loso released on parole
+    id = thai_events.166 #24 June 2026 = Rockstar Sek Loso released on parole
     title = thai_events.166.t
     desc = thai_events.166.d
 	is_triggered_only = yes
