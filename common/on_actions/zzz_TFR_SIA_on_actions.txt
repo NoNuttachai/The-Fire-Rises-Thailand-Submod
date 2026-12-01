@@ -101,6 +101,18 @@ on_actions = {
 				}
 				set_variable = { oil_reserves_days = days_mission_timeout@SIA_oil_in_reserves_mission }
 			}
+			if = {
+				limit = {
+					has_country_flag = SIA_auto_minister_focus_on
+				}
+				SIA_auto_minister_tick = yes
+			}
+			if = {
+				limit = {
+					has_country_flag = SIA_auto_opposition_focus_on
+				}
+				SIA_auto_opposition_tick = yes
+			}
 		}
 	}
 	on_monthly_SIA = {

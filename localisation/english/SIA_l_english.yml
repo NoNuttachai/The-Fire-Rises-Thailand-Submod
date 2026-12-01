@@ -69,10 +69,13 @@
  SIA_future_forward_on_trial: "Future Forward on Trial"
  SIA_future_forward_on_trial_desc: "The Future Forward Party is a progressive political party founded by law professor and Marxist Piyabutr Saengkanokkul and businessman Thanathorn Juangroongruangkit. Its platform centered on amending the 2017 Constitution of Thailand and controversially abolishing the lèse-majesté law, while maintaining a hardline opposition to the government of Prime Minister General Prayut Chan-o-cha.\n\nThe party faced intense scrutiny from legal petitions seeking its dissolution, alleging that it is conspiring to overthrow Thailand's constitutional monarchy. The party also faced allegations that a major financial loan provided by Thanathorn constituted an illegal act of political influence under the Organic Act on Political Parties. The Constitutional Court will be ultimately responsible for issuing the final judgment on the cases."
  
- SIA_raise_our_three_fingers: "Raise our Three Fingers"
+ SIA_raise_our_three_fingers: "[SIA_raise_our_three_fingers_dynamic_title]"
+ SIA_raise_our_three_fingers_original: "Raise our Three Fingers"
+ SIA_raise_our_three_fingers_prayut: "§RLeftist Pests§!"
  SIA_raise_our_three_fingers_desc: "The government's decision to dissolve §Othe Future Forward Party§! opened the eyes of an entire generation of young Thais to the reality of authoritarian rule and a political system stacked against them. Unlike previous generations, they are not willing to accept things simply because "that is the way they have always been." These young people are standing up to challenge the status quo and demand real change. They will §Omove forward§! with the §Opeople§! in the pursuit of democracy. Our voices cannot be ignored, and our three fingers will be raised!."
  SIA_raise_our_three_fingers_tt: "Side with the §YGovernmental Opposition§! to §Roust§! §BPrayut Chan-o-cha§! from power."
- SIA_raise_trigger: "§YWhite Elephant Devs§! finally §Gfinished§! all possible content when siding with §BPrayut§!"
+ SIA_raise_our_three_fingers_tt_prayut: "§RLeftists, agitators, and all other annoyances that are opposed to doing what is right§!"
+ SIA_raise_trigger: "§YWhite Elephant Devs§! §Gare wholesome§!"
  
  SIA_begin_student_activism: "Begin Student Activism"
  SIA_begin_student_activism_desc: ""
@@ -80,32 +83,50 @@
  SIA_social_media_activism: "Social Media Activism"
  SIA_social_media_activism_desc: "Everyday people have harnessed the power of their phones and social media to educate, organize, and rally one another. Instead of relying on news networks controlled by the rich and powerful, we are using these tools to spread the truth, mobilize our communities, and build real nationwide solidarity faster and more passionately than ever before."
  
- SIA_ladyboys_against_dictatorship: "Ladyboys Against Dictatorship"
- SIA_ladyboys_against_dictatorship_desc: ""
+ SIA_organize_fuel_protests: "Organize Fuel Protests"
+ SIA_organize_fuel_protests_desc: ""
  
- SIA_a_leftist_united_front: "A Leftist United Front"
- SIA_a_leftist_united_front_desc: ""
+ SIA_galvanize_the_left: "Galvanize the Left"
+ SIA_galvanize_the_left_desc: ""
+ 
+ SIA_khana_ratsadon_reborn: "Khana Ratsadon Reborn"
+ SIA_khana_ratsadon_reborn_desc: ""
+ 
+ SIA_secure_international_support: "Secure International Support"
+ SIA_secure_international_support_desc: ""
 
- SIA_fight_the_arrests: "Charting Our Own Path"
+ SIA_fight_the_arrests: "Dare to Struggle, Dare to Win!"
  SIA_fight_the_arrests_desc: ""
  
- SIA_the_people_wrath: "The People's Wrath"
+ SIA_the_people_wrath: "Towards A Revolution"
  SIA_the_people_wrath_desc: "The rulling "
  SIA_the_people_wrath_tt: "§Y£GFX_orange_party_2 §OMove Forward Party§! will §Ggain an advantage§! in future elections§!"
  
- SIA_denouced_the_extremists: "Denounce the Extremists"
+ SIA_denouced_the_extremists: "Break With the Extremists"
  SIA_denouced_the_extremists_desc: ""
  SIA_denouced_the_extremists_tt: "§Y£GFX_democrat §CDemocrat Party§! and £GFX_phua_thai §RPheu Thai Party§! will §Ggain an advantage§! in future elections§!"
  
- SIA_side_with_uncle_tuu: "Side with Uncle Tuu"
+ SIA_expand_popular_support: "Expand Popular Support"
+ SIA_expand_popular_support_desc: ""
+ 
+ SIA_thailand_spring: "Thailand Spring"
+ SIA_thailand_spring_desc: ""
+ 
+ SIA_side_with_uncle_tuu: "[SIA_side_with_uncle_tuu_dynamic_title]"
+ SIA_side_with_uncle_tuu_original: "Side with Uncle Tuu"
+ SIA_side_with_uncle_tuu_protest_sided: "§RThe Tyrant Above§!"
  SIA_side_with_uncle_tuu_desc: "We will fulfill our promise, give us just a little more time,\nAnd the beautiful land will return.\nWe will act with integrity, just have trust and faith in us.\nThe land will soon be well, returning happiness to you, the people.\n\nReturning Happiness to Thailand (song)\n - Prayut Chan-o-cha"
  SIA_side_with_uncle_tuu_tt: "Side with §YPrayut§! and restore §Rlaw and order§! back to §LThailand§!."
+ SIA_side_with_uncle_tuu_tt_protest_sided: "§RYou know who they are, those standing in the way of progress and change§!"
+ SIA_sided_with_protests: "§YRaised Our Three Fingers§!"
+ SIA_sided_with_prayut: "§YSided With Uncle Tuu§!"
  
- SIA_organize_counter_protests: "Organize Counter Protests"
- SIA_organize_counter_protests_desc: ""
+ SIA_enforce_curfews: "Enforce Curfews"
+ SIA_enforce_curfews_desc: ""
  
- SIA_information_operations: "Information Operations"
- SIA_information_operations_desc: "Information Operations, often referred to by the initials "IO," are activities conducted by state agencies or organizations to influence public opinion and shape individual perceptions. As a form of psychological operations (psyops), IO can take many forms, including the dissemination of propaganda and coordinated messaging campaigns across both traditional and social media platforms."
+ SIA_declare_state_of_emergency: "Declare State of Emergency"
+ SIA_declare_state_of_emergency_desc: "Our country is being overwhelmed by COVID-19, and our economy is stagnating. People are dying and suffering every day, yet these leftist scum continue to protest and strike, even threatening His Majesty and the Royal Family. The government shall no longer tolerate such actions, and we hereby declare a state of emergency. Any anti-state movement will be dealt with accordingly."
+ 
  
  SIA_utilized_the_media: "[SIA_media_focus_dynamic]"
  SIA_utilized_the_media_desc: "[SIA_media_focus_desc_dynamic]"
@@ -118,62 +139,94 @@
  SIA_utilize_the_media: "Utilize the Media"
  SIA_utilize_the_media_desc: "Utilizing state and military broadcasters such as NBT (National Broadcasting Services of Thailand) and Channel 5 (Royal Thai Army Radio and Television) gives us a powerful reach, but we also have media allies, including Nation TV and digital news platforms such as MGR Online, Naewna, and Thai Post, who share our opposition to the Three Hooves. Together, they will help shape public opinion and make the people see that the Three Hooves pose a threat to the nation and its stability."
  
- SIA_persecute_the_agitators: "Persecute the Agitators"
- SIA_persecute_the_agitators_desc: "Our crosshairs must be focused on the agitators riling up and manipulating the youth to riot, as they threaten the very fabric of the nation. We must halt these evil acts by enforcing the law to prosecute and jail those responsible, doing whatever is necessary to stop them."
+ SIA_take_action_against_ngos: "Take Action Against NGOs"
+ SIA_take_action_against_ngos_desc: ""
  
- SIA_deal_with_the_oil_crisis: "Deal with the Oil Crisis"
- SIA_deal_with_the_oil_crisis_desc: "Our nation is feeling the full impact of the global oil crisis. Instability and conflict in Saudi Arabia have caused worldwide oil prices to surge. While the Ministry of Energy has confirmed that current reserves are sufficient to cover essential needs, supplies are dwindling, and global disruptions continue to threaten the economy. Immediate action is necessary to keep the situation from spiraling out of control."
+ SIA_organize_counter_protests: "Organize Counter Protests"
+ SIA_organize_counter_protests_desc: ""
+ 
+ SIA_secure_right_wing_support: "Secure Right-Wing Support"
+ SIA_secure_right_wing_support_desc: "We shall rally all those who are disgusted by the three hooves bastards and their poisonous leftist ideology, all those who are loyal subjects of His Majesty, and all those who desire national order and stability over childish riots and lawlessness. Not everyone may like Prayut Chan-o-cha and the government, but when they see the alternative, they will see that we are the bastion of conservatism standing to protect the nation, religion and monarchy against them."
  
  SIA_half_payment_policy: "Half Payment Policy"
  SIA_half_payment_policy_desc: "To support economic recovery, the government will introduce the Khon La Khrueng (Half-Half) program, an economic stimulus measure designed to boost consumer spending and support small businesses. Under this scheme, the government will cover 50% of eligible purchases made at participating local shops, street vendors, and small enterprises through a mobile digital wallet."
  
+ SIA_persecute_the_agitators: "Persecute the Agitators"
+ SIA_persecute_the_agitators_desc: "Our crosshairs must be focused on the agitators riling up and manipulating the youth to riot, as they threaten the very fabric of the nation. We must halt these evil acts by enforcing the law to prosecute and jail those responsible, doing whatever is necessary to stop them."
+ 
+
+
+ SIA_upscale_the_state_of_emergency: "Upscale the State of Emergency"
+ SIA_upscale_the_state_of_emergency_desc: "Our patience has run thin. These protests have become a grave threat to the nation. More and more young people are being drawn into the streets, blindly following agitators who seek to tear down our nation and plunge the country into chaos. We will not stand by and allow these agitators to paralyze the nation. The anarchists and communist bastards will be crushed, and their riots reduced to nothing. Enough is enough."
+ SIA_deploy_the_army_tt: "§g§RThese agitators and mobs are out of control!§!\n\nWith §Rriots§! across the streets, the §Yarmy§! will be sent to §Rlock up the people threatening the stability of our country§!.§!\n\n§gWhen the national spirit expires, The §OProtests§! will finally stop§!"
+ 
+ SIA_lift_the_state_of_emergency: "Lift the State of Emergency"
+ SIA_lift_the_state_of_emergency_desc: ""
+ SIA_smother_the_flames_tt: "§gWhen the national spirit expires, The §OProtests§! will finally stop§!"
+ 
+ SIA_the_fire_extinguished: "The Fire Extinguished"
+ SIA_the_fire_extinguished_desc: "Finally, everything is beginning to calm down. The economy is on the path to recovery, and the protests are no more. But still, one cannot let their guard down because our government is infested with wolves in sheep's clothing. This is only the calm before the storm, but our nation will prevail amidst the turmoil, with the army as its vanguard."
+ 
+ SIA_the_two_ministers: "The Two Ministers"
+ SIA_the_two_ministers_desc: ""
+ SIA_the_two_ministers_tt: "§RTHIS FOCUS IS VERY IMPORTANT IN SOLVING OUR ONGOING CRISIS.§!\n\n§gFocuses will be done §Gautomatically§!, though we can still §Cinfluence§! which branch should we §Gprioritize first§! in the Parliament decision category§!"
+ 
+ 
+ SIA_deal_with_the_oil_crisis: "§YDeal with the Oil Crisis§!"
+ SIA_deal_with_the_oil_crisis_desc: "Our nation is feeling the full impact of the global oil crisis. Instability and conflict in Saudi Arabia have caused worldwide oil prices to surge. While the Ministry of Energy has confirmed that current reserves are sufficient to cover essential needs, supplies are dwindling, and global disruptions continue to threaten the economy. Immediate action is necessary to keep the situation from spiraling out of control."
+ 
  SIA_tab_into_energy: "Tab into Energy"
  SIA_tab_into_energy_desc: ""
  
- SIA_secure_the_oil_industries: "Secure the Oil Industries"
- SIA_secure_the_oil_industries_desc: ""
+ SIA_increase_gulf_of_thailand_extraction: "§YIncrease Gulf Of Thailand Extraction§!"
+ SIA_increase_gulf_of_thailand_extraction_desc: ""
  
- SIA_declare_state_of_emergency: "Declare State of Emergency"
- SIA_declare_state_of_emergency_desc: "Our country is being overwhelmed by COVID-19, and our economy is stagnating. People are dying and suffering every day, yet these leftist scum continue to protest and strike, even threatening His Majesty and the Royal Family. The government shall no longer tolerate such actions, and we hereby declare a state of emergency. Any anti-state movement will be dealt with accordingly."
+ SIA_opportunities_in_africa: "§YOpportunities in Africa§!"
+ SIA_opportunities_in_africa_desc: ""
  
  SIA_thailand_petrol_diplomacy: "Thailand's Petrol Diplomacy"
  SIA_thailand_petrol_diplomacy_desc: ""
  
- SIA_secured_support_from_conservatives: "Secured Support from Conservatives"
- SIA_secured_support_from_conservatives_desc: "We shall rally all those who are disgusted by the three hooves bastards and their poisonous leftist ideology, all those who are loyal subjects of His Majesty, and all those who desire national order and stability over childish riots and lawlessness. Not everyone may like Prayut Chan-o-cha and the government, but when they see the alternative, they will see that we are the bastion of conservatism standing to protect the nation, religion and monarchy against them."
+ SIA_expand_domestic_refining_capacity: "§YExpand Domestic Refining Capacity§!"
+ SIA_expand_domestic_refining_capacity_desc: ""
  
- SIA_establish_ccsa: "Establish CCSA"
+ SIA_asean_petroleum_agreement_focus: "§YASEAN Petroleum Agreement§!"
+ SIA_asean_petroleum_agreement_focus_desc: "Thailand, as a major member of ASEAN, remains heavily dependent on imported energy, unlike Malaysia and Indonesia, which possess significant petroleum reserves and have historically been net exporters of oil and gas. With the ongoing global oil crisis. Thailand should engage fellow ASEAN members to activate emergency fuel-sharing mechanisms under the ASEAN Petroleum Security Agreement (APSA). This would help secure regional crude oil and petroleum supplies to offset potential shortages and strengthen regional energy security."
+ 
+ SIA_invest_in_clean_energy: "§YInvest in Clean Energy§!"
+ SIA_invest_in_clean_energy_desc: ""
+ 
+ SIA_energy_security_secured: "Energy Security Secured"
+ SIA_energy_security_secured_desc: ""
+ 
+ 
+ SIA_establish_ccsa: "§YEstablish CCSA§!"
  SIA_establish_ccsa_desc: "As the COVID-19 pandemic rages across the country, the government will establish the Center for COVID-19 Situation Administration, or CCSA for short, to closely monitor the outbreak and coordinate the national response. The CCSA will oversee efforts to contain the spread of COVID-19, issue public health guidelines, and coordinate measures between government agencies as the number of infections continues to rise."
  SIA_establish_ccsa_tt: "§GWe will begin the process of importing and manufacturing vaccines to vaccinate our population.§!"
- 
- SIA_deploy_the_riot_police: "Deploy the Riot Police"
- SIA_deploy_the_riot_police_desc: "Our patience has run thin. These protests have become a grave threat to the nation. More and more young people are being drawn into the streets, blindly following agitators who seek to tear down our nation and plunge the country into chaos. We will not stand by and allow these agitators to paralyze the nation. The anarchists and communist bastards will be crushed, and their riots reduced to nothing. Enough is enough."
- 
- SIA_phuket_sandbox: "Phuket Sandbox"
- SIA_phuket_sandbox_desc: "Due to the COVID-19 pandemic, our tourism sector has been hit hard by nearly non-existent tourism and the stagnation of local businesses. So, in order to revive tourism, we will launch the Phuket Sandbox Program, which will allow international visitors to enter Phuket without undergoing mandatory quarantine, provided they are fully vaccinated and meet the program's health requirements."
- 
- SIA_extend_lockdown_measures: "Extend Lockdown Measures"
- SIA_extend_lockdown_measures_desc: ""
- 
- SIA_quiet_before_down: "Quiet Before Dawn"
- SIA_quiet_before_down_desc: "Finally, everything is beginning to calm down. The economy is on the path to recovery, and the protests are no more. But still, one cannot let their guard down because our government is infested with wolves in sheep's clothing. This is only the calm before the storm, but our nation will prevail amidst the turmoil, with the army as its vanguard."
  
  SIA_covid_vaccine_drive: "Covid Vaccine Drive"
  SIA_covid_vaccine_drive_desc: "Our country needs to secure vaccines through both domestic production by Siam Bioscience and Oxford/AstraZeneca. Through local technology transfer, Thailand will become a primary regional manufacturing hub for COVID-19 vaccines, supplying millions of doses domestically and across Southeast Asia. At the same time, we must continue procuring recognized COVID-19 vaccines such as Pfizer, AstraZeneca, Sputnik, and Sinovac, so that the virus can finally be quelled."
  
- SIA_further_crackdowns: "Further Crackdowns"
- SIA_further_crackdowns_desc: ""
+ SIA_extend_lockdown_measures: "Extend Lockdown Measures"
+ SIA_extend_lockdown_measures_desc: ""
  
- SIA_smother_the_flames: "Smother the Flames"
- SIA_smother_the_flames_desc: ""
- SIA_smother_the_flames_tt: "§gWhen the national spirit expires, The §OProtests§! will finally stop§!"
+ SIA_phuket_sandbox: "Phuket Sandbox"
+ SIA_phuket_sandbox_desc: "Due to the COVID-19 pandemic, our tourism sector has been hit hard by nearly non-existent tourism and the stagnation of local businesses. So, in order to revive tourism, we will launch the Phuket Sandbox Program, which will allow international visitors to enter Phuket without undergoing mandatory quarantine, provided they are fully vaccinated and meet the program's health requirements."
  
- SIA_deploy_the_army: "Deploy the Army"
- SIA_deploy_the_army_desc: "We tried our best to reason with these protesters, but they stubbornly refused to disperse, resorting instead to burning and looting. As a last resort, we are deploying the army to end this insurrection and will do everything in our power to safeguard this nation against political turmoil."
- SIA_deploy_the_army_tt: "§g§RThese agitators and mobs are out of control!§!\n\nWith §Rriots§! across the streets, the §Yarmy§! will be sent to §Rlock up the people threatening the stability of our country§!.§!\n\n§gWhen the national spirit expires, The §OProtests§! will finally stop§!"
+ SIA_tighten_border_control_focus: "§YTighten Border Control§!"
+ SIA_tighten_border_control_focus_desc: ""
  
- SIA_the_general_down: "The General, Down"
- SIA_the_general_down_desc: ""
+ SIA_mor_chana_tracking_apps: "§YMor Chana Tracking Apps§!"
+ SIA_mor_chana_tracking_apps_desc: ""
+ 
+ SIA_ease_lockdown_measures: "Ease Lockdown Measures"
+ SIA_ease_lockdown_measures_desc: ""
+
+ SIA_purchase_vaccines: "§YPurchase Vaccines§!"
+ SIA_purchase_vaccines_desc: ""
+ 
+ SIA_domestic_vaccine_production: "§YDomestic Vaccine Production§!"
+ SIA_domestic_vaccine_production_desc: ""
  #2021 Prayut tree
  SIA_prayut_triumphant: "Prayut Triumphant"
  SIA_prayut_triumphant_desc: ""
@@ -340,6 +393,7 @@
  SIA_europe_in_flames: "Europe in Flames"
  SIA_african_adventure: "African Adventure"
  SIA_a_commitment_to_global_security: "A Commitment to Global Security"
+ SIA_a_commitment_to_global_security_desc: "The world is burning. Jesus Christ, everyone is killing each other! very bad for business! So there's this genius idea where we help nations that can align with us and they give us stuff. Oh and free military xp by sending volunteers. Good thing there's no anti war protests in this game"
  SIA_middle_eastern_troubles: "Middle Eastern Troubles"
  SIA_generic_me: "PLACEHOLDER MIDDLE EAST"
  SIA_lesson_from_our_actions: "Lessons From Our Actions"
@@ -831,6 +885,7 @@
  SIA_digitalized_government: "Digitalized Government"
  SIA_advancing_environmental_progress: "Advancing Environmental Progress"
  SIA_pollution_woes: "Pollution Woes"
+ SIA_thai_global_response_force: "Thai Global Response Force"
  ###Event###
  thai_events.1.t: "Constitutional Court's Verdict on the Future Foward Party"
  thai_events.1.d: "The Constitutional Court ruled to dissolve the Future Forward Party (FFP) and bar its executive committee members from holding office. The Court pointed out that regarding the case of Thanathorn giving a loan to the FFP, even though partial loan repayment had been made, the nature of the loan agreement was intended to provide special assistance to the FFP and did not align with normal commercial or financial practices, thus constituting a prohibited de facto benefit under the law.\n\nThe Court also stated that although the loan was not considered income, it was deemed a political receipt. Furthermore, the Court ruled to revoke the right to run for election for the executive committee members for 10 years."
@@ -1256,6 +1311,13 @@
  thai_events.105.t: "Thamanat Cleared by the Constitutional Court"
  thai_events.105.d: "The Constitutional Court has delivered a ruling allowing Thamanat Prompow to retain his parliamentary seat and his position as Deputy Minister of Agriculture and Cooperatives.Following a petition filed by more than 50 opposition lawmakers, led by Move Forward Party leader Pita Limjaroenrat, challenging Thamanat's eligibility under the constitution, which prohibits anyone convicted of serious drug offenses from holding parliamentary or cabinet office.\n\nThe legal challenge stemmed from a 2019 investigative report by The Sydney Morning Herald, which brought Australian court records back into the international spotlight. Those records detailed a 1993 arrest in Sydney, Australia, where Thamanat then using the alias Manat Bophlom was implicated in a heroin trafficking case. He was arrested by Australian police and sentenced to four years in a New South Wales prison before being deported in 1997.\n\nThe Court reasoned that a judgment issued by an Australian court did not constitute a judgment by a Thai court, and that enforcing a foreign court's ruling or order within Thailand would conflict with the principles of judicial sovereignty. Consequently, Thamanat retained his status as a Member of Parliament and government minister."
  thai_events.105.a: "And he sang as he shoved that heroin in his tucker bag..."
+ 
+ thai_events.106.t: "A Meeting of Utmost Importance"
+ thai_events.106.d: "It has become clear that the pandemic we are facing is becoming more dangerous than we thought. Now, with global oil prices shattering, the oil crisis has also hit our shores. Now the question is how do we address this crisis..."
+ thai_events.106.a: "We have to manage our resources, let's do it one at a time"
+ thai_events_106_tt_a: "§gThe ministers will §Gautomatically§! finish §C1 focus§! at a time every §Y35 days§!, we are able to change our policies in the parliament decision category§!"
+ thai_events.106.b: "This is a matter of urgency! Split up work to do both"
+ thai_events_106_tt_b: "§gThe ministers will §Gautomatically§! finish §C2 focuses§! at a time every §Y70 days§!, we are able to change our policies in the parliament decision category§!"
  
  thai_events.110.t: "Lisa releases “LALISA”"
  thai_events.110.d: "Lalisa "Lisa" Manobal the Thai K-pop star signed with the South Korean talent agency "YG entertainment" best known for her work in the girl group Blackpink has released her debut single album titled Lalisa.\n\nThe music video garnered 73.6 million views on YouTube within its first 24 hours, setting a record for the most views in a single day by a female music artist, and reached number two on the Billboard Global 200 chart. It also features Thai cultural elements reflecting Lisa's heritage, with Lisa wearing a golden Thai chada (traditional headpiece or crown) and traditional Thai attire while performing on a replica of Phanom Rung Stone Castle.\n\nAs one of Thailand's most successful music artists on the global stage, Lisa's song and music video quickly captured national attention.\nPrime Minister [SIAGetCurrentPMName] also issued a statement commending Lisa for her global success and for incorporating Thai heritage into her work. He praised her for introducing Thai culture to an international audience and strengthening Thailand's soft power."
@@ -1694,6 +1756,8 @@
  ###Tooltip###
  SIA_ban_future_tt: "§OThanathorn Juangroongruangkit§! along with §O16 party executive§! have been barred from Public office for §R10 years.§!"
  
+ SIA_focus_done_automatically: "§YThis Focus is done automatically§!"
+ SIA_coronavirus_ongoing: "§RCOVID§! is currently §ROngoing§!"
  SIA_oil_crisis_ongoing: "The §YOil Crisis§! is currently §ROngoing§!"
  SIA_prayut_cant_do_this: "£GFX_palang_pracharath §BPalang Pracharath Party§! §Yinternal dispute has been sorted out§!"
  SIA_prayut_split: "§PPrayut§! and §BPrawit§! has §Rbroken off§!"
@@ -2013,7 +2077,7 @@
  SIA_expand_medical_services: "Expand Medical Services"
  SIA_expand_medical_services_desc: ""
  
- SIA_stricten_curfews: "Stricten Curfews"
+ SIA_stricten_curfews: "Stricten Lockdown Curfews"
  SIA_stricten_curfews_desc: ""
  
  SIA_conduct_nationwide_screenings: "Conduct Nationwide Screenings"
@@ -2173,8 +2237,6 @@
  SIA_empty_oil_reserves_causes_damage_mission_tt: "§gOil in Reserves is currently present§!."
  SIA_empty_oil_reserves_causes_damage_mission_tt2: "§g§YThe Oil Crisis§! will go back to the first level.§!"
  
- SIA_activate_the_asean_petroleum_security_agreement: "Activate the ASEAN Petroleum Security Agreement"
- SIA_activate_the_asean_petroleum_security_agreement_desc: "Thailand, as a major member of ASEAN, remains heavily dependent on imported energy, unlike Malaysia and Indonesia, which possess significant petroleum reserves and have historically been net exporters of oil and gas. With the ongoing global oil crisis. Thailand should engage fellow ASEAN members to activate emergency fuel-sharing mechanisms under the ASEAN Petroleum Security Agreement (APSA). This would help secure regional crude oil and petroleum supplies to offset potential shortages and strengthen regional energy security."
  
  SIA_russian_oil_deal: "Russian Oil Deal"
  SIA_russian_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_Prayut_Putin\n\n\n\n\n\nThailand currently does not import oil from Russia due to complex logistical challenges and financial payment hurdles. However, the escalating global energy crisis and skyrocketing domestic fuel prices have pushed the government to reconsider importing Russian oil as a viable economic alternative.\n\nThe Ministry of Energy is prepared to enter talks to buy crude oil from Russia to make up for potential supply shortages."
@@ -2481,6 +2543,10 @@
  SIA_deals_with_india: "Deals With @RAJ India"
  SIA_deals_with_australia: "Deals With @AST Australia"
  SIA_deals_with_south_korea: "Deals With @KOR South Korea"
+ 
+ SIA_temporarily_expand_peacekeeping_operations: "Temporarily Expand Peacekeeping Operations"
+ SIA_an_oath_to_a_peaceful_world: "An Oath To A Peaceful World"
+ 
  
  SIA_partner_with_chinese_military_industry: "Partner With @PRC Chinese Military Industry"
  SIA_partner_with_chinese_commercial_businesses: "Partner With @PRC Chinese Commercial Businesses"

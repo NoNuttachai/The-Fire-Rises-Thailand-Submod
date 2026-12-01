@@ -33,16 +33,22 @@ focus_tree = {
 	focus = {
 		id = SIA_side_with_uncle_tuu
 		icon = GFX_goal_SIA_Another_Year_with_Prayut
-		x = -2
+		x = 3
 		y = 1
 		offset = {
-			x = 2
+			x = 3
+			trigger = {
+				has_completed_focus = SIA_raise_our_three_fingers
+			}
+		}
+		offset = {
+			x = -3
 			trigger = {
 				has_completed_focus = SIA_side_with_uncle_tuu
 			}
 		}
+		dynamic = yes
 		allow_branch = {
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
 		}
 		cost = 5
 		prerequisite = { focus = SIA_future_forward_on_trial }
@@ -58,21 +64,29 @@ focus_tree = {
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			custom_effect_tooltip = SIA_side_with_uncle_tuu_tt
-			add_power_balance_value = {
-				id = SIA_power_balance
-				value = 0.1
+			if = {
+				limit = {
+					has_completed_focus = SIA_raise_our_three_fingers
+				}
+				custom_effect_tooltip = SIA_side_with_uncle_tuu_tt_protest_sided
 			}
-			hidden_effect = {
-				focus_unlock = yes
+			else = {
+				custom_effect_tooltip = SIA_side_with_uncle_tuu_tt
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = 0.1
+				}
+				hidden_effect = {
+					focus_unlock = yes
+				}
 			}
+			set_country_flag = SIA_sided_with_prayut
 		}
 	}
-	
 	focus = {
-		id = SIA_information_operations
-		icon = GFX_goal_SIA_information_operations
-		x = 0
+		id = SIA_enforce_curfews
+		icon = GFX_goal_SIA_Crush_The_Movement
+		x = -1
 		y = 1
 		cost = 5
 		prerequisite = { focus = SIA_side_with_uncle_tuu }
@@ -82,22 +96,55 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			
+			has_active_mission = SIA_the_protests_intensify
+			has_country_flag = SIA_sided_with_prayut
 		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			add_political_power = 75
-			unlock_decision_tooltip = SIA_utilize_pegasus_against_key_agitators
-			unlock_decision_tooltip = SIA_cyber_warfare_with_the_three_hooves
-			unlock_decision_tooltip = SIA_jay_juk_khlong_sam
-			unlock_decision_tooltip = SIA_botted_engagement_on_the_rco_facebook_page
-			add_power_balance_value = {
-				id = SIA_power_balance
-				value = 0.05
+			add_command_power = 15
+			unlock_decision_tooltip = SIA_break_up_gatherings
+			unlock_decision_tooltip = SIA_expand_police_presence
+			add_days_mission_timeout = {
+				mission = SIA_the_protests_intensify
+				days = 15
 			}
 		}
 	}
+	focus = {
+		id = SIA_declare_state_of_emergency
+		icon = GFX_goal_SIA_State_of_Emergency
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = SIA_side_with_uncle_tuu }
+		relative_position_id = SIA_side_with_uncle_tuu
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_active_mission = SIA_the_protests_intensify
+			has_country_flag = SIA_sided_with_prayut
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_political_power = 100
+			add_stability = -0.15
+			add_days_mission_timeout = {
+				mission = SIA_the_pandemic_worsens_mission
+				days = 40
+			}
+			add_days_mission_timeout = {
+				mission = SIA_the_protests_intensify
+				days = 30
+			}
+			add_ideas = SIA_state_of_emergency
+			increase_police = yes
+		}
+	}
+	
 	focus = {
 		id = SIA_utilized_the_media
 		icon = {
@@ -122,13 +169,13 @@ focus_tree = {
 		relative_position_id = SIA_future_forward_on_trial
 		
 		offset = {
-			x = 2
+			x = -3
 			trigger = {
 				has_completed_focus = SIA_side_with_uncle_tuu
 			}
 		}
 		offset = {
-			x = -2
+			x = 3
 			trigger = {
 				has_completed_focus = SIA_raise_our_three_fingers
 			}
@@ -155,6 +202,10 @@ focus_tree = {
 					id = SIA_power_balance
 					value = 0.1
 				}
+				unlock_decision_tooltip = SIA_utilize_pegasus_against_key_agitators
+				unlock_decision_tooltip = SIA_cyber_warfare_with_the_three_hooves
+				unlock_decision_tooltip = SIA_jay_juk_khlong_sam
+				unlock_decision_tooltip = SIA_botted_engagement_on_the_rco_facebook_page
 			}
 			else_if = {
 				limit = {
@@ -166,15 +217,20 @@ focus_tree = {
 				effect_tooltip = {
 					custom_effect_tooltip = SIA_utilized_the_media_gov
 					custom_effect_tooltip = generic_skip_one_line_tt
+					add_power_balance_value = {
+						id = SIA_power_balance
+						value = 0.1
+					}
 					add_days_mission_timeout = {
 						mission = SIA_the_protests_intensify
 						days = 10
 					}
 					unlock_decision_tooltip = SIA_found_top_news
-					add_power_balance_value = {
-						id = SIA_power_balance
-						value = 0.1
-					}
+					
+					unlock_decision_tooltip = SIA_utilize_pegasus_against_key_agitators
+					unlock_decision_tooltip = SIA_cyber_warfare_with_the_three_hooves
+					unlock_decision_tooltip = SIA_jay_juk_khlong_sam
+					unlock_decision_tooltip = SIA_botted_engagement_on_the_rco_facebook_page
 					custom_effect_tooltip = generic_skip_one_line_tt
 					custom_effect_tooltip = SIA_utilized_the_media_pro
 					add_political_power = 99999999
@@ -184,21 +240,77 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_secured_support_from_conservatives
-		icon = GFX_goal_SIA_secure_conservative_support
-		x = 0
+		id = SIA_take_action_against_ngos
+		icon = GFX_goal_SIA_information_operations
+		x = -1
 		y = 1
 		cost = 5
-		prerequisite = { focus = SIA_information_operations }
-		prerequisite = { focus = SIA_organize_counter_protests }
-		prerequisite = { focus = SIA_utilized_the_media }
-		relative_position_id = SIA_information_operations
+		prerequisite = { focus = SIA_enforce_curfews }
+		relative_position_id = SIA_enforce_curfews
 		
 		ai_will_do = {
 			factor = 10
 		}
 		available = {
+			has_country_flag = SIA_sided_with_prayut
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_political_power = 75
+			unlock_decision_tooltip = SIA_target_ringleaders
+			add_days_mission_timeout = {
+				mission = SIA_the_protests_intensify
+				days = 25
+			}
+		}
+	}
+	focus = {
+		id = SIA_organize_counter_protests
+		icon = GFX_goal_SIA_organize_counter_protests
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = SIA_enforce_curfews }
+		prerequisite = { focus = SIA_declare_state_of_emergency }
+		relative_position_id = SIA_enforce_curfews
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_sided_with_prayut
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_war_support = 0.025
+			unlock_decision_tooltip = SIA_decision_organize_counter_protests
 			
+			add_days_mission_timeout = {
+				mission = SIA_the_protests_intensify
+				days = 20
+			}
+			add_power_balance_value = {
+				id = SIA_power_balance
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = SIA_secure_right_wing_support
+		icon = GFX_goal_SIA_secure_conservative_support
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = SIA_declare_state_of_emergency }
+		relative_position_id = SIA_declare_state_of_emergency
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_sided_with_prayut
 		}
 		available_if_capitulated = yes
 		
@@ -216,57 +328,52 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_organize_counter_protests
-		icon = GFX_goal_SIA_organize_counter_protests
-		x = -2
-		y = 1
+		id = SIA_half_payment_policy
+		icon = GFX_goal_SIA_Subsidize_Government_Business
+		x = 1 y = 1
 		cost = 5
-		prerequisite = { focus = SIA_side_with_uncle_tuu }
-		relative_position_id = SIA_side_with_uncle_tuu
+		prerequisite = { focus = SIA_take_action_against_ngos }
+		prerequisite = { focus = SIA_organize_counter_protests }
+		prerequisite = { focus = SIA_secure_right_wing_support }
+		relative_position_id = SIA_take_action_against_ngos
 		
 		ai_will_do = {
 			factor = 10
-		}
-		available = {
-			
 		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			add_war_support = 0.025
-			unlock_decision_tooltip = SIA_decision_organize_counter_protests
-			unlock_decision_tooltip = SIA_target_ringleaders
-			add_days_mission_timeout = {
-				mission = SIA_the_protests_intensify
-				days = 20
+			set_temp_variable = {
+				var = debt_var_temp
+				value = 1.437
+			}
+			add_debt = yes
+			add_timed_idea = {
+				idea = SIA_half_payment_policy_idea
+				days = 160
 			}
 			add_power_balance_value = {
 				id = SIA_power_balance
-				value = 0.05
+				value = 0.15
 			}
 		}
 	}
-	
 	focus = {
-		id = SIA_deploy_the_riot_police
-		icon = GFX_goal_SIA_deploy_the_riot_police
-		x = -1
+		id = SIA_persecute_the_agitators
+		icon = GFX_goal_SIA_Court_System
+		x = 1
 		y = 1
 		cost = 5
-		prerequisite = { focus = SIA_secured_support_from_conservatives }
-		relative_position_id = SIA_secured_support_from_conservatives
+		prerequisite = { focus = SIA_take_action_against_ngos }
+		prerequisite = { focus = SIA_organize_counter_protests }
+		prerequisite = { focus = SIA_secure_right_wing_support }
+		relative_position_id = SIA_organize_counter_protests
 		
-		offset = {
-			x = 1
-			trigger = {
-				has_completed_focus = SIA_side_with_uncle_tuu
-			}
-		}
 		ai_will_do = {
 			factor = 10
 		}
 		available = {
-			
+			has_country_flag = SIA_sided_with_prayut
 		}
 		available_if_capitulated = yes
 		
@@ -290,51 +397,21 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_smother_the_flames
-		icon = GFX_goal_SIA_Extinguish_the_Flames
+		id = SIA_upscale_the_state_of_emergency
+		icon = GFX_goal_SIA_deploy_the_riot_police
 		x = -1
 		y = 1
 		cost = 7
-		prerequisite = { focus = SIA_deploy_the_riot_police }
-		mutually_exclusive = { focus = SIA_deploy_the_army }
-		relative_position_id = SIA_deploy_the_riot_police
-		
-		ai_will_do = {
-			factor = 10
-		}
-		available = {
-			OR = {
-				has_idea = SIA_active_protests_1
-				has_idea = SIA_active_protests_2
-			}
-		}
-		available_if_capitulated = yes
-		
-		completion_reward = {
-			custom_effect_tooltip = SIA_smother_the_flames_tt
-			add_timed_idea = {
-				idea = SIA_dispersing_the_protests
-				days = 100
-			}
-			
-			
-		}
-	}
-	focus = {
-		id = SIA_deploy_the_army
-		icon = GFX_goal_SIA_Crush_The_Movement
-		x = 1
-		y = 1
-		cost = 7
-		prerequisite = { focus = SIA_deploy_the_riot_police }
-		mutually_exclusive = { focus = SIA_smother_the_flames }		
-		relative_position_id = SIA_deploy_the_riot_police
+		prerequisite = { focus = SIA_half_payment_policy }
+		mutually_exclusive = { focus = SIA_lift_the_state_of_emergency }		
+		relative_position_id = SIA_half_payment_policy
 		
 		ai_will_do = {
 			factor = 10
 		}
 		available = {
 			has_idea = SIA_active_protests_3
+			has_country_flag = SIA_sided_with_prayut
 		}
 		available_if_capitulated = yes
 		
@@ -357,23 +434,57 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_quiet_before_down
+		id = SIA_lift_the_state_of_emergency
 		icon = GFX_goal_SIA_quietbefore_dawn
 		x = 1
 		y = 1
 		cost = 7
-		prerequisite = { focus = SIA_smother_the_flames focus = SIA_deploy_the_army }
-		relative_position_id = SIA_smother_the_flames
+		prerequisite = { focus = SIA_persecute_the_agitators }
+		relative_position_id = SIA_persecute_the_agitators
+		mutually_exclusive = { focus = SIA_upscale_the_state_of_emergency }
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			OR = {
+				has_idea = SIA_active_protests_1
+				has_idea = SIA_active_protests_2
+			}
+			has_country_flag = SIA_sided_with_prayut
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			custom_effect_tooltip = SIA_smother_the_flames_tt
+			add_timed_idea = {
+				idea = SIA_dispersing_the_protests
+				days = 100
+			}
+		}
+	}
+	focus = {
+		id = SIA_the_fire_extinguished
+		icon = GFX_goal_SIA_Extinguish_the_Flames
+		x = 0
+		y = 3
+		cost = 7
+		prerequisite = { focus = SIA_upscale_the_state_of_emergency focus = SIA_lift_the_state_of_emergency }
+		relative_position_id = SIA_organize_counter_protests
 		
 		ai_will_do = {
 			factor = 10
 		}
 		available = {
-			
+			OR = {
+				has_idea = SIA_active_protests_1
+				has_idea = SIA_active_protests_2
+			}
+			has_country_flag = SIA_sided_with_prayut
 		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
+			
 			add_stability = 0.075
 			add_political_power = 50
 			set_temp_variable = {
@@ -381,7 +492,7 @@ focus_tree = {
 				value = 60
 			}
 			add_income = yes
-			1495 = {
+			1504 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = office_park
@@ -389,112 +500,147 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			
 		}
 	}
 	# Right Side - Protests
 	focus = {
 		id = SIA_raise_our_three_fingers
 		icon = GFX_goal_SIA_Another_Year_with_Prayut
-		x = 2 y = 1
+		x = -3 y = 1
 		cost = 5
 		prerequisite = { focus = SIA_future_forward_on_trial }
 		mutually_exclusive = { focus = SIA_side_with_uncle_tuu }
 		relative_position_id = SIA_future_forward_on_trial
 		offset = {
-			x = -2
+			x = -3
+			trigger = {
+				has_completed_focus = SIA_side_with_uncle_tuu
+			}
+		}
+		offset = {
+			x = 3
 			trigger = {
 				has_completed_focus = SIA_raise_our_three_fingers
 			}
 		}
+		dynamic = yes
 		ai_will_do = { factor = 10 }
 		available = {
 			#is_completed_by_event = yes
 			has_country_flag = SIA_raise_trigger
 		}
-		allow_branch = {
-			NOT = { has_completed_focus = SIA_side_with_uncle_tuu }
-		}
+		
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			custom_effect_tooltip = SIA_three_fingers_texticon
-			custom_effect_tooltip = SIA_raise_our_three_fingers_tt
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-			country_event = thai_events.4
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			add_power_balance_value = {
-				id = SIA_power_balance
-				value = -0.05
-			}
-			hidden_effect = {
-				increase_poverty = yes
-				SIA_increase_economic_engine = yes
-				remove_ideas = {
-					SIA_covid_idea
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
 				}
-				clr_country_flag = SIA_coronavirus_ongoing
-				focus_unlock = yes
+				custom_effect_tooltip = SIA_raise_our_three_fingers_tt_prayut
 			}
+			else = {
+				custom_effect_tooltip = SIA_three_fingers_texticon
+				custom_effect_tooltip = SIA_raise_our_three_fingers_tt
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+				country_event = thai_events.4
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.05
+				}
+				hidden_effect = {
+					increase_poverty = yes
+					SIA_increase_economic_engine = yes
+					remove_ideas = {
+						SIA_covid_idea
+					}
+					clr_country_flag = SIA_coronavirus_ongoing
+					focus_unlock = yes
+				}
+			}
+			set_country_flag = SIA_sided_with_protests
 		}
 	}
 	focus = {
-		id = SIA_begin_student_activism
-		icon = GFX_goal_SIA_begin_student_activism
-		x = 0 y = 1
-		cost = 6
-		prerequisite = { focus = SIA_raise_our_three_fingers }
-		relative_position_id = SIA_raise_our_three_fingers
-		
-		ai_will_do = {
-			factor = 10
-		}
-		available_if_capitulated = yes
-		
-		completion_reward = {
-			set_variable = { SIA_protests_days = 100 }
-			activate_mission = SIA_the_protests_intensify
-			add_political_power = 25
-			add_power_balance_value = {
-				id = SIA_power_balance
-				value = -0.1
-			}
-			custom_effect_tooltip = generic_skip_one_line_tt
-			unlock_decision_tooltip = SIA_launch_rallies
-			unlock_decision_tooltip = SIA_organize_protests
-		}
-	}       
-	focus = {
-		id = SIA_ladyboys_against_dictatorship
+		id = SIA_organize_fuel_protests
 		icon = GFX_goal_SIA_ally_with_workers_union
-		x = 2
+		x = -1
 		y = 1
 		cost = 6
 		prerequisite = { focus = SIA_raise_our_three_fingers }
 		relative_position_id = SIA_raise_our_three_fingers
 		
 		ai_will_do = { factor = 1 }
+		available = {
+			has_country_flag = SIA_sided_with_protests
+		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
 			
 		}
 	}
-	focus = {                         
-		id = SIA_a_leftist_united_front
-		icon = GFX_goal_SIA_a_leftist_united_front
-		x = 0 y = 1
+	focus = {
+		id = SIA_begin_student_activism
+		icon = GFX_goal_SIA_begin_student_activism
+		x = 1 y = 1
 		cost = 6
-		prerequisite = { focus = SIA_utilized_the_media }
-		prerequisite = { focus = SIA_begin_student_activism }
-		prerequisite = { focus = SIA_ladyboys_against_dictatorship }
-		relative_position_id = SIA_begin_student_activism
+		prerequisite = { focus = SIA_raise_our_three_fingers }
+		relative_position_id = SIA_raise_our_three_fingers
 		
 		ai_will_do = {
 			factor = 10
 		}
-
+		available = {
+			has_country_flag = SIA_sided_with_protests
+			
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+				}
+				add_political_power = -30
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.075
+				}
+			}
+			else = {
+				set_variable = { SIA_protests_days = 100 }
+				activate_mission = SIA_the_protests_intensify
+				add_political_power = 25
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.1
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				unlock_decision_tooltip = SIA_launch_rallies
+				unlock_decision_tooltip = SIA_organize_protests
+			}
+			
+		}
+	}    
+	focus = {                         
+		id = SIA_galvanize_the_left
+		icon = GFX_goal_SIA_a_leftist_united_front
+		x = -1 y = 1
+		cost = 6
+		prerequisite = { focus = SIA_organize_fuel_protests }
+		relative_position_id = SIA_organize_fuel_protests
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_sided_with_protests
+		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
@@ -509,6 +655,44 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			unlock_decision_tooltip = SIA_radicalize_the_movement
 		}
+	}	
+	focus = {
+		id = SIA_khana_ratsadon_reborn
+		icon = GFX_goal_SIA_khana_ratsadon_reborn
+		x = 1
+		y = 1
+		cost = 6
+		prerequisite = { focus = SIA_organize_fuel_protests }
+		prerequisite = { focus = SIA_begin_student_activism }
+		relative_position_id = SIA_organize_fuel_protests
+		
+		ai_will_do = { factor = 1 }
+		available_if_capitulated = yes
+		available = {
+			has_country_flag = SIA_sided_with_protests
+		}
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_secure_international_support
+		icon = GFX_goal_SIA_ally_with_workers_union
+		x = 1
+		y = 1
+		cost = 6
+		prerequisite = { focus = SIA_begin_student_activism }
+		relative_position_id = SIA_begin_student_activism
+		
+		ai_will_do = { factor = 1 }
+		available_if_capitulated = yes
+		available = {
+			has_country_flag = SIA_sided_with_protests
+		}
+		completion_reward = {
+			
+		}
 	}
 	focus = {
 		id = SIA_fight_the_arrests
@@ -516,20 +700,20 @@ focus_tree = {
 		x = 1
 		y = 1
 		cost = 6
-		prerequisite = { focus = SIA_a_leftist_united_front }
+		prerequisite = { focus = SIA_galvanize_the_left }
+		prerequisite = { focus = SIA_khana_ratsadon_reborn }
+		prerequisite = { focus = SIA_secure_international_support }
+		mutually_exclusive = { focus = SIA_denouced_the_extremists }
+		relative_position_id = SIA_galvanize_the_left
 		
-		relative_position_id = SIA_a_leftist_united_front
-		offset = {
-			x = -1
-			trigger = {
-				has_completed_focus = SIA_raise_our_three_fingers
-			}
-		}
 		ai_will_do = {
 			factor = 10
 		}
 		available = {
-			
+			has_country_flag = SIA_sided_with_protests
+		}
+		allow_branch = {
+			NOT = { has_completed_focus = SIA_side_with_uncle_tuu }
 		}
 		available_if_capitulated = yes
 		
@@ -540,14 +724,16 @@ focus_tree = {
 	focus = {
 		id = SIA_the_people_wrath
 		icon = GFX_goal_SIA_make_them_face_our_wrath
-		x = 1 y = 1
+		x = -1 y = 1
 		cost = 6
 		prerequisite = { focus = SIA_fight_the_arrests }
-		mutually_exclusive = { focus = SIA_denouced_the_extremists }
 		relative_position_id = SIA_fight_the_arrests
 		
 		ai_will_do = {
 			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_sided_with_protests
 		}
 		available_if_capitulated = yes
 		
@@ -569,12 +755,19 @@ focus_tree = {
 		icon = GFX_goal_SIA_Another_Year_with_Prayut
 		x = -1 y = 1
 		cost = 6
-		prerequisite = { focus = SIA_fight_the_arrests }
-		mutually_exclusive = { focus = SIA_the_people_wrath }
-		relative_position_id = SIA_fight_the_arrests
-		
+		prerequisite = { focus = SIA_galvanize_the_left }
+		prerequisite = { focus = SIA_khana_ratsadon_reborn }
+		prerequisite = { focus = SIA_secure_international_support }
+		relative_position_id = SIA_secure_international_support
+		mutually_exclusive = { focus = SIA_fight_the_arrests }
 		ai_will_do = {
 			factor = 10
+		}
+		allow_branch = {
+			NOT = { has_completed_focus = SIA_side_with_uncle_tuu }
+		}
+		available = {
+			has_country_flag = SIA_sided_with_protests
 		}
 		available_if_capitulated = yes
 		
@@ -597,15 +790,18 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_the_general_down
+		id = SIA_expand_popular_support
 		icon = GFX_goal_SIA_Another_Year_with_Prayut
 		x = 1 y = 1
 		cost = 6
-		prerequisite = { focus = SIA_denouced_the_extremists focus = SIA_the_people_wrath }
+		prerequisite = { focus = SIA_denouced_the_extremists }
 		relative_position_id = SIA_denouced_the_extremists
 		
 		ai_will_do = {
 			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_sided_with_protests
 		}
 		available_if_capitulated = yes
 		
@@ -614,28 +810,560 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_establish_ccsa
-		icon = GFX_goal_SIA_CCSA
-		x = -5
-		y = 1
-		cost = 5
-		prerequisite = { focus = SIA_future_forward_on_trial }
-		relative_position_id = SIA_future_forward_on_trial
+		id = SIA_thailand_spring
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0 y = 3
+		cost = 6
+		prerequisite = { focus = SIA_the_people_wrath focus = SIA_expand_popular_support }
+		relative_position_id = SIA_khana_ratsadon_reborn
 		
-		offset = {
-			x = 2
-			trigger = {
-				OR = {
-					has_completed_focus = SIA_side_with_uncle_tuu
-					has_completed_focus = SIA_raise_our_three_fingers
-				}
-			}
-		}
 		ai_will_do = {
 			factor = 10
 		}
 		available = {
+			has_country_flag = SIA_sided_with_protests
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
 			
+		}
+	}
+	
+	
+	
+	
+	
+	
+	#AUTO SLOP
+	focus = {
+		id = SIA_the_two_ministers
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 23 y = 0
+		cost = 6
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_coronavirus_ongoing
+			has_country_flag = SIA_oil_crisis_ongoing
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			custom_effect_tooltip = SIA_the_two_ministers_tt
+			country_event = thai_events.106
+			add_political_power = 25
+			add_stability = 0.03
+			
+		}
+	}
+	
+	# LEFT SIDE - Oil Criss
+	focus = {
+		id = SIA_deal_with_the_oil_crisis
+		icon = GFX_goal_SIA_Oil_Crisis
+		x = -3
+		y = 1
+		cost = 10
+		prerequisite = { focus = SIA_the_two_ministers }
+		relative_position_id = SIA_the_two_ministers
+	
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_political_power = 100
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 35
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 35 }
+			set_country_flag = SIA_deal_with_the_oil_crisis
+			unlock_decision_tooltip = SIA_enact_oil_rationing_measures
+			
+			
+		}
+	}
+	focus = {
+		id = SIA_thailand_petrol_diplomacy
+		icon = GFX_goal_SIA_Thailand_Oil_Diplomacy
+		x = -2
+		y = 1
+		cost = 5
+		prerequisite = { focus = SIA_deal_with_the_oil_crisis }
+		mutually_exclusive = { focus = SIA_tab_into_energy }
+		relative_position_id = SIA_deal_with_the_oil_crisis
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_oil_crisis_ongoing
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			set_country_flag = SIA_oil_diplomacy
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 25
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 25 }
+			unlock_decision_tooltip = SIA_russian_oil_deal
+			unlock_decision_tooltip = SIA_increase_american_oil_imports
+			unlock_decision_tooltip = SIA_oil_cooperation_with_singapore
+		}
+	}
+	focus = {
+		id = SIA_opportunities_in_africa
+		icon = GFX_goal_SIA_Foreign_Oil_Deal
+		x = 1 y = 1
+		cost = 10
+		prerequisite = { focus = SIA_thailand_petrol_diplomacy }
+		relative_position_id = SIA_thailand_petrol_diplomacy
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 30
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 30 }
+			unlock_decision_tooltip = SIA_african_oil_deal
+		}
+	}
+	focus = {
+		id = SIA_tab_into_energy
+		icon = GFX_goal_SIA_Subsidize_Government_Business
+		x = 2 y = 1
+		cost = 5
+		prerequisite = { focus = SIA_deal_with_the_oil_crisis }
+		mutually_exclusive = { focus = SIA_thailand_petrol_diplomacy }
+		relative_position_id = SIA_deal_with_the_oil_crisis
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			has_country_flag = SIA_oil_crisis_ongoing
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_stability = 0.05
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 75
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 75 }
+			set_temp_variable = {
+				var = debt_var_temp
+				value = 41.512
+			}
+			add_debt = yes
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = power_plant
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = power_plant
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SIA_increase_gulf_of_thailand_extraction
+		icon = GFX_goal_SIA_Foreign_Oil_Deal
+		x = -1 y = 1
+		cost = 10
+		prerequisite = { focus = SIA_tab_into_energy }
+		relative_position_id = SIA_tab_into_energy
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			set_temp_variable = {
+				var = debt_var_temp
+				value = 12.235
+			}
+			add_debt = yes
+			1504 = {
+				add_resource = {
+					type = oil
+					amount = 28
+				}
+			}
+			1505 = {
+				add_resource = {
+					type = oil
+					amount = 26
+				}
+			}
+			
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 75
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 75 }
+			
+		}
+	}
+	focus = {
+		id = SIA_expand_domestic_refining_capacity
+		icon = GFX_goal_SIA_Foreign_Oil_Deal
+		x = -1 y = 1
+		cost = 10
+		prerequisite = { focus = SIA_opportunities_in_africa }
+		relative_position_id = SIA_opportunities_in_africa
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			set_temp_variable = {
+				var = debt_var_temp
+				value = 26.521
+			}
+			add_debt = yes
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 65
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 65 }
+			unlock_decision_tooltip = SIA_expand_fuel_storage_facilities
+			unlock_decision_tooltip = SIA_increase_domestic_refining_capacity
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SIA_asean_petroleum_agreement_focus
+		icon = GFX_goal_SIA_Foreign_Oil_Deal
+		x = 1 y = 1
+		cost = 10
+		prerequisite = { focus = SIA_opportunities_in_africa focus = SIA_increase_gulf_of_thailand_extraction }
+		relative_position_id = SIA_opportunities_in_africa
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 50
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 50 }
+			add_opinion_modifier = {
+				target = INS
+				modifier = SIA_asean_petroleum_agreement
+			}
+			add_opinion_modifier = {
+				target = MAL
+				modifier = SIA_asean_petroleum_agreement
+			}
+			INS = {
+				add_opinion_modifier = {
+					target = SIA
+					modifier = SIA_asean_petroleum_agreement
+				}
+			}
+			MAL = {
+				add_opinion_modifier = {
+					target = SIA
+					modifier = SIA_asean_petroleum_agreement
+				}
+			}
+		}
+	}
+	focus = {
+		id = SIA_invest_in_clean_energy
+		icon = GFX_goal_SIA_Foreign_Oil_Deal
+		x = 1 y = 1
+		cost = 10
+		prerequisite = { focus = SIA_increase_gulf_of_thailand_extraction }
+		relative_position_id = SIA_increase_gulf_of_thailand_extraction
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			unlock_decision_tooltip = SIA_synthetic_gas_initiative
+			unlock_decision_tooltip = SIA_subsidize_solar_energy
+			unlock_decision_tooltip = SIA_accelerate_biofuel_integration
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 50
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 50 }
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = energy_farm
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = energy_farm
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SIA_energy_security_secured
+		icon = GFX_goal_SIA_Foreign_Oil_Deal
+		x = 0 y = 1
+		cost = 10
+		prerequisite = { focus = SIA_asean_petroleum_agreement_focus }
+		prerequisite = { focus = SIA_expand_domestic_refining_capacity focus = SIA_invest_in_clean_energy }
+		relative_position_id = SIA_asean_petroleum_agreement_focus
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_stability = 0.075
+			add_political_power = 100
+			add_days_mission_timeout = {
+				mission = SIA_oil_in_reserves_mission
+				days = 75
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_active_mission = SIA_oil_in_reserves_mission
+					}
+				}
+				activate_mission = SIA_oil_in_reserves_mission
+			}
+			add_to_variable = { SIA_total_oil_stockpiled_days = 75 }
+		}
+	}
+	#RIGHT SIDE - COVID
+	focus = {
+		id = SIA_establish_ccsa
+		icon = GFX_goal_SIA_CCSA
+		x = 3
+		y = 1
+		cost = 10
+		prerequisite = { focus = SIA_the_two_ministers }
+		relative_position_id = SIA_the_two_ministers
+		allow_branch = {
+			
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
 		}
 		available_if_capitulated = yes
 		
@@ -647,17 +1375,16 @@ focus_tree = {
 			activate_mission = SIA_securing_vaccine_supply
 			custom_effect_tooltip = SIA_establish_ccsa_tt
 			unlock_decision_tooltip = SIA_mask_distribution
-			unlock_decision_tooltip = SIA_tighten_border_control
 			unlock_decision_tooltip = SIA_expand_medical_services
-			unlock_decision_tooltip = SIA_conduct_nationwide_screenings
+			
 		}
 	}
 	focus = {
-		id = SIA_declare_state_of_emergency
-		icon = GFX_goal_SIA_State_of_Emergency
-		x = -1
+		id = SIA_tighten_border_control_focus
+		icon = GFX_goal_SIA_Vaccination
+		x = -2
 		y = 1
-		cost = 5
+		cost = 10
 		prerequisite = { focus = SIA_establish_ccsa }
 		relative_position_id = SIA_establish_ccsa
 		
@@ -665,34 +1392,79 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_active_mission = SIA_the_protests_intensify
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
 		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			add_political_power = 100
-			add_stability = -0.15
-			add_command_power = 10
-			add_days_mission_timeout = {
-				mission = SIA_the_pandemic_worsens_mission
-				days = 40
-			}
-			add_days_mission_timeout = {
-				mission = SIA_the_protests_intensify
-				days = 30
-			}
-			add_ideas = SIA_state_of_emergency
-			increase_police = yes
+			unlock_decision_tooltip = SIA_tighten_border_control
+			unlock_decision_tooltip = SIA_stricten_curfews
 		}
 	}
 	focus = {
-		id = SIA_covid_vaccine_drive
-		icon = GFX_goal_SIA_Vaccination
+		id = SIA_extend_lockdown_measures
+		icon = GFX_goal_SIA_Public_Gathering
 		x = 1
 		y = 1
 		cost = 5
-		prerequisite = { focus = SIA_declare_state_of_emergency }
-		relative_position_id = SIA_declare_state_of_emergency
+		prerequisite = { focus = SIA_tighten_border_control_focus }
+		mutually_exclusive = { focus = SIA_ease_lockdown_measures }
+		relative_position_id = SIA_tighten_border_control_focus
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			add_political_power = 25
+			add_days_mission_timeout = {
+				mission = SIA_the_pandemic_worsens_mission
+				days = 30
+			}
+			unlock_decision_tooltip = SIA_enforce_lockdowns
+			
+		}
+	}
+	focus = {
+		id = SIA_mor_chana_tracking_apps
+		icon = GFX_goal_SIA_Vaccination
+		x = 2
+		y = 1
+		cost = 10
+		prerequisite = { focus = SIA_establish_ccsa }
+		relative_position_id = SIA_establish_ccsa
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			unlock_decision_tooltip = SIA_conduct_nationwide_screenings
+		}
+	}
+	focus = {
+		id = SIA_ease_lockdown_measures
+		icon = GFX_goal_SIA_Vaccination
+		x = -1
+		y = 1
+		cost = 5
+		prerequisite = { focus = SIA_mor_chana_tracking_apps }
+		mutually_exclusive = { focus = SIA_extend_lockdown_measures }
+		relative_position_id = SIA_mor_chana_tracking_apps
 		
 		ai_will_do = {
 			factor = 10
@@ -701,53 +1473,50 @@ focus_tree = {
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			add_stability = 0.05
-			set_temp_variable = {
-				var = debt_var_temp
-				value = 2.500
+			add_political_power = 75
+			set_temp_variable = { income_var_temp = 25 }
+			add_income = yes
+			add_days_mission_timeout = {
+				mission = SIA_the_pandemic_worsens_mission
+				days = -30
 			}
-			add_debt = yes
-			if = {
-				limit = {
-					has_active_mission = SIA_nationwide_vaccinations
-				}
-				add_days_mission_timeout = {
-					mission = SIA_nationwide_vaccinations
-					days = -25
-				}
+		}
+	}
+	
+	focus = {
+		id = SIA_purchase_vaccines
+		icon = GFX_goal_SIA_Vaccination
+		x = -1
+		y = 1
+		cost = 10
+		prerequisite = { focus = SIA_extend_lockdown_measures focus = SIA_ease_lockdown_measures }
+		relative_position_id = SIA_extend_lockdown_measures
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
 			}
-			else = {
-				add_days_mission_timeout = {
-					mission = SIA_securing_vaccine_supply
-					days = -30
-				}
-			}
-			
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
 			unlock_decision_tooltip = SIA_import_sinovac_vaccines
 			unlock_decision_tooltip = SIA_import_sputnik_vaccines
-			unlock_decision_tooltip = SIA_astrazeneca_and_siam_bioscience
-			unlock_decision_tooltip = SIA_expand_vaccination_centers
 		}
 	}
 	focus = {
 		id = SIA_phuket_sandbox
 		icon = GFX_goal_SIA_ReOpenTourism
-		x = -2
+		x = 1
 		y = 1
 		cost = 5
-		prerequisite = { focus = SIA_covid_vaccine_drive }
-		mutually_exclusive = { focus = SIA_extend_lockdown_measures }
-		relative_position_id = SIA_covid_vaccine_drive
+		prerequisite = { focus = SIA_extend_lockdown_measures focus = SIA_ease_lockdown_measures }
+		relative_position_id = SIA_extend_lockdown_measures
 		
-		offset = {
-			x = 1
-			trigger = {
-				OR = {
-					has_completed_focus = SIA_side_with_uncle_tuu
-					has_completed_focus = SIA_raise_our_three_fingers
-				}
-			}
-		}
 		ai_will_do = {
 			factor = 10
 		}
@@ -785,284 +1554,70 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = SIA_extend_lockdown_measures
-		icon = GFX_goal_SIA_Public_Gathering
+		id = SIA_domestic_vaccine_production
+		icon = GFX_goal_SIA_Vaccination
+		x = 1
+		y = 1
+		cost = 10
+		prerequisite = { focus = SIA_extend_lockdown_measures focus = SIA_ease_lockdown_measures }
+		relative_position_id = SIA_ease_lockdown_measures
+		
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				always = no
+				tooltip = SIA_focus_done_automatically
+			}
+		}
+		available_if_capitulated = yes
+		
+		completion_reward = {
+			unlock_decision_tooltip = SIA_astrazeneca_and_siam_bioscience
+			unlock_decision_tooltip = SIA_expand_vaccination_centers
+		}
+	}
+	focus = {
+		id = SIA_covid_vaccine_drive
+		icon = GFX_goal_SIA_Vaccination
 		x = 0
 		y = 1
 		cost = 5
-		prerequisite = { focus = SIA_covid_vaccine_drive }
-		mutually_exclusive = { focus = SIA_phuket_sandbox }
-		relative_position_id = SIA_covid_vaccine_drive
-		
-		offset = {
-			x = 1
-			trigger = {
-				OR = {
-					has_completed_focus = SIA_side_with_uncle_tuu
-					has_completed_focus = SIA_raise_our_three_fingers
-				}
-			}
-		}
-		ai_will_do = {
-			factor = 10
-		}
-		available = {
-			
-		}
-		available_if_capitulated = yes
-		
-		completion_reward = {
-			add_political_power = 25
-			add_days_mission_timeout = {
-				mission = SIA_the_pandemic_worsens_mission
-				days = 30
-			}
-			unlock_decision_tooltip = SIA_enforce_lockdowns
-			unlock_decision_tooltip = SIA_stricten_curfews
-		}
-	}
-	# RIGHT SIDE - Oil Criss
-	focus = {
-		id = SIA_deal_with_the_oil_crisis
-		icon = GFX_goal_SIA_Oil_Crisis
-		x = 5
-		y = 1
-		cost = 5
-		prerequisite = { focus = SIA_future_forward_on_trial }
-		relative_position_id = SIA_future_forward_on_trial
-		
-		offset = {
-			x = -2
-			trigger = {
-				OR = {
-					has_completed_focus = SIA_side_with_uncle_tuu
-					has_completed_focus = SIA_raise_our_three_fingers
-				}
-			}
-		}
-		ai_will_do = {
-			factor = 10
-		}
-		available = {
-			has_country_flag = SIA_oil_crisis_ongoing
-		}
-		available_if_capitulated = yes
-		
-		completion_reward = {
-			add_political_power = 100
-			if = {
-				limit = {
-					NOT = {
-						has_active_mission = SIA_oil_in_reserves_mission
-					}
-				}
-				activate_mission = SIA_oil_in_reserves_mission
-			}
-			add_days_mission_timeout = {
-				mission = SIA_oil_in_reserves_mission
-				days = 35
-			}
-			add_to_variable = { SIA_total_oil_stockpiled_days = 35 }
-			set_country_flag = SIA_deal_with_the_oil_crisis
-			unlock_decision_tooltip = SIA_enact_oil_rationing_measures
-			unlock_decision_tooltip = SIA_expand_fuel_storage_facilities
-			unlock_decision_tooltip = SIA_increase_domestic_refining_capacity
-			unlock_decision_tooltip = SIA_synthetic_gas_initiative
-			unlock_decision_tooltip = SIA_subsidize_solar_energy
-		}
-	}
-	focus = {
-		id = SIA_thailand_petrol_diplomacy
-		icon = GFX_goal_SIA_Thailand_Oil_Diplomacy
-		x = 1
-		y = 1
-		cost = 5
-		prerequisite = { focus = SIA_deal_with_the_oil_crisis }
-		relative_position_id = SIA_deal_with_the_oil_crisis
+		prerequisite = { focus = SIA_purchase_vaccines focus = SIA_domestic_vaccine_production }
+		relative_position_id = SIA_phuket_sandbox
 		
 		ai_will_do = {
 			factor = 10
 		}
-		available = {
-			has_country_flag = SIA_oil_crisis_ongoing
-		}
-		available_if_capitulated = yes
 		
-		completion_reward = {
-			set_country_flag = SIA_oil_diplomacy
-			unlock_decision_tooltip = SIA_russian_oil_deal
-			unlock_decision_tooltip = SIA_african_oil_deal
-			unlock_decision_tooltip = SIA_activate_the_asean_petroleum_security_agreement
-			unlock_decision_tooltip = SIA_increase_american_oil_imports
-			unlock_decision_tooltip = SIA_oil_cooperation_with_singapore
-		}
-	}
-	focus = {
-		id = SIA_half_payment_policy
-		icon = GFX_goal_SIA_Subsidize_Government_Business
-		x = -1 y = 1
-		cost = 5
-		prerequisite = { focus = SIA_thailand_petrol_diplomacy }
-		relative_position_id = SIA_thailand_petrol_diplomacy
-		
-		ai_will_do = {
-			factor = 10
-		}
-		available_if_capitulated = yes
-		
-		completion_reward = {
-			set_temp_variable = {
-				var = debt_var_temp
-				value = 1.437
-			}
-			add_debt = yes
-			add_timed_idea = {
-				idea = SIA_half_payment_policy_idea
-				days = 160
-			}
-			add_power_balance_value = {
-				id = SIA_power_balance
-				value = 0.15
-			}
-		}
-	}
-	focus = {
-		id = SIA_tab_into_energy
-		icon = GFX_goal_SIA_Subsidize_Government_Business
-		x = 0 y = 1
-		cost = 5
-		prerequisite = { focus = SIA_half_payment_policy }
-		mutually_exclusive = { focus = SIA_secure_the_oil_industries }
-		relative_position_id = SIA_half_payment_policy
-		
-		offset = {
-			x = -1
-			trigger = {
-				OR = {
-					has_completed_focus = SIA_side_with_uncle_tuu
-					has_completed_focus = SIA_raise_our_three_fingers
-				}
-			}
-		}
-		ai_will_do = {
-			factor = 10
-		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
 			add_stability = 0.05
 			set_temp_variable = {
 				var = debt_var_temp
-				value = 41.512
+				value = 24.75
 			}
 			add_debt = yes
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = energy_farm
-					level = 1
-					instant_build = yes
+			if = {
+				limit = {
+					has_active_mission = SIA_nationwide_vaccinations
 				}
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
+				add_days_mission_timeout = {
+					mission = SIA_nationwide_vaccinations
+					days = -50
 				}
 			}
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = energy_farm
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
+			else = {
+				add_days_mission_timeout = {
+					mission = SIA_securing_vaccine_supply
+					days = -50
 				}
 			}
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = power_plant
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-	focus = {
-		id = SIA_secure_the_oil_industries
-		icon = GFX_goal_SIA_Foreign_Oil_Deal
-		x = 2 y = 1
-		cost = 5
-		prerequisite = { focus = SIA_half_payment_policy }
-		mutually_exclusive = { focus = SIA_tab_into_energy }
-		relative_position_id = SIA_half_payment_policy
-		
-		offset = {
-			x = -1
-			trigger = {
-				OR = {
-					has_completed_focus = SIA_side_with_uncle_tuu
-					has_completed_focus = SIA_raise_our_three_fingers
-				}
-			}
-		}
-		ai_will_do = {
-			factor = 10
-		}
-		available_if_capitulated = yes
-		
-		completion_reward = {
-			set_temp_variable = {
-				var = debt_var_temp
-				value = 34.235
-			}
-			add_debt = yes
-			add_days_mission_timeout = {
-				mission = SIA_oil_in_reserves_mission
-				days = 35
-			}
-			add_to_variable = { SIA_total_oil_stockpiled_days = 35 }
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = synthetic_refinery
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = synthetic_refinery
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = synthetic_refinery
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_state = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = synthetic_refinery
-					level = 1
-					instant_build = yes
-				}
-			}
+			
+			
+			
 		}
 	}
 }

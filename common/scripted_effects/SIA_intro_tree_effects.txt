@@ -1,0 +1,466 @@
+SIA_auto_do_focus_protest_side = { #For siding with Prayut
+	set_variable = { SIA_protest_days_tick = 42 }
+	random_list = {
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				has_completed_focus = SIA_organize_fuel_protests
+			}
+			activate_shine_on_focus = SIA_organize_fuel_protests
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				has_completed_focus = SIA_begin_student_activism
+			}
+			activate_shine_on_focus = SIA_begin_student_activism
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_galvanize_the_left
+					NOT = {
+						has_completed_focus = SIA_organize_fuel_protests
+					}
+				}
+			}
+			activate_shine_on_focus = SIA_galvanize_the_left
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_khana_ratsadon_reborn
+					NOT = {
+						has_completed_focus = SIA_organize_fuel_protests
+						has_completed_focus = SIA_begin_student_activism
+					}
+				}
+			}
+			activate_shine_on_focus = SIA_khana_ratsadon_reborn
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_secure_international_support
+					NOT = {
+						has_completed_focus = SIA_begin_student_activism
+					}
+				}
+			}
+			activate_shine_on_focus = SIA_secure_international_support
+		}
+		1 = {
+			modifier = {  #Clear if every slop is done
+				factor = 0
+				NOT = {
+					has_completed_focus = SIA_organize_fuel_protests
+					has_completed_focus = SIA_begin_student_activism
+					has_completed_focus = SIA_galvanize_the_left
+					has_completed_focus = SIA_khana_ratsadon_reborn
+					has_completed_focus = SIA_secure_international_support
+				}
+			}
+			clr_country_flag = SIA_auto_opposition_focus_on
+			clear_variable = SIA_protest_days_tick
+		}
+	}
+}
+SIA_auto_do_focus_protest_side_effects = {
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_organize_fuel_protests
+		}
+		complete_national_focus = SIA_organize_fuel_protests
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_begin_student_activism
+		}
+		complete_national_focus = SIA_begin_student_activism
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_galvanize_the_left
+		}
+		complete_national_focus = SIA_galvanize_the_left
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_khana_ratsadon_reborn
+		}
+		complete_national_focus = SIA_khana_ratsadon_reborn
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_secure_international_support
+		}
+		complete_national_focus = SIA_secure_international_support
+	}
+}
+SIA_auto_opposition_tick = {
+	add_to_variable = { SIA_protest_days_tick = -1 }
+	if = {
+		limit = {
+			check_variable = { SIA_protest_days_tick = 0 }
+		}
+		SIA_auto_do_focus_protest_side_effects = yes
+		SIA_auto_do_focus_protest_side = yes
+	}
+}
+SIA_auto_do_ministers_focus = { #For siding with Prayut
+	hidden_effect = {
+		if = { #Do split work - 70 days for 2 focus
+			limit = {
+				check_variable = { SIA_auto_style = 1 }
+			}
+			if = {
+				limit = {
+					NOT = { check_variable = { SIA_constant_days_auto = 70 } }
+					check_variable = { starting_exemption = 1 }
+				}
+				reduce_focus_completion_cost = {
+					focus = {
+						SIA_deal_with_the_oil_crisis
+						SIA_opportunities_in_africa
+						SIA_increase_gulf_of_thailand_extraction
+						SIA_expand_domestic_refining_capacity
+						SIA_asean_petroleum_agreement_focus
+						SIA_invest_in_clean_energy
+						SIA_establish_ccsa
+						SIA_tighten_border_control_focus
+						SIA_mor_chana_tracking_apps
+						SIA_purchase_vaccines
+						SIA_domestic_vaccine_production
+					}
+					cost = -35
+				}
+			}
+			set_variable = { SIA_constant_days_auto = 70 }
+		}
+		else = { #Do concentrated - 35 days 1 focus
+			if = {
+				limit = {
+					NOT = { check_variable = { SIA_constant_days_auto = 35 } }
+					check_variable = { starting_exemption = 1 }
+				}
+				reduce_focus_completion_cost = {
+					focus = {
+						SIA_deal_with_the_oil_crisis
+						SIA_opportunities_in_africa
+						SIA_increase_gulf_of_thailand_extraction
+						SIA_expand_domestic_refining_capacity
+						SIA_asean_petroleum_agreement_focus
+						SIA_invest_in_clean_energy
+						SIA_establish_ccsa
+						SIA_tighten_border_control_focus
+						SIA_mor_chana_tracking_apps
+						SIA_purchase_vaccines
+						SIA_domestic_vaccine_production
+					}
+					cost = 35
+				}		
+			}
+			set_variable = { SIA_constant_days_auto = 35 }
+		}
+		if = {
+			limit = {
+				check_variable = { SIA_auto_style = 1 }
+			}
+			SIA_select_minister_auto_focus = yes
+		}
+		SIA_select_minister_auto_focus = yes
+		set_variable = { starting_exemption = 1 }
+	}
+}
+SIA_auto_minister_tick = {
+	if = {
+		limit = {
+			check_variable = { SIA_days_auto_remain = 0 }
+		}
+		set_variable = { SIA_days_auto_remain = SIA_constant_days_auto }
+	}
+	add_to_variable = { SIA_days_auto_remain = -1 }
+	if = {
+		limit = {
+			check_variable = { SIA_days_auto_remain = 0 }
+		}
+		SIA_auto_ministers_focus_apply_effects = yes
+		SIA_auto_do_ministers_focus = yes
+	}
+	
+}
+SIA_select_minister_auto_focus = {
+	#Check which focuses can be done and which branch does player prioritize
+	### OIL FOCUSES
+	random_list = {
+		# OIL CRISIS FOCUS #
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_deal_with_the_oil_crisis
+					has_shine_effect_on_focus = SIA_deal_with_the_oil_crisis		
+				}
+			}
+			activate_shine_on_focus = SIA_deal_with_the_oil_crisis
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_opportunities_in_africa
+					NOT = {
+						has_completed_focus = SIA_thailand_petrol_diplomacy
+					}
+					has_shine_effect_on_focus = SIA_opportunities_in_africa
+				}
+			}
+			activate_shine_on_focus = SIA_opportunities_in_africa
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_increase_gulf_of_thailand_extraction
+					NOT = {
+						has_completed_focus = SIA_tab_into_energy
+					}
+					has_shine_effect_on_focus = SIA_increase_gulf_of_thailand_extraction
+				}
+			}
+			activate_shine_on_focus = SIA_increase_gulf_of_thailand_extraction
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_expand_domestic_refining_capacity
+					NOT = {
+						has_completed_focus = SIA_opportunities_in_africa
+					}
+					has_shine_effect_on_focus = SIA_expand_domestic_refining_capacity
+				}
+			}
+			activate_shine_on_focus = SIA_expand_domestic_refining_capacity
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_asean_petroleum_agreement_focus
+					AND = {
+						NOT = {
+							has_completed_focus = SIA_opportunities_in_africa
+						}
+						NOT = {
+							has_completed_focus = SIA_increase_gulf_of_thailand_extraction
+						}
+					}
+					has_shine_effect_on_focus = SIA_asean_petroleum_agreement_focus
+				}
+			}
+			activate_shine_on_focus = SIA_asean_petroleum_agreement_focus
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_invest_in_clean_energy
+					NOT = {
+						has_completed_focus = SIA_increase_gulf_of_thailand_extraction
+					}
+					has_shine_effect_on_focus =  SIA_invest_in_clean_energy
+				}
+			}
+			activate_shine_on_focus = SIA_invest_in_clean_energy
+		}
+		# COVID FOCUSES #
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				has_completed_focus = SIA_establish_ccsa
+				has_shine_effect_on_focus = SIA_establish_ccsa
+			}
+			activate_shine_on_focus = SIA_establish_ccsa
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_tighten_border_control_focus
+					NOT = {
+						has_completed_focus = SIA_establish_ccsa
+					}
+					has_shine_effect_on_focus = SIA_tighten_border_control_focus
+				}
+			}
+			activate_shine_on_focus = SIA_tighten_border_control_focus
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished OR hasnt completed requirements
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_mor_chana_tracking_apps
+					NOT = {
+						has_completed_focus = SIA_establish_ccsa
+					}
+					has_shine_effect_on_focus = SIA_mor_chana_tracking_apps
+				}
+			}
+			activate_shine_on_focus = SIA_mor_chana_tracking_apps
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_purchase_vaccines
+					AND = {
+						NOT = {
+							has_completed_focus = SIA_extend_lockdown_measures
+						}
+						NOT = {
+							has_completed_focus = SIA_ease_lockdown_measures
+						}
+					}
+					has_shine_effect_on_focus = SIA_purchase_vaccines
+				}
+			}
+			activate_shine_on_focus = SIA_purchase_vaccines
+		}
+		1 = {
+			modifier = {  #Ban if focus is already finished
+				factor = 0
+				OR = {
+					has_completed_focus = SIA_domestic_vaccine_production
+					AND = {
+						NOT = {
+							has_completed_focus = SIA_extend_lockdown_measures
+						}
+						NOT = {
+							has_completed_focus = SIA_ease_lockdown_measures
+						}
+					}
+					has_shine_effect_on_focus = SIA_domestic_vaccine_production
+				}
+			}
+			activate_shine_on_focus = SIA_domestic_vaccine_production
+		}
+		1 = {
+			modifier = {  #Clear if every slop is done
+				factor = 0
+				OR = {
+					AND = {
+						NOT = {
+							has_completed_focus = SIA_opportunities_in_africa
+						}
+						NOT = {
+							has_completed_focus = SIA_increase_gulf_of_thailand_extraction
+						}
+					}
+				}
+				NOT = {
+					has_completed_focus = SIA_deal_with_the_oil_crisis
+					has_completed_focus = SIA_expand_domestic_refining_capacity
+					has_completed_focus = SIA_asean_petroleum_agreement_focus
+					has_completed_focus = SIA_invest_in_clean_energy
+				}
+				NOT = {
+					has_completed_focus = SIA_establish_ccsa
+					has_completed_focus = SIA_tighten_border_control_focus
+					has_completed_focus = SIA_mor_chana_tracking_apps
+					has_completed_focus = SIA_purchase_vaccines
+					has_completed_focus = SIA_domestic_vaccine_production
+				}
+			}
+			clr_country_flag = SIA_auto_minister_focus_on
+			clear_variable = SIA_constant_days_auto
+			clear_variable = SIA_auto_style
+		}
+	}
+	
+}
+SIA_auto_ministers_focus_apply_effects = {
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_deal_with_the_oil_crisis
+		}
+		complete_national_focus = SIA_deal_with_the_oil_crisis
+		deactivate_shine_on_focus = SIA_deal_with_the_oil_crisis
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_opportunities_in_africa
+		}
+		complete_national_focus = SIA_opportunities_in_africa
+		deactivate_shine_on_focus = SIA_opportunities_in_africa
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_increase_gulf_of_thailand_extraction
+		}
+		complete_national_focus = SIA_increase_gulf_of_thailand_extraction
+		deactivate_shine_on_focus = SIA_increase_gulf_of_thailand_extraction
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_expand_domestic_refining_capacity
+		}
+		complete_national_focus = SIA_expand_domestic_refining_capacity
+		deactivate_shine_on_focus = SIA_expand_domestic_refining_capacity
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_asean_petroleum_agreement_focus
+		}
+		complete_national_focus = SIA_asean_petroleum_agreement_focus
+		deactivate_shine_on_focus = SIA_asean_petroleum_agreement_focus
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_invest_in_clean_energy
+		}
+		complete_national_focus = SIA_invest_in_clean_energy
+		deactivate_shine_on_focus = SIA_invest_in_clean_energy
+	}
+	
+	
+	#Covid
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_establish_ccsa
+		}
+		complete_national_focus = SIA_establish_ccsa
+		deactivate_shine_on_focus = SIA_establish_ccsa
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_tighten_border_control_focus
+		}
+		complete_national_focus = SIA_tighten_border_control_focus
+		deactivate_shine_on_focus = SIA_tighten_border_control_focus
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_mor_chana_tracking_apps
+		}
+		complete_national_focus = SIA_mor_chana_tracking_apps
+		deactivate_shine_on_focus = SIA_mor_chana_tracking_apps
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_purchase_vaccines
+		}
+		complete_national_focus = SIA_purchase_vaccines
+		deactivate_shine_on_focus = SIA_purchase_vaccines
+	}
+	if = {
+		limit = {
+			has_shine_effect_on_focus = SIA_domestic_vaccine_production
+		}
+		complete_national_focus = SIA_domestic_vaccine_production
+		deactivate_shine_on_focus = SIA_domestic_vaccine_production
+	}
+}

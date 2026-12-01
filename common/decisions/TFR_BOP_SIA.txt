@@ -721,8 +721,8 @@ SIA_bop_prayut = {
 		}
 	}
 	SIA_utilize_pegasus_against_key_agitators = {
-		available = { has_completed_focus = SIA_information_operations }
-		visible = { has_completed_focus = SIA_information_operations }
+		available = { has_completed_focus = SIA_utilized_the_media }
+		visible = { has_completed_focus = SIA_utilized_the_media }
 		fire_only_once = yes
 		cost = 50
 		ai_will_do = { factor = 1 }
@@ -740,8 +740,8 @@ SIA_bop_prayut = {
 		}
 	}
 	SIA_cyber_warfare_with_the_three_hooves = {
-		available = { has_completed_focus = SIA_information_operations }
-		visible = { has_completed_focus = SIA_information_operations }
+		available = { has_completed_focus = SIA_utilized_the_media }
+		visible = { has_completed_focus = SIA_utilized_the_media }
 		cost = 25
 		ai_will_do = { factor = 1 }
 		days_remove = 28
@@ -753,8 +753,8 @@ SIA_bop_prayut = {
 		}
 	}
 	SIA_jay_juk_khlong_sam = {
-		available = { has_completed_focus = SIA_information_operations }
-		visible = { has_completed_focus = SIA_information_operations }
+		available = { has_completed_focus = SIA_utilized_the_media }
+		visible = { has_completed_focus = SIA_utilized_the_media }
 		fire_only_once = yes
 		cost = 40
 		days_remove = 35
@@ -769,8 +769,8 @@ SIA_bop_prayut = {
 		}
 	}
 	SIA_botted_engagement_on_the_rco_facebook_page = {
-		available = { has_completed_focus = SIA_information_operations }
-		visible = { has_completed_focus = SIA_information_operations }
+		available = { has_completed_focus = SIA_utilized_the_media }
+		visible = { has_completed_focus = SIA_utilized_the_media }
 		fire_only_once = yes
 		cost = 30
 		ai_will_do = { factor = 1 }

@@ -1355,6 +1355,9 @@ shared_focus = {
 	relative_position_id = SIA_expanding_our_options
 	prerequisite = { focus = SIA_expanding_our_options }
 	completion_reward = {
+		unlock_decision_tooltip = SIA_temporarily_expand_peacekeeping_operations
+		unlock_decision_tooltip = SIA_an_oath_to_a_peaceful_world
+		add_ideas = SIA_thai_global_response_force
 		
 	}
 }

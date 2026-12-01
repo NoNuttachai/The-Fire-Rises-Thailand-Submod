@@ -1940,11 +1940,12 @@ country_event = {
 		hidden_effect = {
 			set_variable = { SIA_protests_days = 40 }
 			activate_mission = SIA_protestor_action_1
-			
+			SIA_auto_do_focus_protest_side = yes
 		}
 	}
 	after = {
 		set_country_flag = SIA_anti_government_protests
+		set_country_flag = SIA_auto_opposition_focus_on
 		add_ideas = SIA_active_protests_1
 		hidden_effect = { focus_unlock = yes }
 	}
@@ -3973,6 +3974,28 @@ country_event = {
 	}
 }
 country_event = { 
+    id = thai_events.106 #The Two Ministers
+    title = thai_events.106.t
+    desc = thai_events.106.d
+	is_triggered_only = yes
+	picture = GFX_report_prayut_anutin_meeting
+    option = { #Concentrated
+        name = thai_events.106.a
+		custom_effect_tooltip = thai_events_106_tt_a
+		set_variable = { SIA_auto_style = 0 }
+	}
+	option = { #Split
+        name = thai_events.106.b
+		custom_effect_tooltip = thai_events_106_tt_b
+		set_variable = { SIA_auto_style = 1 }
+	}
+	after = {
+		set_country_flag = SIA_auto_minister_focus_on
+		SIA_auto_do_ministers_focus = yes
+		
+	}
+}
+country_event = { 
     id = thai_events.110 #10 September 2021 - Lalisa Song
     title = thai_events.110.t
     desc = thai_events.110.d
@@ -3982,6 +4005,9 @@ country_event = {
         name = thai_events.110.a
 		set_temp_variable = { income_var_temp = 1 }
 		add_income = yes
+		hidden_effect = {
+			scoped_play_song = "lalisa"
+		}
 	}
 }
 country_event = { 

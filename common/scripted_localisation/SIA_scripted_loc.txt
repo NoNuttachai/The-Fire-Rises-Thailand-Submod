@@ -317,3 +317,27 @@ defined_text = {
 		localization_key = "X Cabinet"
 	}
 }
+defined_text = {
+	name = SIA_raise_our_three_fingers_dynamic_title
+	text = {
+		trigger = {
+			has_completed_focus = SIA_side_with_uncle_tuu
+		}
+		localization_key = SIA_raise_our_three_fingers_prayut
+	}
+	text = {
+		localization_key = SIA_raise_our_three_fingers_original
+	}
+}
+defined_text = {
+	name = SIA_side_with_uncle_tuu_dynamic_title
+	text = {
+		trigger = {
+			has_completed_focus = SIA_raise_our_three_fingers
+		}
+		localization_key = SIA_side_with_uncle_tuu_protest_sided
+	}
+	text = {
+		localization_key = SIA_side_with_uncle_tuu_original
+	}
+}

@@ -18,7 +18,7 @@ SIA_oil_crisis_cat = {
 			hidden_trigger = {
 				has_country_flag = SIA_oil_crisis_ongoing
 			}
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			
 		}
 		cancel_if_not_visible = yes
 		activation = {
@@ -72,7 +72,7 @@ SIA_oil_crisis_cat = {
 			hidden_trigger = {
 				has_country_flag = SIA_oil_crisis_ongoing
 			}
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			
 		}
 		cancel_if_not_visible = yes
 		activation = {
@@ -106,7 +106,7 @@ SIA_oil_crisis_cat = {
 			}
 		}
 		visible = {
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			
 			hidden_trigger = {
 				has_country_flag = SIA_oil_crisis_ongoing
 			}
@@ -150,7 +150,7 @@ SIA_oil_crisis_cat = {
 			hidden_trigger = {
 				has_country_flag = SIA_oil_crisis_ongoing
 			}
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			
 		}
 		cancel_if_not_visible = yes
 		activation = {
@@ -176,58 +176,12 @@ SIA_oil_crisis_cat = {
 			custom_effect_tooltip = SIA_empty_oil_reserves_causes_damage_mission_tt2
 		}
 	}
-	SIA_activate_the_asean_petroleum_security_agreement = {
-		icon = GFX_decision_SIA_ASEAN_Petrol_Agreement
-		available = { has_country_flag = SIA_oil_crisis_ongoing }
-		visible = {
-			has_country_flag = SIA_oil_diplomacy
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
-		}
-		cost = 50
-		ai_will_do = { factor = 1 }
-		fire_only_once = yes
-		complete_effect = {
-			if = {
-				limit = {
-					NOT = {
-						has_active_mission = SIA_oil_in_reserves_mission
-					}
-				}
-				activate_mission = SIA_oil_in_reserves_mission
-			}
-			add_days_mission_timeout = {
-				mission = SIA_oil_in_reserves_mission
-				days = 50
-			}
-			add_to_variable = { SIA_total_oil_stockpiled_days = 50 }
-			add_opinion_modifier = {
-				target = INS
-				modifier = SIA_asean_petroleum_agreement
-			}
-			add_opinion_modifier = {
-				target = MAL
-				modifier = SIA_asean_petroleum_agreement
-			}
-			INS = {
-				add_opinion_modifier = {
-					target = SIA
-					modifier = SIA_asean_petroleum_agreement
-				}
-			}
-			MAL = {
-				add_opinion_modifier = {
-					target = SIA
-					modifier = SIA_asean_petroleum_agreement
-				}
-			}
-		}
-	}
 	SIA_russian_oil_deal = {
 		icon = GFX_decision_generic_oil
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_oil_diplomacy
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_thailand_petrol_diplomacy
 		}
 		targets = {
 			SOV
@@ -264,7 +218,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_oil_diplomacy
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_opportunities_in_africa
 		}
 		targets = {
 			ALG
@@ -344,7 +298,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			check_variable = { SIA_african_oil_deal = 1 }
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_opportunities_in_africa
 		}
 		targets = {
 			ALG
@@ -400,7 +354,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_oil_diplomacy country_exists = US
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_thailand_petrol_diplomacy
 		}
 		targets = {
 			USA
@@ -442,7 +396,7 @@ SIA_oil_crisis_cat = {
 		}
 		visible = {
 			has_country_flag = SIA_saudi_civil_war_no_intervention
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			
 		}
 		targets = {
 			PER
@@ -495,7 +449,8 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			
+			has_completed_focus = SIA_deal_with_the_oil_crisis
 		}
 
 		ai_will_do = { factor = 1 }
@@ -520,15 +475,15 @@ SIA_oil_crisis_cat = {
 				}
 				activate_mission = SIA_oil_in_reserves_mission
 			}
-			add_stability = -0.15
+			add_stability = -0.05
 			add_days_mission_timeout = {
 				mission = SIA_oil_in_reserves_mission
-				days = 85
+				days = 75
 			}
-			add_to_variable = { SIA_total_oil_stockpiled_days = 85 }
+			add_to_variable = { SIA_total_oil_stockpiled_days = 75 }
 			add_power_balance_value = {
 				id = SIA_power_balance
-				value = -0.20
+				value = -0.1
 			}
 		}
 	}
@@ -537,7 +492,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_expand_domestic_refining_capacity
 		}
 
 		ai_will_do = { factor = 1 }
@@ -599,7 +554,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_expand_domestic_refining_capacity
 		}
 
 		ai_will_do = { factor = 1 }
@@ -658,7 +613,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_invest_in_clean_energy
 		}
 
 		ai_will_do = { factor = 1 }
@@ -722,7 +677,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_synthetic_gas_initiative
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_invest_in_clean_energy
 		}
 
 		ai_will_do = { factor = 1 }
@@ -778,7 +733,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_invest_in_clean_energy
 		}
 
 		ai_will_do = { factor = 1 }
@@ -848,7 +803,7 @@ SIA_oil_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_oil_diplomacy
-			NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+			has_completed_focus = SIA_thailand_petrol_diplomacy
 		}
 		fire_only_once = yes
 		targets = {

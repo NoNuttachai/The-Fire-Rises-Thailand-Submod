@@ -2757,6 +2757,16 @@ ideas = {
 				consumer_goods_factor = 0.35
 			}
 		}
+		SIA_thai_global_response_force = {
+			allowed = {
+				original_tag = SIA
+			}
+			modifier = {
+				send_volunteer_size = 2
+				max_planning_factor = 0.05
+				battalion_upkeep_factor = 0.025
+			}
+		}
 	}
 	head_minister = {
 		SIA_prayut_chan-o-cha_advisor = {
