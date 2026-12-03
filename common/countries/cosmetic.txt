@@ -37,6 +37,11 @@ CAM_pdrk = {
 	color_ui = rgb { 178 0 0 }
 }
 
+CAM_pdrk2 = {
+	color = rgb { 178 0 0 }
+	color_ui = rgb { 178 0 0 }
+}
+
 
 PDF_burma = {
 	color = rgb { 214 50 59 }

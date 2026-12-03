@@ -55,6 +55,10 @@
  CAM_pdrk_DEF: "People’s Democratic Republic of Kampuchea"
  CAM_pdrk_ADJ: "Kampuchean"
  
+ CAM_pdrk2: "Democratic Kampuchea"
+ CAM_pdrk2_DEF: "People’s Democratic Republic of Kampuchea"
+ CAM_pdrk2_ADJ: "Kampuchean"
+ 
  #Party
  CAM_CLP: "Cambodian Labor Party"
  CAM_CLP_short: "CLP"
