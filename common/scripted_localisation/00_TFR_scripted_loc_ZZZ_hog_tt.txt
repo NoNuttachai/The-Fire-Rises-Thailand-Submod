@@ -566,6 +566,28 @@ defined_text = {
 		}
 		localization_key = BRM_hog_min_aung_hlaing
 	}
+	#White Elephant on Cambodia Skeleton
+	text = {
+		trigger = {
+			tag = CAM
+			has_country_flag = CAM_Hun_Many
+		}
+		localization_key = CAM_hog_hun_sen
+	}
+	text = {
+		trigger = {
+			tag = CAM
+			has_country_flag = CAM_Chea_Mony
+		}
+		localization_key = GFX_CAM_Chea_Mony
+	}
+	text = {
+		trigger = {
+			tag = CAM
+			has_country_flag = Hunsen_Returned
+		}
+		localization_key = CAM_hog_hun_sen
+	}
 	text = {
 		trigger = {
 			tag = CAM

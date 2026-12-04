@@ -4,9 +4,74 @@
  thai_cambodia.1.t: "Placeholder text"
  thai_cambodia.1.d: "Placeholder text"
  thai_cambodia.1.a: "Placeholder text"
- thai_cambodia.2.t: "Placeholder text"
+ 
+ thai_cambodia.101.t: "Placeholder text"
+ thai_cambodia.101.d: "Placeholder text"
+ thai_cambodia.101.a: "Placeholder text"
+ thai_cambodia.101.b: "Placeholder text"
+ 
+ thai_cambodia.102.t: "Placeholder text"
+ thai_cambodia.102.d: "Placeholder text"
+ thai_cambodia.102.a: "Placeholder text"
+ 
+ thai_cambodia.2.t: "Cambodia Stalemate the War or fail mediation"
  thai_cambodia.2.d: "Placeholder text"
- thai_cambodia.2.a: "Placeholder text"
+ thai_cambodia.2.a: "Everything is bad"
+ thai_cambodia.2.b: "Nothing ever happen"
+ 
+ thai_cambodia.3.t: "Hun Manet fired"
+ thai_cambodia.3.d: "Placeholder text"
+ thai_cambodia.3.a: "Somehow Hun Sen has returned"
+ 
+ thai_cambodia.35.t: "Requests from NIA"
+ thai_cambodia.35.d: "Placeholder text"
+ thai_cambodia.35.a: "Request accepted and throw an extra zero"
+ SIA_Heavy_Covert_aids: "§gThis will massively support the protesters§!, §Rthough there is a chance our plot could be discovered.§!"
+ thai_cambodia.35.b: "Request accepted"
+ SIA_Covert_aids: "§gThis will support the protesters§!"
+ thai_cambodia.35.c: "Request Denied"
+ 
+ thai_cambodia.4.t: "Divide and Conquer"
+ thai_cambodia.4.d: "Placeholder text"
+ thai_cambodia.4.a: "Review Performance"
+ 
+ thai_cambodia.41.t: "Hun Sen win"
+ thai_cambodia.41.d: "Placeholder text"
+ thai_cambodia.41.a: "Report Received"
+ Protest_Aid: "§gBecause we aided the protester:§!"
+ thai_cambodia.41.b: "Report Received"
+ 
+ thai_cambodia.42.t: "Successful Sabotage"
+ thai_cambodia.42.d: "Placeholder text"
+ thai_cambodia.42.a: "Report Received"
+ 
+ thai_cambodia.5.t: "Hun Sen decide what to do next"
+ thai_cambodia.5.d: "Placeholder text"
+ thai_cambodia.5.a: "Le thing happen...?"
+ 
+ thai_cambodia.51.t: "Hun Sen concede to Protester"
+ thai_cambodia.51.d: "Placeholder text"
+ thai_cambodia.51.a: "Le thing happen...?"
+ thai_cambodia.51.b: "Le thing happen...?"
+ 
+ thai_cambodia.52.t: "Hun Sen declare martial law"
+ thai_cambodia.52.d: "Placeholder text"
+ thai_cambodia.52.a: "Le thing happen...?"
+ thai_cambodia.52.b: "Le thing happen...?"
+ 
+ thai_cambodia.6.t: "Another election, Hun Sen leave"
+ thai_cambodia.6.d: "Placeholder text"
+ thai_cambodia.6.a: "Count the ballots"
+ 
+ thai_cambodia.61.t: "Hun Many won, nothingburger"
+ thai_cambodia.61.d: "Placeholder text"
+ thai_cambodia.61.a: "Nothing ever Happen"
+ 
+ thai_cambodia.62.t: "Mony won"
+ thai_cambodia.62.d: "Placeholder text"
+ thai_cambodia.62.a: "Reach out to Phnom Penh"
+ CAM_sway_side: "§gIf we played our card correctly, Cambodia could be swayed to our preferred faction.§!"
+ 
  CAM_Heng_Pov: "Heng Pov"
  CAM_Ke_Kim_Yan: "Ke Kim Yan"
  CAM_Pao_Vorn: "Pao Vorn"

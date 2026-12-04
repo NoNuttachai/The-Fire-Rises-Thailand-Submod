@@ -64,4 +64,9 @@ spriteTypes = {
 		texturefile = "gfx/leaders/CAM/generals/Vong Pisen.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_CAM_Norodom_Chakravuth"
+		texturefile = "gfx/leaders/Occupied_CAM/CAM_Norodom_Chakravuth.png"
+		legacy_lazy_load = no
+	}
 }

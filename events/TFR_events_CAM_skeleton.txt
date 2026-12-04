@@ -1,28 +1,393 @@
 add_namespace = thai_cambodia
 add_namespace = Thai_Cambodia_Report
 
-country_event = { #Cambodia skeleton placeholder
+country_event = { #Cambodia Win the War or Mediation or Nothingeverhappen due to Cambodia losing Mediation
     id = thai_cambodia.1
     title = thai_cambodia.1.t
     desc = thai_cambodia.1.d
 	picture = GFX_report_cambodia_skirmish_lost
 	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+	    date > 2028.07.20
+		OR = {
+		   SIA = { has_country_flag = SIA_cambodia_war_defeat }
+		   SIA = { has_country_flag = SIA_cambodia_mediation_lose }
+		   SIA = { has_country_flag = SIA_cambodia_mediation_win }
+		}
+	}
     option = {
-        name = thai_cambodia.1.a 
+        name = thai_cambodia.1.a
+		if = {
+		    limit = {
+		      SIA = { has_country_flag = SIA_cambodia_war_defeat }
+			}
+		    add_popularity = {
+			    ideology = authoritarian_democrat
+			    popularity = 0.15
+		    }
+			SIA = { country_event = { id = thai_cambodia.101 days = 7 } }
+		}
+		if = {
+		    limit = {
+			  SIA = { has_country_flag = SIA_cambodia_mediation_lose }
+			}
+		    add_popularity = {
+			    ideology = authoritarian_democrat
+			    popularity = 0.05
+		    }
+			SIA = { country_event = { id = thai_cambodia.101 days = 7 } }
+		}
+		if = {
+		    limit = {
+			  SIA = { has_country_flag = SIA_cambodia_mediation_win }
+			}
+		    add_popularity = {
+			    ideology = authoritarian_democrat
+			    popularity = -0.15
+		    }
+			remove_ideas = CAM_Riot_CPP
+			SIA = { country_event = { id = thai_cambodia.102 days = 7 } }
+		}
     }
 }
 
-country_event = { #Cambodia skeleton placeholder
+country_event = { #Thailand reports on Cambodia W
+    id = thai_cambodia.101
+    title = thai_cambodia.101.t
+    desc = thai_cambodia.101.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = {
+        name = thai_cambodia.101.a
+	    trigger = {
+		    has_country_flag = SIA_cambodia_mediation_lose
+		}
+    }
+    option = {
+        name = thai_cambodia.101.b
+		trigger = {
+		    has_country_flag = SIA_cambodia_war_defeat
+		}
+    }
+}
+
+country_event = { #CPP Regime lose alot of seats, but survive
+    id = thai_cambodia.102
+    title = thai_cambodia.102.t
+    desc = thai_cambodia.102.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = {
+        name = thai_cambodia.102.a
+    }
+}
+
+country_event = { #Cambodia Stalemate the War or fail mediation
     id = thai_cambodia.2
     title = thai_cambodia.2.t
     desc = thai_cambodia.2.d
 	picture = GFX_report_cambodia_skirmish_lost
 	is_triggered_only = yes
-    option = {
+	immediate = {
+	    add_ideas = CAM_Riot_CPP
+    }
+    option = { #YOU FUCKED UP
         name = thai_cambodia.2.a 
+		trigger = {
+		    SIA = { has_country_flag = SIA_cambodia_war_stalemate }
+		}
+		country_event = { id = thai_cambodia.3 days = 30 } #If only you realize how bad thing really are
+    }
+    option = { #It chills
+        name = thai_cambodia.2.b
+		trigger = {
+		    SIA = { has_country_flag = SIA_cambodia_mediation_win }
+		}
     }
 }
 
+country_event = { #Hun Manet takes the fall, Hun Sen return to fix problem
+    id = thai_cambodia.3
+    title = thai_cambodia.3.t
+    desc = thai_cambodia.3.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.3.a 
+        set_country_flag = Hunsen_Returned
+		SIA = { country_event = { id = thai_cambodia.35 days = 14 } }
+		country_event = { id = thai_cambodia.4 days = 70 }
+    }
+}
+
+country_event = { #Report on Cambodia situation, can fan the flame
+    id = thai_cambodia.35
+    title = thai_cambodia.35.t
+    desc = thai_cambodia.35.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.35.a 
+		add_command_power = -50
+        CAM = { set_country_flag = Thailand_aid_protester_massive }
+		set_country_flag = cambodia_protest_aider
+		custom_effect_tooltip = SIA_Heavy_Covert_aids
+    }
+    option = { 
+        name = thai_cambodia.35.b
+		add_command_power = -25
+        CAM = { set_country_flag = Thailand_aid_protester }
+		set_country_flag = cambodia_protest_aider
+		custom_effect_tooltip = SIA_Covert_aids
+    }
+    option = { 
+        name = thai_cambodia.35.c
+    }
+}
+
+country_event = { #Review of Hun Sen Divide and Conquer Strategy
+    id = thai_cambodia.4
+    title = thai_cambodia.4.t
+    desc = thai_cambodia.4.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.4.a 
+		random_list = {
+		    30 = { #Crisis Worsen. What now, genius?
+			    modifier = {
+			       factor = 2
+				   has_country_flag = Thailand_aid_protester
+			    }
+			    swap_ideas = {
+				    remove_idea = CAM_Riot_CPP
+				    add_idea = CAM_Riot_CPP2
+			    }
+				country_event = { id = thai_cambodia.5 days = 7 }
+				if = {
+				  limit = {
+				     OR = {
+					    has_country_flag = Thailand_aid_protester
+						has_country_flag = Thailand_aid_protester_massive
+					 }
+				  }
+				  SIA = { country_event = { id = thai_cambodia.42 days = 4 } }
+				}
+			}
+			70 = { #Hun sen Win
+			    modifier = {
+			       factor = 0
+				   has_country_flag = Thailand_aid_protester_massive
+				}
+				SIA = { country_event = { id = thai_cambodia.41 days = 7 } }
+			    set_country_flag = Hun_Sen_Win
+				remove_ideas = CAM_Riot_CPP
+			}
+		}
+    }
+}
+
+country_event = { #Hun Sen won
+    id = thai_cambodia.41
+    title = thai_cambodia.41.t
+    desc = thai_cambodia.41.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.41.a 
+		trigger = {
+            has_country_flag = cambodia_protest_aider			   
+		}
+		custom_effect_tooltip = Protest_Aid
+		add_political_power = -25
+    }
+    option = { 
+        name = thai_cambodia.41.b
+		trigger = {
+		    NOT = { has_country_flag = cambodia_protest_aider }
+		}
+    }
+}
+
+country_event = { #Successful Sabotage
+    id = thai_cambodia.42
+    title = thai_cambodia.42.t
+    desc = thai_cambodia.42.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.42.a 
+		custom_effect_tooltip = Protest_Aid
+		add_political_power = 25
+    }
+}
+
+country_event = { #Hun Sen contemplate next approach
+    id = thai_cambodia.5
+    title = thai_cambodia.5.t
+    desc = thai_cambodia.5.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.5.a 
+		random_list = {
+		    1 = { #Concede to Protester
+			    set_politics = {
+				    ruling_party = conservative
+				    elections_allowed = no
+			    }
+			    set_country_leader_ideology = supervised_democracy
+				set_country_flag = Opposition_Possible
+				set_country_flag = Concede_Protester
+			    swap_ideas = {
+				    remove_idea = CAM_Riot_CPP2
+				    add_idea = CAM_Riot_CPP
+			    }
+				news_event = { id = thai_cambodia.51 days = 7 }
+			}
+			1 = { #Martial Law
+			    set_politics = {
+				    ruling_party = nationalist
+				    elections_allowed = no
+			    }
+			    set_country_leader_ideology = autocrat
+				news_event = { id = thai_cambodia.52 days = 7 }
+				country_event = { id = thai_cambodia.7 days = 30 random_days = 14 }
+			}
+		}
+    }
+}
+
+#Hun Sen concede to protester
+news_event = { 
+     id = thai_cambodia.51
+     title = thai_cambodia.51.t
+     desc = thai_cambodia.51.d
+     picture = GFX_global_event_prayut_survives_motion_of_no_confidence
+     fire_only_once = yes
+     is_triggered_only = yes
+     option = {
+        name = thai_cambodia.51.a 
+		trigger = {
+		    tag = SIA
+		}
+     }
+     option = {
+        name = thai_cambodia.51.b
+		trigger = {
+		    NOT = { tag = SIA }
+		}
+     }
+}
+
+#Hun Sen declares martial law
+news_event = { 
+     id = thai_cambodia.52
+     title = thai_cambodia.52.t
+     desc = thai_cambodia.52.d
+     picture = GFX_global_event_prayut_survives_motion_of_no_confidence
+     fire_only_once = yes
+     is_triggered_only = yes
+     option = {
+        name = thai_cambodia.51.a 
+		trigger = {
+		    tag = SIA
+		}
+     }
+     option = {
+        name = thai_cambodia.51.b
+		trigger = {
+		    NOT = { tag = SIA }
+		}
+     }
+}
+
+country_event = { #Hun Sen Election, either due to winning divide and Conquer or Conceding to protest
+    id = thai_cambodia.6
+    title = thai_cambodia.6.t
+    desc = thai_cambodia.6.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+	     date > 2028.07.20
+		 OR = {
+		     has_country_flag = Hun_Sen_Win
+			 has_country_flag = Concede_Protester
+		 }
+	}
+	immediate = {
+	    clr_country_flag = Hunsen_Returned
+		clr_country_flag = Hun_Sen_Win
+		clr_country_flag = Concede_Protester
+	}
+    option = { 
+        name = thai_cambodia.6.a 
+		random_list = {
+		    60 = {
+			    if = {
+				    limit = {
+				       has_country_flag = Concede_Protester
+					}
+			        set_politics = {
+				        ruling_party = authoritarian_democrat
+				        elections_allowed = no
+			        }
+				}
+			    set_country_flag = CAM_Hun_Many
+				if = {
+				    limit = {
+				      has_idea = CAM_Riot_CPP
+				    }
+					remove_ideas = CAM_Riot_CPP
+				}
+				country_event = { id = thai_cambodia.61 days = 7 }
+			}
+			40 = {
+			    modifier = {
+			       factor = 0
+				   NOT = { has_country_flag = Opposition_Possible }
+			    }
+			    set_politics = {
+				    ruling_party = social_liberal
+				    elections_allowed = no
+			    }
+				set_country_leader_ideology = liberal_socialism
+			    set_country_flag = CAM_Chea_Mony
+				remove_ideas = CAM_Riot_CPP
+				country_event = { id = thai_cambodia.62 days = 7 }
+			}
+		}
+    }
+}
+
+country_event = { #Hun Many won, Nothingburger news
+    id = thai_cambodia.61
+    title = thai_cambodia.61.t
+    desc = thai_cambodia.61.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.61.a 
+    }
+}
+
+country_event = { #Mony won, opportunity open
+    id = thai_cambodia.62
+    title = thai_cambodia.62.t
+    desc = thai_cambodia.62.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.62.a 
+		custom_effect_tooltip = CAM_sway_side
+		set_country_flag = CAM_influenceable
+    }
+}
+
+
+#Reports
 unit_leader_event = { # Ambassador Reports on Cambodia
 	id = Thai_Cambodia_Report.1
 	title = Thai_Cambodia_Report.1.t
