@@ -23,7 +23,6 @@ SIA_debug_prayut_terminal = {
 		complete_effect = {
 			complete_national_focus = SIA_raise_our_three_fingers
 			hidden_effect = {
-				activate_mission = SIA_government_action_1
 				activate_mission = SIA_oil_distribution_to_stations
 			}
 		}

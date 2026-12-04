@@ -14,6 +14,14 @@ guiTypes = {
 			text = SIA_election_undecided
 			format = left
 		}
+		instantTextBoxType = {
+			name = "vote_trend"
+			position = { x = 185 y = 450 }
+			font = "VCR02_20"
+			maxwidth = 460
+			text = "Vote Trend"
+			format = left
+		}
 		iconType = {
 			name = "SIA_elections_1_winner"
 			position = { x = 175 y = 29 }

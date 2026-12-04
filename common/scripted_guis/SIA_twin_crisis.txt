@@ -1,0 +1,26 @@
+scripted_gui = {
+	SIA_twin_crisis_gui = {
+		context_type = decision_category
+		window_name = "SIA_twin_crisis_container"
+
+		ai_enabled = {
+			always = no
+		}
+
+		visible = {
+			original_tag = SIA
+		}
+		dynamic_lists = {
+		}
+		triggers = {
+			
+		}
+
+		effects = {
+			
+		}
+		properties = {
+			
+		}
+	}
+}

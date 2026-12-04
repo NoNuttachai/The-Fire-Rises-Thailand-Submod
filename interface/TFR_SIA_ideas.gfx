@@ -62,6 +62,10 @@ spriteTypes = {
 		name = "GFX_idea_SIA_SMILE_strategy"
 		textureFile = "gfx/interface/ideas/SIA/SIA_SMILE_strategy.png"
 	}
+	spriteType = {
+		name = "GFX_idea_SIA_conservative_revolution"
+		textureFile = "gfx/interface/ideas/SIA/SIA_conservative_revolution.png"
+	}
 	# Advisors
 	spriteType = {
 		name = "GFX_idea_SIA_anupong_paochinda"

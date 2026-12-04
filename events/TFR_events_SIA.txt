@@ -1929,8 +1929,7 @@ country_event = {
 		}
 		complete_national_focus = SIA_raise_our_three_fingers
 		hidden_effect = {
-			activate_mission = SIA_government_action_1
-			activate_mission = SIA_oil_distribution_to_stations
+			#activate_mission = SIA_oil_distribution_to_stations
 		}
 	}
 	option = {
@@ -1938,8 +1937,6 @@ country_event = {
 		add_war_support = -0.1
 		complete_national_focus = SIA_side_with_uncle_tuu
 		hidden_effect = {
-			set_variable = { SIA_protests_days = 40 }
-			activate_mission = SIA_protestor_action_1
 			SIA_auto_do_focus_protest_side = yes
 		}
 	}
@@ -3872,6 +3869,7 @@ country_event = {
 		add_income = yes
 		hidden_effect = {
 			country_event = { id = thai_events.101 days = 20 random_days = 6 }
+			scoped_play_song = "moo_deng"
 		}
 	}
 }

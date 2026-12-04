@@ -75,7 +75,7 @@
  SIA_raise_our_three_fingers_desc: "The government's decision to dissolve §Othe Future Forward Party§! opened the eyes of an entire generation of young Thais to the reality of authoritarian rule and a political system stacked against them. Unlike previous generations, they are not willing to accept things simply because "that is the way they have always been." These young people are standing up to challenge the status quo and demand real change. They will §Omove forward§! with the §Opeople§! in the pursuit of democracy. Our voices cannot be ignored, and our three fingers will be raised!."
  SIA_raise_our_three_fingers_tt: "Side with the §YGovernmental Opposition§! to §Roust§! §BPrayut Chan-o-cha§! from power."
  SIA_raise_our_three_fingers_tt_prayut: "§RLeftists, agitators, and all other annoyances that are opposed to doing what is right§!"
- SIA_raise_trigger: "§YWhite Elephant Devs§! §Gare wholesome§!"
+ SIA_raise_trigger: "§YWhite Elephant Devs§! §Gare @PHI Filipino§!"
  
  SIA_begin_student_activism: "Begin Student Activism"
  SIA_begin_student_activism_desc: ""
@@ -120,6 +120,7 @@
  SIA_side_with_uncle_tuu_tt_protest_sided: "§RYou know who they are, those standing in the way of progress and change§!"
  SIA_sided_with_protests: "§YRaised Our Three Fingers§!"
  SIA_sided_with_prayut: "§YSided With Uncle Tuu§!"
+ SIA_protest_auto_timer: "§ROnly the protestors are allowed to do this!\n§YFocus Completion:§! §O[?SIA_protest_days_tick_var]§!/[?SIA_protest_days_tick]§!"
  
  SIA_enforce_curfews: "Enforce Curfews"
  SIA_enforce_curfews_desc: ""
@@ -175,13 +176,13 @@
  SIA_deal_with_the_oil_crisis: "§YDeal with the Oil Crisis§!"
  SIA_deal_with_the_oil_crisis_desc: "Our nation is feeling the full impact of the global oil crisis. Instability and conflict in Saudi Arabia have caused worldwide oil prices to surge. While the Ministry of Energy has confirmed that current reserves are sufficient to cover essential needs, supplies are dwindling, and global disruptions continue to threaten the economy. Immediate action is necessary to keep the situation from spiraling out of control."
  
- SIA_tab_into_energy: "Tab into Energy"
+ SIA_tab_into_energy: "Expand Domestic Production"
  SIA_tab_into_energy_desc: ""
  
  SIA_increase_gulf_of_thailand_extraction: "§YIncrease Gulf Of Thailand Extraction§!"
  SIA_increase_gulf_of_thailand_extraction_desc: ""
  
- SIA_opportunities_in_africa: "§YOpportunities in Africa§!"
+ SIA_opportunities_in_africa: "§YDeals With Africa and Brazil§!"
  SIA_opportunities_in_africa_desc: ""
  
  SIA_thailand_petrol_diplomacy: "Thailand's Petrol Diplomacy"
@@ -1820,21 +1821,27 @@
  
  SIA_parliament_speaker_banner_2.1: "£GFX_SIA_house_speaker_banner_2_1"
  SIA_parliament_speaker_banner_2.2: "£GFX_SIA_house_speaker_banner_2_2"
+ SIA_parliament_speaker_banner_3.1: "£GFX_SIA_house_speaker_banner_3_1"
  SIA_parliament_speaker_banner_4.1: "£GFX_SIA_house_speaker_banner_4_1"
  SIA_parliament_speaker_banner_6.1: "£GFX_SIA_house_speaker_banner_6_1"
  SIA_parliament_speaker_banner_11.1: "£GFX_SIA_house_speaker_banner_11_1"
+ SIA_parliament_speaker_banner_12.1: "£GFX_SIA_house_speaker_banner_12_1"
  
  SIA_parliament_speaker_name_2.1: "Pichet Chuamuangpan"
  SIA_parliament_speaker_name_2.2: "Wan Muhamad Noor Matha"
+ SIA_parliament_speaker_name_3.1: "Padipat Suntiphada"
  SIA_parliament_speaker_name_4.1: "Chuan Leekpai"
  SIA_parliament_speaker_name_6.1: "Sophon Saram"
  SIA_parliament_speaker_name_11.1: "Witthaya Kaewparadai"
+ SIA_parliament_speaker_name_12.1: "Sathira Pueakpraphan"
  
  SIA_parliament_speaker_party_ptp: "£GFX_phua_thai §RPheu Thai Party§!"
+ SIA_parliament_speaker_party_mfp: "£GFX_orange_party_2 §OMove Forward Party§!"
  SIA_parliament_speaker_party_prachachat: "£GFX_prachachat §YPrachachat Party§!"
  SIA_parliament_speaker_party_dp: "£GFX_democrat §CDemocrat Party§!"
  SIA_parliament_speaker_party_bjt: "£GFX_bhumjaithai §1Bhumjaithai Party§!"
  SIA_parliament_speaker_party_utn: "£GFX_united_thai_nation §PUnited Thai Nation Party§!"
+ SIA_parliament_speaker_party_kt: "£GFX_kla_tham §GKla Tham§!"
  
  
  
@@ -2054,7 +2061,38 @@
  SIA_fund_ev_industry: "Fund EV Industry"
 
  SIA_coronavirus_category: "COVID-19 Outbreak"
- SIA_coronavirus_category_desc: "\n\n\n\n\n£GFX_SIA_covid_banner\n\n\n\n\n\n\n\nThailand became the first country outside China to report a case of the COVID-19 virus on 13 January 2020, marking an early warning of the disease's global spread. \nIn light of this development, it is essential that we act decisively to contain the outbreak and ensure the safety and well-being of our citizens.\n\nThe Current Status of the Outbreak is: [SIA_covid_status]"
+ 
+ SIA_twin_crisis_cat: "The Twin Crisis"
+ SIA_twin_crisis_cat_desc: "§Y§!"
+ SIA_coronavirus_category_desc: "\n\n\n\n\n£GFX_SIA_covid_banner\n\n\n\n\n\n\n\nThailand became the first country outside China to report a case of the COVID-19 virus on 13 January 2020, marking an early warning of the disease's global spread. \nIn light of this development, it is essential that we act decisively to contain the outbreak and ensure the safety and well-being of our citizens.\n\nThe Current Status of the Outbreak is: [SIA_covid_status]\n\n\n-------------------------------------------------------------------------------------------\n"
+ SIA_oil_crisis_cat_desc: "Our nation is facing the effects of the global oil crisis. Instability in Saudi Arabia have disrupted global energy markets, causing oil prices to surge worldwide.\n\nThe Ministry of Energy has stated that the government still possesses sufficient oil reserves to meet the nation's essential needs. However, these reserves are not unlimited, and supplies are dwindling as global disruptions threaten to cripple the economy. Immediate action is essential to prevent the situation from spiraling out of control.\n\n§YTotal Accumulated Days§!: §g[?SIA_total_oil_stockpiled_days]§!"
+ SIA_oil_crisis_cat_title: "§YThe Oil Crisis§!"
+ SIA_covid_title: "§YCoronavirus Pandemic§!"
+ SIA_policy_title_text: "§YCrisis Policy§!"
+ SIA_policy_desc_text: "Though the situation is very urgent, we are unprepared to fight a crisis of this magnitude. We will have to formulate a strategy on how the ministers should act and which issue to prioritize."
+ SIA_policy_title_line_separate: "-------------------------------------------------------------------------------------------"
+ SIA_policy_status_text: "Current §CStrategy§!: [SIATwinCrisisStrategy]\n\nCurrent §YFocus Progress§!: §C[?SIA_days_auto_remain]§!/§Y[?SIA_constant_days_auto]§!\n\nCurrent §gPriority§!: [SIATwinCrisisPriority]"
+ SIA_tc_strategy_1: "§YDistributed§! - §LWe will finish 2 focuses every 70 Days§!"
+ SIA_tc_strategy_2: "§CConcentrated§! - §LWe will finish 1 focus every 35 Days§!"
+ SIA_tc_focus_oil_text: "§LFocus on the §YOil Crisis§!"
+ SIA_tc_focus_covid_text: "§LFocus on the§! §RPandemic§!"
+ SIA_tc_focus_nothing_text: "§gNo Priority§!"
+ SIA_shift_strategy_concentrated: "§CStrategy§!: Shift to §CConcentrated§!"
+ SIA_shift_strategy_dispersed: "§CStrategy§!: Shift to §YDistributed§!"
+ SIA_shift_priority_oil_crisis: "§gPriority§!: Shift to the §YOil Crisis§!"
+ SIA_shift_priority_covid: "§gPriority§!: Shift to the§! §RPandemic§!"
+ SIA_shift_priority_nothing: "§gPriority§!: Shift to §gNo Priority§!"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  SIA_the_pandemic_worsens_mission: "The Pandemic Worsens"
  SIA_the_pandemic_lessens_mission: "The Pandemic Lessens"
  
@@ -2137,30 +2175,6 @@
  SIA_demonstrate_infront_of_the_ptt_headquarters: "Demonstrate Infront of the PTT Headquarters"
  SIA_demonstrate_infront_of_the_ptt_headquarters_desc: "\n\n\n\n\n£GFX_protests_in_front_of_ptt_hq\n\n\n\n\n\nWe will organize a demonstration against PTT Public Company Limited, urging the company to prioritize the public interest over corporate profits during this period of economic hardship."
  
-
- SIA_government_action_1: "§YGovernment§!: Establish CCSA"
- SIA_government_action_2: "§YGovernment§!: Declare State of Emergency"
- SIA_government_action_3: "§YGovernment§!: Deal With the Oil Crisis"
- SIA_government_action_4: "§YGovernment§!: Information Operations"
- SIA_government_action_5: "§YGovernment§!: Utilize the Media"
- SIA_government_action_6: "§YGovernment§!: Secured Support from Conservatives"
- SIA_government_action_7: "§YGovernment§!: Thailand's Petrol Diplomacy"
- SIA_government_action_8: "§YGovernment§!: Persecute the Agitators"
- SIA_government_action_9: "§YGovernment§!: Organize Counter Protests"
- SIA_government_action_10: "§YGovernment§!: Half Payment Policy"
- SIA_government_action_11: "§YGovernment§!: Deploy the Riot Police"
-
- SIA_protestor_action_1: "§RProtestors§!: $SIA_begin_student_activism$"
- SIA_protestor_action_2: "§RProtestors§!: $SIA_petrol_demonstrations$"
- SIA_protestor_action_3: "§RProtestors§!: $SIA_social_media_activism$"
- SIA_protestor_action_4: "§RProtestors§!: $SIA_a_leftist_united_front$"
- SIA_protestor_action_5: "§RProtestors§!: $SIA_workers_union_strikes$"
- SIA_protestor_action_6: "§RProtestors§!: $SIA_khana_ratsadon_reborn$"
- SIA_protestor_action_7: "§RProtestors§!: $SIA_long_march_through_the_institutions$"
- SIA_protestor_action_8: "§RProtestors§!: $SIA_fight_the_arrests$"
- SIA_protestor_action_9: "§RProtestors§!: $SIA_denouced_the_extremists$"
- SIA_protestor_action_10: "§RProtestors§!: $SIA_the_people_wrath$"
- 
  SIA_protests_category: "Anti Government Protests"
  SIA_protests_category_desc: "\n\n\n\n\n£GFX_SIA_protest_banner\n\n\n\n\n\n\n\nThe Constitutional Court's dissolution of the Future Forward Party sparked widespread outrage, particularly among younger Thais who saw it as an attempt to suppress political opposition. Combined with growing dissatisfaction with the government, the ruling triggered a wave of political activism and demonstrations.\n\nLed primarily by students and young people, with support from some labor unions and opposition parties, the movement is highly decentralized, relying on social media to organize events, share information, and coordinate actions.\n\nCurrent §OIntensity§! of the Protests: \n§O[SIA_protest_status]§!\n\nCurrently we are supporting: [SIAGetSideSupported]"
  SIA_the_protests_intensify: "The Protests Intensify"
@@ -2223,13 +2237,9 @@
  SIA_unify_the_movement: "Unify the Movement"
  
  
- 
- 
- SIA_oil_crisis_cat: "The Oil Crisis"
- SIA_oil_crisis_cat_desc: "Our nation is facing the effects of the global oil crisis. Instability in Saudi Arabia have disrupted global energy markets, causing oil prices to surge worldwide.\n\nThe Ministry of Energy has stated that the government still possesses sufficient oil reserves to meet the nation's essential needs. However, these reserves are not unlimited, and supplies are dwindling as global disruptions threaten to cripple the economy. Immediate action is essential to prevent the situation from spiraling out of control.\n\n§YTotal Accumulated Days§!: §g[?SIA_total_oil_stockpiled_days]§!"
  SIA_oil_in_reserves_mission: "Oil in Reserves"
  SIA_oil_in_reserves_mission_desc: "Our oil reserves are running dangerously low. If the timer runs out, the crisis will worsen."
- SIA_oil_in_reserves_mission_tt: "For the §RCrisis§! to §Gfade§!, we must have at least §Y600 days§! of §YTotal Accumulated Days§! §Cin order to reassure the people§!.\n\n§OHowever§!, if the §Yelections§! in the §Y@USA United States§! has §Rhappened§!, we will strike a deal to end the Oil Crisis but it §Rwill not raise the approval of our people§! as it has been too late.\n"
+ SIA_oil_in_reserves_mission_tt: "For the §RCrisis§! to §Gfade§!, we must have at least §Y600 days§! of §YTotal Accumulated Days§! §Cin order to reassure the people§!.\n\n§OHowever§!, if the §Ysituation§! in the §Y@USA United States§! has §Rcollapsed§!, we will strike a deal to end the Oil Crisis but it §Rwill not raise the approval of our people§! as it has been too late.\n"
  SIA_oil_distribution_to_stations: "Oil Distribution to Gas Stations"
  SIA_truckers_start_protesting: "Truckers Start Protesting"
  
@@ -2238,7 +2248,7 @@
  SIA_empty_oil_reserves_causes_damage_mission_tt2: "§g§YThe Oil Crisis§! will go back to the first level.§!"
  
  
- SIA_russian_oil_deal: "Russian Oil Deal"
+ SIA_russian_oil_deal: "@SOV Russian Oil Deal"
  SIA_russian_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_Prayut_Putin\n\n\n\n\n\nThailand currently does not import oil from Russia due to complex logistical challenges and financial payment hurdles. However, the escalating global energy crisis and skyrocketing domestic fuel prices have pushed the government to reconsider importing Russian oil as a viable economic alternative.\n\nThe Ministry of Energy is prepared to enter talks to buy crude oil from Russia to make up for potential supply shortages."
  
  SIA_african_oil_deal: "PTT Exploration and Production in @ALG @MZBAfrica"
@@ -2247,10 +2257,13 @@
  SIA_african_oil_deal_2: "Further PTT Exploration and Production in @ALG @MZBAfrica"
  SIA_african_oil_deal_2_desc: ""
  
- SIA_increase_american_oil_imports: "Increase American Oil Imports"
+ SIA_increase_american_oil_imports: "Increase @USA American Oil Imports"
  SIA_increase_american_oil_imports_desc: "[SIAJoeAndTrump]Thailand currently imports a limited volume of oil from the United States due to the higher shipping costs associated with long-distance transpacific logistics and the fact that domestic refineries are traditionally calibrated for Middle Eastern crude. However, given the situation in the Middle East and the need to diversify our energy sources, we should consider significantly increasing oil imports from the United States as a strategic measure."
  SIA_joe_biden_deal: "\n\n\n\n\n£GFX_SIA_Prayut_and_Brandon\n\n\n\n\n\n"
  SIA_trump_deal: "\n\n\n\n\n£GFX_SIA_Prayut_Trump\n\n\n\n\n\n"
+ 
+ SIA_import_from_kazakhstan: "Import From @KAZ Kazakhstan"
+ SIA_negotiate_with_brazil: "Negotiate With @BRA Brazil"
  
  SIA_enact_oil_rationing_measures: "Enact Oil Rationing Measures"
  SIA_enact_oil_rationing_measures_desc: ""
@@ -2270,10 +2283,10 @@
  SIA_subsidize_solar_energy: "Subsidize Solar Energy"
  SIA_subsidize_solar_energy_desc: "To reduce dependence on imported fossil fuels and strengthen energy security, the government will establish a national Solar Energy Transition Fund, providing low-interest loans, grants, and tax incentives for households, businesses, and farms to install solar panels. The fund will also support the development of utility-scale solar farms to expand renewable electricity generation nationwide."
  
- SIA_oil_cooperation_with_singapore: "Oil Cooperation with Singapore"
+ SIA_oil_cooperation_with_singapore: "Oil Cooperation with @SIG Singapore"
  SIA_oil_cooperation_with_singapore_desc: "Thailand could strengthen energy cooperation with Singapore to secure reliable supplies of refined petroleum products. The partnership would expand fuel imports, improve stockpiling, and enhance coordination on energy logistics, leveraging Singapore's role as Asia's leading oil trading and refining hub."
  
- SIA_iran_oil_deal: "Iran Oil Deal"
+ SIA_iran_oil_deal: "@PER Iran Oil Deal"
  SIA_iran_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_iran_oil_deal\n\n\n\n\n\nDue to U.S.-led sanctions and banking restrictions on Iranian oil exports, Thailand does not officially import crude oil from Iran. However, relations between the two countries have remained positive. During his 2016 visit to Thailand, Iranian President Hassan Rouhani stated that Iran was prepared to expand cooperation with Thailand and welcomed efforts to revive energy cooperation under the existing petroleum memorandum of understanding between the two countries.\n\nWith growing political divisions within the United States, some countries have begun reassessing their policies toward Iran. Germany and several other nations have eased restrictions on Iranian oil imports, creating the possibility that Thailand could also explore renewed energy cooperation with Iran should international sanctions continue to weaken."
  
  SIA_saudi_civil_war: "Saudi Civil War"

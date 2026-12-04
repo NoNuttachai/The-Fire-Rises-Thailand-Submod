@@ -28,14 +28,22 @@ defined_text = {
 		}
 		localization_key = "SIA_parliament_speaker_party_ptp"
 	}     
-text = {
+	text = {
 		trigger = {
 			OR = {
 				check_variable = { SIA_house_speaker_var = 2.2 }
 			}
 		}
 		localization_key = "SIA_parliament_speaker_party_prachachat"
-	}	
+	}
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { SIA_house_speaker_var = 3.1 }
+			}
+		}
+		localization_key = "SIA_parliament_speaker_party_mfp"
+	}
 	text = {
 		trigger = {
 			OR = {
@@ -59,6 +67,14 @@ text = {
 			}
 		}
 		localization_key = "SIA_parliament_speaker_party_utn"
+	}
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { SIA_house_speaker_var = 12.1 }
+			}
+		}
+		localization_key = "SIA_parliament_speaker_party_kt"
 	}
 	text = {
 		localization_key = "SIA_parliament_speaker_party_dp"

@@ -154,7 +154,7 @@ SIA_flaming_youth_dynamic_modifier = {
 	stability_factor = SIA_flaming_youth_stability_factor_var
 }
 SIA_conservative_revolution_dynamic_modifier = { #UTN Political spirit
-	icon = "GFX_ETH_chinese_investments"
+	icon = "GFX_idea_SIA_conservative_revolution"
 	enable = {
 		always = yes
 	}

@@ -80,6 +80,17 @@ spriteTypes = {
 		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/wan.png"
 		legacy_lazy_load = no
 	}
+	#MFP Speakers
+	spriteType = {
+		name = "GFX_SIA_speaker_3.1" #Padipat Suntiphada
+		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/mfp_padipat.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_3_1"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/padipat.png"
+		legacy_lazy_load = no
+	}
 	#DP Speakers
 	spriteType = {
 		name = "GFX_SIA_speaker_4.1" #Chuan Leekpai
@@ -113,7 +124,17 @@ spriteTypes = {
 		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/witthaya.png"
 		legacy_lazy_load = no
 	}
-	
+	#KT Speakers
+	spriteType = {
+		name = "GFX_SIA_speaker_12.1" #Sathira Pueakpraphan
+		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/kt_sathira.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_house_speaker_banner_12_1"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/sathira.png"
+		legacy_lazy_load = no
+	}
 	
 	# =============================================
 	# SEAT BAR — 3-color horizontal segments

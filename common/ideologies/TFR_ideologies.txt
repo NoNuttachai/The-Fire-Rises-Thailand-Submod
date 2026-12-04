@@ -847,16 +847,6 @@ ideologies = {
 			}	
 			auth_populism = {
 			}
-			right_populist_agrarianism = { #Kla Tham
-			}
-			national_conservativism_auth = { #PPRP
-			}
-			national_conservativism_auth_utn_prayut = { #UTN - Prayut
-			}
-			national_conservativism_auth_utn_pirapan = { #UTN - Pirapan
-			}
-			national_conservativism_auth_utn_suchart = { #UTN - Suchart
-			}
 			military_democracy = {
 				can_be_randomly_selected = no
 				color = {
@@ -1018,6 +1008,16 @@ ideologies = {
 					116
 					124
 				}
+			}
+			right_populist_agrarianism = { #Kla Tham
+			}
+			national_conservativism_auth = { #PPRP
+			}
+			national_conservativism_auth_utn_prayut = { #UTN - Prayut
+			}
+			national_conservativism_auth_utn_pirapan = { #UTN - Pirapan
+			}
+			national_conservativism_auth_utn_suchart = { #UTN - Suchart
 			}
 		}
 		dynamic_faction_names = {

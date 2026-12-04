@@ -95,29 +95,16 @@ SIA_protests_category = {
 	}
 	visible_when_empty = yes
 }
-SIA_oil_crisis_cat = {
-	icon = generic_crisis
-	picture = GFX_decision_cat_SIA_oil_crisis_picture
+SIA_twin_crisis_cat = {
+	icon = GFX_decision_PRC_covid_19_cat
 	priority = 6
 	allowed = {
 		original_tag = SIA
 	}
 	visible = {
-		has_country_flag = SIA_oil_crisis_ongoing
-		NOT = { has_completed_focus = SIA_raise_our_three_fingers }
+		has_completed_focus = SIA_the_two_ministers
 	}
-	visible_when_empty = yes
-}
-SIA_coronavirus_category = {
-	icon = GFX_decision_PRC_covid_19_cat
-
-	priority = 5
-	allowed = {
-		original_tag = SIA
-	}
-	visible = {
-		has_country_flag = SIA_coronavirus_ongoing
-	}
+	scripted_gui = SIA_twin_crisis_gui
 	visible_when_empty = yes
 }
 SIA_saudi_civil_war = {

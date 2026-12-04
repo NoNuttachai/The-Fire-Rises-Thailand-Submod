@@ -32,7 +32,7 @@ guiTypes = {
 			# =============================================
 			iconType = {
 				name = "speaker_portrait"
-				position = { x = 70 y = 150 }
+				position = { x = 67 y = 150 }
 			}
 			
 			iconType = {

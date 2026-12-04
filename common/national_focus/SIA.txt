@@ -29,7 +29,7 @@ focus_tree = {
 			}
 		}
 	}
-	# Left Side - Prayut/Gov
+	# Right Side - Prayut/Gov
 	focus = {
 		id = SIA_side_with_uncle_tuu
 		icon = GFX_goal_SIA_Another_Year_with_Prayut
@@ -413,6 +413,11 @@ focus_tree = {
 			has_idea = SIA_active_protests_3
 			has_country_flag = SIA_sided_with_prayut
 		}
+		allow_branch = {
+			NOT = {
+				has_completed_focus = SIA_raise_our_three_fingers
+			}
+		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
@@ -451,6 +456,11 @@ focus_tree = {
 				has_idea = SIA_active_protests_2
 			}
 			has_country_flag = SIA_sided_with_prayut
+		}
+		allow_branch = {
+			NOT = {
+				has_completed_focus = SIA_raise_our_three_fingers
+			}
 		}
 		available_if_capitulated = yes
 		
@@ -529,6 +539,7 @@ focus_tree = {
 		available = {
 			#is_completed_by_event = yes
 			has_country_flag = SIA_raise_trigger
+			
 		}
 		
 		available_if_capitulated = yes
@@ -577,11 +588,33 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		available = {
 			has_country_flag = SIA_sided_with_protests
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+					NOT = { has_completed_focus = SIA_organize_fuel_protests }
+				}
+				has_country_flag = SIA_protest_auto_timer
+			}
 		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+				}
+				add_days_mission_timeout = {
+					mission = SIA_the_protests_intensify
+					days = -15
+				}
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.075
+				}
+			}
+			else = {
 			
+			}
 		}
 	}
 	focus = {
@@ -597,7 +630,13 @@ focus_tree = {
 		}
 		available = {
 			has_country_flag = SIA_sided_with_protests
-			
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+					NOT = { has_completed_focus = SIA_begin_student_activism }
+				}
+				has_country_flag = SIA_protest_auto_timer
+			}
 		}
 		available_if_capitulated = yes
 		
@@ -640,20 +679,43 @@ focus_tree = {
 		}
 		available = {
 			has_country_flag = SIA_sided_with_protests
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+					NOT = { has_completed_focus = SIA_galvanize_the_left }
+				}
+				has_country_flag = SIA_protest_auto_timer
+			}
 		}
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			add_days_mission_timeout = {
-				mission = SIA_the_protests_intensify
-				days = -30
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+				}
+				add_days_mission_timeout = {
+					mission = SIA_the_protests_intensify
+					days = -15
+				}
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.075
+				}
 			}
-			add_power_balance_value = {
-				id = SIA_power_balance
-				value = -0.05
+			else = {
+				add_days_mission_timeout = {
+					mission = SIA_the_protests_intensify
+					days = -30
+				}
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.05
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				unlock_decision_tooltip = SIA_radicalize_the_movement
 			}
-			custom_effect_tooltip = generic_skip_one_line_tt
-			unlock_decision_tooltip = SIA_radicalize_the_movement
+			
 		}
 	}	
 	focus = {
@@ -670,9 +732,31 @@ focus_tree = {
 		available_if_capitulated = yes
 		available = {
 			has_country_flag = SIA_sided_with_protests
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+					NOT = { has_completed_focus = SIA_khana_ratsadon_reborn }
+				}
+				has_country_flag = SIA_protest_auto_timer
+			}
 		}
 		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+				}
+				add_days_mission_timeout = {
+					mission = SIA_the_protests_intensify
+					days = -15
+				}
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.075
+				}
+			}
+			else = {
 			
+			}
 		}
 	}
 	
@@ -689,9 +773,31 @@ focus_tree = {
 		available_if_capitulated = yes
 		available = {
 			has_country_flag = SIA_sided_with_protests
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+					NOT = { has_completed_focus = SIA_secure_international_support }
+				}
+				has_country_flag = SIA_protest_auto_timer
+			}
 		}
 		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = SIA_side_with_uncle_tuu
+				}
+				add_days_mission_timeout = {
+					mission = SIA_the_protests_intensify
+					days = -15
+				}
+				add_power_balance_value = {
+					id = SIA_power_balance
+					value = -0.075
+				}
+			}
+			else = {
 			
+			}
 		}
 	}
 	focus = {
@@ -852,6 +958,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		
 		completion_reward = {
+			unlock_decision_category_tooltip = SIA_twin_crisis_cat
 			custom_effect_tooltip = SIA_the_two_ministers_tt
 			country_event = thai_events.106
 			add_political_power = 25
@@ -938,6 +1045,7 @@ focus_tree = {
 			unlock_decision_tooltip = SIA_russian_oil_deal
 			unlock_decision_tooltip = SIA_increase_american_oil_imports
 			unlock_decision_tooltip = SIA_oil_cooperation_with_singapore
+			unlock_decision_tooltip = SIA_import_from_kazakhstan
 		}
 	}
 	focus = {
@@ -974,6 +1082,7 @@ focus_tree = {
 			}
 			add_to_variable = { SIA_total_oil_stockpiled_days = 30 }
 			unlock_decision_tooltip = SIA_african_oil_deal
+			unlock_decision_tooltip = SIA_negotiate_with_brazil
 		}
 	}
 	focus = {

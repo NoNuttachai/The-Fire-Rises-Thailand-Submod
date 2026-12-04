@@ -1,5 +1,6 @@
 SIA_auto_do_focus_protest_side = { #For siding with Prayut
 	set_variable = { SIA_protest_days_tick = 42 }
+	set_variable = { SIA_protest_days_tick_var = 0 }
 	random_list = {
 		1 = {
 			modifier = {  #Ban if focus is already finished
@@ -101,10 +102,10 @@ SIA_auto_do_focus_protest_side_effects = {
 	}
 }
 SIA_auto_opposition_tick = {
-	add_to_variable = { SIA_protest_days_tick = -1 }
+	add_to_variable = { SIA_protest_days_tick_var = 1 }
 	if = {
 		limit = {
-			check_variable = { SIA_protest_days_tick = 0 }
+			check_variable = { SIA_protest_days_tick_var = SIA_protest_days_tick }
 		}
 		SIA_auto_do_focus_protest_side_effects = yes
 		SIA_auto_do_focus_protest_side = yes
@@ -176,19 +177,14 @@ SIA_auto_do_ministers_focus = { #For siding with Prayut
 	}
 }
 SIA_auto_minister_tick = {
+	add_to_variable = { SIA_days_auto_remain = 1 }
 	if = {
 		limit = {
-			check_variable = { SIA_days_auto_remain = 0 }
-		}
-		set_variable = { SIA_days_auto_remain = SIA_constant_days_auto }
-	}
-	add_to_variable = { SIA_days_auto_remain = -1 }
-	if = {
-		limit = {
-			check_variable = { SIA_days_auto_remain = 0 }
+			check_variable = { SIA_days_auto_remain = SIA_constant_days_auto }
 		}
 		SIA_auto_ministers_focus_apply_effects = yes
 		SIA_auto_do_ministers_focus = yes
+		set_variable = { SIA_days_auto_remain = 0 }
 	}
 	
 }

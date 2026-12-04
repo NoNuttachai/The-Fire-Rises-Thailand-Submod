@@ -1,0 +1,78 @@
+guiTypes = {
+	
+	containerWindowType = {
+		name = "SIA_twin_crisis_container"
+		position = { x = 0 y = 0 }
+		size = { width = 470 height = 900 }
+		
+		instantTextBoxType = {
+			name = "SIA_covid_title"
+			position = { x = 100 y = -5 }
+			font = "VCR02_26"
+			maxwidth = 375
+			text = SIA_covid_title
+			format = left
+		}
+		instantTextBoxType = {
+			name = "SIA_covid_desc"
+			position = { x = 15 y = 30 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_coronavirus_category_desc
+			format = left
+		}
+		iconType = {
+			name = "SIA_oil_crisis_picture"
+			position = { x = 15 y = 430 }
+			quadTextureSprite = "GFX_decision_cat_SIA_oil_crisis_picture"
+		}
+		instantTextBoxType = {
+			name = "SIA_oil_crisis_title"
+			position = { x = 150 y = 390 }
+			font = "VCR02_26"
+			maxwidth = 375
+			text = SIA_oil_crisis_cat_title
+			format = left
+		}
+		instantTextBoxType = {
+			name = "SIA_oil_crisis_desc"
+			position = { x = 125 y = 430 }
+			font = "VCR02_12"
+			maxwidth = 375
+			text = SIA_oil_crisis_cat_desc
+			format = left
+		}
+		instantTextBoxType = {
+			name = "SIA_line_separate"
+			position = { x = 15 y = 660 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_policy_title_line_separate
+			format = left
+		}
+		instantTextBoxType = {
+			name = "SIA_policy_title"
+			position = { x = 165 y = 680 }
+			font = "VCR02_26"
+			maxwidth = 375
+			text = SIA_policy_title_text
+			format = left
+		}
+		instantTextBoxType = {
+			name = "SIA_policy_desc"
+			position = { x = 15 y = 720 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_policy_desc_text
+			format = center
+		}
+		instantTextBoxType = {
+			name = "SIA_policy_status"
+			position = { x = 15 y = 790 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_policy_status_text
+			format = left
+		}
+	}
+}

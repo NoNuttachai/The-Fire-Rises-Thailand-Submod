@@ -341,3 +341,33 @@ defined_text = {
 		localization_key = SIA_side_with_uncle_tuu_original
 	}
 }
+defined_text = {
+	name = SIATwinCrisisStrategy
+	text = {
+		trigger = {
+			check_variable = { SIA_auto_style = 1 }
+		}
+		localization_key = SIA_tc_strategy_1
+	}
+	text = {
+		localization_key = SIA_tc_strategy_2
+	}
+}
+defined_text = {
+	name = SIATwinCrisisPriority
+	text = {
+		trigger = {
+			check_variable = { SIA_tc_prio = 1 }
+		}
+		localization_key = SIA_tc_focus_oil_text
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_tc_prio = 2 }
+		}
+		localization_key = SIA_tc_focus_covid_text
+	}
+	text = {
+		localization_key = SIA_tc_focus_nothing_text
+	}
+}
