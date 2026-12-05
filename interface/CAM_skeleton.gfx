@@ -68,5 +68,35 @@ spriteTypes = {
 		name = "GFX_CAM_Norodom_Chakravuth"
 		texturefile = "gfx/leaders/Occupied_CAM/CAM_Norodom_Chakravuth.png"
 		legacy_lazy_load = no
+	} 
+	spriteType = {
+		name = "GFX_CAM_Kem_Sokkha"
+		texturefile = "gfx/leaders/Occupied_CAM/CAM_Kem_Sokkha.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CAM_Sar_Kheng"
+		texturefile = "gfx/leaders/Occupied_CAM/CAM_Sar_Kheng.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CAM_Chea_Sophara"
+		texturefile = "gfx/leaders/Occupied_CAM/CAM_Chea_Sophara.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_CAM_Som_Ek"
+		texturefile = "gfx/leaders/Occupied_CAM/CAM_Som_Ek.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_Jerdwut_Kraprayoon"
+		texturefile = "gfx/leaders/Occupied_CAM/SIA_Jerdwut_Kraprayoon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_Pisanu_Suvanajata"
+		texturefile = "gfx/leaders/Occupied_CAM/SIA_Pisanu_Suvanajata.png"
+		legacy_lazy_load = no
 	}
 }

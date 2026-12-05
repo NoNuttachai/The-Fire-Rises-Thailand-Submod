@@ -65,6 +65,62 @@ characters = {
 			ideology = reformist_socialism
 		}
 	}
+	CAM_Kem_Sokkha = { 
+		name = CAM_Kem_Sokkha
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_Kem_Sokkha.png"
+			} 
+		}
+		country_leader = {
+			ideology = centrist
+		}
+	}
+	CAM_Norodom_Chakravuth = {
+		name = CAM_Norodom_Chakravuth
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_Norodom_Chakravuth.png"
+			} 
+		}
+		country_leader = {
+			ideology = classical_liberalism
+		}
+	}
+	CAM_Sar_Kheng = {
+		name = CAM_Sar_Kheng
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_Sar_Kheng.png"
+			} 
+		}
+		country_leader = {
+			ideology = hybrid_regime
+		}
+	}
+	CAM_Chea_Sophara = {
+		name = CAM_Chea_Sophara
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_Chea_Sophara.png"
+			} 
+		}
+		country_leader = {
+			ideology = hybrid_regime
+		}
+	}
+	CAM_Som_Ek = {
+		name = CAM_Som_Ek
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_Som_Ek.png"
+			} 
+		}
+		country_leader = {
+			ideology = radical_nationalism
+		}
+	}
+	#Thai Ambassador and his little Army
 	SIA_Cherdkiat_Atthakor = {
 		name = SIA_Cherdkiat_Atthakor
 		portraits = {
@@ -86,6 +142,38 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/Occupied_CAM/SIA_Tull_Traisorat.png"
+			} 
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { always = no } 
+		}
+	}
+	SIA_Jerdwut_Kraprayoon = {
+		name = SIA_Jerdwut_Kraprayoon
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/SIA_Jerdwut_Kraprayoon.png"
+			} 
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = { always = no } 
+		}
+	}
+	SIA_Pisanu_Suvanajata = {
+		name = SIA_Pisanu_Suvanajata
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/SIA_Pisanu_Suvanajata.png"
 			} 
 		}
 		corps_commander = {
