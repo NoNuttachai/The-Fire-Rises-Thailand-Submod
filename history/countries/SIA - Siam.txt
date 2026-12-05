@@ -76,6 +76,8 @@ recruit_character = SIA_Kittinant_Chinsamran_char
 recruit_character = SIA_Preecha_Chan_o_cha_char
 recruit_character = SIA_Cherdkiat_Atthakor
 recruit_character = SIA_Tull_Traisorat
+recruit_character = SIA_Jerdwut_Kraprayoon
+recruit_character = SIA_Pisanu_Suvanajata
 
 add_ideas = {
 	SIA_gdp_fix_new

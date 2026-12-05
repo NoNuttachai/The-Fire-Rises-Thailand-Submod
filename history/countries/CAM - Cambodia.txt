@@ -41,6 +41,12 @@
     recruit_character = CAM_Rong_Chhun
     recruit_character = CAM_Sam_Serey
     recruit_character = CAM_Chea_Mony
+	recruit_character = CAM_Kem_Sokkha
+	recruit_character = CAM_Norodom_Chakravuth
+	recruit_character = CAM_Sar_Kheng
+	recruit_character = CAM_Chea_Sophara
+	recruit_character = CAM_Som_Ek
+	recruit_character = CAM_Sam_Rainsy
 
 	set_technology = {
 		## Infantry ##

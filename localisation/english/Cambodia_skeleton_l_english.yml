@@ -27,6 +27,26 @@
  thai_cambodia.6.d: "Placeholder text"
  thai_cambodia.6.a: "Count the ballots"
  
+ thai_cambodia.7.t: "Mony rolls on if he can repeal ban"
+ thai_cambodia.7.d: "Placeholder text"
+ thai_cambodia.7.a: "Rolls"
+ 
+ thai_cambodia.8.t: "Unhappy people roll if they want to do coup or nah"
+ thai_cambodia.8.d: "Placeholder text"
+ thai_cambodia.8.a: "Rolls"
+ 
+ thai_cambodia.85.t: "Tea Banh Coup"
+ thai_cambodia.85.d: "Bad for us"
+ thai_cambodia.85.a: "That crazy"
+ 
+ thai_cambodia.87.t: "Tea Banh retirement or nah"
+ thai_cambodia.87.d: "Bad for us"
+ thai_cambodia.87.a: "That crazy...not!"
+ 
+ thai_cambodia.9.t: "2032 election"
+ thai_cambodia.9.d: "Good for us"
+ thai_cambodia.9.a: "Count the Ballots"
+ 
  #Thailand Events aka Someone actually need to write this! -Logi
  
  thai_cambodia.101.t: "Placeholder text"
@@ -56,16 +76,6 @@
  thai_cambodia.42.d: "Placeholder text"
  thai_cambodia.42.a: "Report Received"
  
- thai_cambodia.51.t: "Hun Sen concede to Protester"
- thai_cambodia.51.d: "Placeholder text"
- thai_cambodia.51.a: "Le thing happen...?"
- thai_cambodia.51.b: "Le thing happen...?"
- 
- thai_cambodia.52.t: "Hun Sen declare martial law"
- thai_cambodia.52.d: "Placeholder text"
- thai_cambodia.52.a: "Le thing happen...?"
- thai_cambodia.52.b: "Le thing happen...?"
- 
  thai_cambodia.61.t: "Hun Many won, nothingburger"
  thai_cambodia.61.d: "Placeholder text"
  thai_cambodia.61.a: "Nothing ever Happen"
@@ -75,6 +85,42 @@
  thai_cambodia.62.a: "Reach out to Phnom Penh"
  CAM_sway_side: "§gIf we played our card correctly, Cambodia could be swayed to our preferred faction.§!"
  
+ #News event
+ thai_cambodia.51.t: "Hun Sen concede to Protester"
+ thai_cambodia.51.d: "Placeholder text"
+ thai_cambodia.51.a: "Le thing happen...?"
+ thai_cambodia.51.b: "Le thing happen...?"
+ 
+ thai_cambodia.52.t: "Hun Sen declare martial law"
+ thai_cambodia.52.d: "Placeholder text"
+ thai_cambodia.52.a: "Le thing happen...?"
+ thai_cambodia.52.b: "Le thing happen...?"
+
+ thai_cambodia.86.t: "Military Coup in Phnom Penh" 
+ thai_cambodia.86.d: "Bro another coup strucked Southeast Asia" 
+ thai_cambodia.86.a: "Cursed Region??" 
+ 
+ #Report Events
+ Thai_Cambodia_Report.1.t: "Diplomat Rotation"
+ Thai_Cambodia_Report.1.d: "Excerpt from Royal Thai Embassy in Phnom Penh:\n\nMr. Cherdkiat Atthakor, Ambassador of Thailand to Cambodia, paid a farewell visit to Samdech Akka Moha Sena Padei Techo HUN SEN, Acting Head of State and President of the Cambodian Senate. The visit marked the occasion of the Ambassador's end of his mission in Cambodia.\n\nDuring the meeting, both sides emphasised on strong and close relations between Thailand and Cambodia in all areas, which has now been elevated to a strategic partnership. The discussion covered various issues of mutual interests and benefits such as bilateral trade, investment, cultural linkage, tourism promotion, partnership for development and cooperation in regional frameworks i.e. ACMECS and ASEAN" 
+ Thai_Cambodia_Report.1.a: "Acknowledged"
+ SIA_Ambassador_Replacement: "§g§BCherdkiat Atthakor§! will be replaced by §BTull Traisorat§!§!"
+
+ Thai_Cambodia_Report.2.t: "New Ambassador"
+ Thai_Cambodia_Report.2.d: "Excerpt from Royal Thai Embassy in Phnom Penh:\n\nMr. Tull Traisorat presented the Letter of Credence to Samdech Akka Moha Sena Padei Techo Hun Sen, Acting Head of State of Cambodia, accrediting him as the Ambassador Extraordinary and Plenipotentiary of the Kingdom of Thailand to the Kingdom of Cambodia.\n\nThe Ceremony took place at the Senate House. Samdech Akka Moha Sena Padei Techo Hun Sen commended the close cooperation at all levels between Thailand and Cambodia while Ambassador Traisorat is honoured to assume his post during the special year of the 75th anniversary of the diplomatic relations between Thailand and Cambodia.\n\nHe reaffirmed his commitment to further enhance Thai-Cambodian relations in all dimensions and all sectors - government, private sector, and people-to-people." 
+ Thai_Cambodia_Report.2.a: "Acknowledged"
+ 
+ Thai_Cambodia_Report.3.t: "Embassy Returned to Phnom Penh" 
+ Thai_Cambodia_Report.3.d: "We had returned " 
+ Thai_Cambodia_Report.3.a: "Acknowledged"
+ SIA_Ambassador_Appointment: "§g§BPisanu Suvanajata§! will be appointed ambassador to Kingdom of Cambodia§!"
+ 
+ Thai_Cambodia_Report.4.t: "Warn of Coup" 
+ Thai_Cambodia_Report.4.d: "There is nothing we can do, all we can do is evacuate our peoples back to Thailand." 
+ Thai_Cambodia_Report.4.a: "Acknowledged"
+ CAM_locked: "§gThe Situation in Cambodia is now out of our control.§!"
+ 
+ #Characters
  CAM_Heng_Pov: "Heng Pov"
  CAM_Ke_Kim_Yan: "Ke Kim Yan"
  CAM_Pao_Vorn: "Pao Vorn"
@@ -91,14 +137,8 @@
  CAM_Norodom_Chakravuth: "Norodom Chakravuth"
  CAM_Chea_Sophara: "Chea Sophara"
  CAM_Som_Ek: "Som Ek"
- 
- Thai_Cambodia_Report.1.t: "Diplomat Rotation"
- Thai_Cambodia_Report.1.d: "Excerpt from Royal Thai Embassy in Phnom Penh:\n\nMr. Cherdkiat Atthakor, Ambassador of Thailand to Cambodia, paid a farewell visit to Samdech Akka Moha Sena Padei Techo HUN SEN, Acting Head of State and President of the Cambodian Senate. The visit marked the occasion of the Ambassador's end of his mission in Cambodia.\n\nDuring the meeting, both sides emphasised on strong and close relations between Thailand and Cambodia in all areas, which has now been elevated to a strategic partnership. The discussion covered various issues of mutual interests and benefits such as bilateral trade, investment, cultural linkage, tourism promotion, partnership for development and cooperation in regional frameworks i.e. ACMECS and ASEAN" 
- Thai_Cambodia_Report.1.a: "Acknowledged"
- SIA_Ambassador_Replacement: "§g§BCherdkiat Atthakor§! will be replaced by §BTull Traisorat§!§!"
- Thai_Cambodia_Report.2.t: "New Ambassador"
- Thai_Cambodia_Report.2.d: "Excerpt from Royal Thai Embassy in Phnom Penh:\n\nMr. Tull Traisorat presented the Letter of Credence to Samdech Akka Moha Sena Padei Techo Hun Sen, Acting Head of State of Cambodia, accrediting him as the Ambassador Extraordinary and Plenipotentiary of the Kingdom of Thailand to the Kingdom of Cambodia.\n\nThe Ceremony took place at the Senate House. Samdech Akka Moha Sena Padei Techo Hun Sen commended the close cooperation at all levels between Thailand and Cambodia while Ambassador Traisorat is honoured to assume his post during the special year of the 75th anniversary of the diplomatic relations between Thailand and Cambodia.\n\nHe reaffirmed his commitment to further enhance Thai-Cambodian relations in all dimensions and all sectors - government, private sector, and people-to-people." 
- Thai_Cambodia_Report.2.a: "Acknowledged"
+ CAM_Hun_Many: "Hun Many"
+ CAM_Sam_Rainsy: "Sam Rainsy"
  
  #cosmetic
  CAM_republic: "Republic of Cambodia"
@@ -157,6 +197,9 @@
  
  CAM_HRP: "Human Rights Party"
  CAM_HRP_short: "HRP"
+ 
+ CAM_FUNCINPEC: "National United Front for an Independent, Neutral, Peaceful and Cooperative Cambodia"
+ CAM_FUNCINPEC_short: "FUNCINPEC"
  
  CAM_Junta_RCA: "Royal Cambodian Army"
  CAM_Junta_RCA_short: "RCA"

@@ -1,0 +1,100 @@
+
+Remove_all_CAM_pm = {
+         clr_country_flag = CAM_Hun_Many
+         clr_country_flag = CAM_Chea_Mony
+		 clr_country_flag = CAM_Heng_Pov
+		 clr_country_flag = CAM_Ke_Kim_Yan
+		 clr_country_flag = CAM_Pao_Vorn
+		 clr_country_flag = CAM_Rong_Chhun
+		 clr_country_flag = CAM_Sam_Serey
+		 clr_country_flag = CAM_Chea_Mony
+		 clr_country_flag = CAM_Kem_Sokkha
+		 clr_country_flag = CAM_Norodom_Chakravuth
+		 clr_country_flag = CAM_Sar_Kheng
+		 clr_country_flag = CAM_Chea_Sophara
+		 clr_country_flag = CAM_Som_Ek
+		 clr_country_flag = CAM_Sam_Rainsy
+		 clr_country_flag = CAM_Tea_Banh
+		 clr_country_flag = CAM_Tea_Seiha
+		 clr_country_flag = CAM_Vong_Pisen
+		 clr_country_flag = CAM_Pol_Saroeun
+}
+
+Tilt_Cambodia_to_Opposite_Power = {
+    if = {
+	   limit = {
+	      CAM = {
+		    is_in_faction = yes
+		  }
+	   }
+	    if = {
+	      limit = {
+		     CAM = { is_in_faction_with = JAP }
+		  }
+		  leave_faction = yes
+		  subtract_from_variable = { global.JAP_influence_CAM_var = 1 }
+		  add_to_variable = { global.PRC_influence_CAM_var = 1 }
+		  add_to_faction = PRC
+		}
+	    if = {
+	      limit = {
+		     CAM = { is_in_faction_with = PRC }
+		  }
+		  leave_faction = yes
+		  subtract_from_variable = { global.PRC_influence_CAM_var = 1 }
+		  add_to_variable = { global.JAP_influence_CAM_var = 1 }
+		  add_to_faction = JAP
+		}
+	}
+	else = {
+		if = {
+		  limit = {
+		     check_variable = { global.JAP_influence_SIA_var = global.PRC_influence_SIA_var }
+		  }
+		  random_list = {
+		       1 = {
+			     add_to_variable = { global.JAP_influence_SIA_var = 0.05 }
+			   }
+			   1 = {
+			     add_to_variable = { global.PRC_influence_SIA_var = 0.05 }
+			   }
+		  }
+		}
+		if = {
+		  limit = {
+		    check_variable = { global.JAP_influence_SIA_var > global.PRC_influence_SIA_var }
+		  }
+		  subtract_from_variable = { global.JAP_influence_CAM_var = 0.35 }
+		  add_to_variable = { global.PRC_influence_CAM_var = 0.15 }
+		  if = {
+		    limit = {
+			  check_variable = { global.PRC_influence_SIA_var > global.PRC_influence_CAM_var }
+			}
+		    subtract_from_variable = { global.PRC_influence_SIA_var = 0.1 }
+		    add_to_variable = { global.PRC_influence_CAM_var = 0.25 }
+		  }
+		  else = {
+		    subtract_from_variable = { global.PRC_influence_SIA_var = 0.05 }
+		    add_to_variable = { global.PRC_influence_CAM_var = 0.1 }
+		  }
+		}
+		if = {
+		  limit = {
+		    check_variable = { global.PRC_influence_SIA_var > global.JAP_influence_SIA_var }
+		  }
+		  subtract_from_variable = { global.PRC_influence_CAM_var = 0.35 }
+		  add_to_variable = { global.JAP_influence_CAM_var = 0.15 }
+		  if = {
+		    limit = {
+			  check_variable = { global.JAP_influence_SIA_var > global.JAP_influence_CAM_var }
+			}
+		    subtract_from_variable = { global.JAP_influence_SIA_var = 0.1 }
+		    add_to_variable = { global.JAP_influence_CAM_var = 0.25 }
+		  }
+		  else = {
+		    subtract_from_variable = { global.JAP_influence_SIA_var = 0.05 }
+		    add_to_variable = { global.JAP_influence_CAM_var = 0.1 }
+		  }
+		}
+    }
+}

@@ -120,6 +120,28 @@ characters = {
 			ideology = radical_nationalism
 		}
 	}
+	CAM_Hun_Many = {
+		name = CAM_Hun_Many
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_Som_Ek.png"
+			} 
+		}
+		country_leader = {
+			ideology = hybrid_regime
+		}
+	}
+	CAM_Sam_Rainsy = {
+		name = CAM_Sam_Rainsy
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Occupied_CAM/CAM_sam_rainsy.png"
+			} 
+		}
+		country_leader = {
+			ideology = national_liberalism
+		}
+	}
 	#Thai Ambassador and his little Army
 	SIA_Cherdkiat_Atthakor = {
 		name = SIA_Cherdkiat_Atthakor
