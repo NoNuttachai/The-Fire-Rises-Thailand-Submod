@@ -139,7 +139,7 @@ characters = {
 			} 
 		}
 		country_leader = {
-			ideology = national_liberalism
+			ideology = civic_nationalism
 		}
 	}
 	#Thai Ambassador and his little Army

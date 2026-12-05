@@ -590,8 +590,8 @@ country_event = { #After GAW, who care?! (2032 election)
 				   add_popularity = {
 			           ideology = market_liberal
 			           popularity = 0.1
-		           }
-				   set_country_flag = CAM_Norodom_Chakravuth
+		           } 
+				   set_country_leader_ideology = civic_nationalism
 				   set_country_flag = CAM_Sam_Rainsy
 				}
 		}
