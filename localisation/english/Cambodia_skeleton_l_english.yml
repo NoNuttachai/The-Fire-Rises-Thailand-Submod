@@ -47,6 +47,26 @@
  thai_cambodia.9.d: "Good for us"
  thai_cambodia.9.a: "Count the Ballots"
  
+ thai_cambodia.10.t: "Hunsen dead" 
+ thai_cambodia.10.d: "Hunsen dead" 
+ thai_cambodia.10.a: "Hunsen dead" 
+ 
+ thai_cambodia.1003.t: "Performance Check" 
+ thai_cambodia.1003.d: "Performance Check" 
+ thai_cambodia.1003.a: "Performance Check" 
+ 
+ thai_cambodia.1004.t: "Last Gambit" 
+ thai_cambodia.1004.d: "Last Gambit" 
+ thai_cambodia.1004.a: "Last Gambit" 
+ 
+ thai_cambodia.1007.t: "Cambodia Revolution" 
+ thai_cambodia.1007.d: "Cambodia Revolution" 
+ thai_cambodia.1007.a: "Cambodia Revolution" 
+ 
+ thai_cambodia.1008.t: "He stepped down" 
+ thai_cambodia.1008.d: "He stepped down" 
+ thai_cambodia.1008.a: "He stepped down" 
+ 
  #Thailand Events aka Someone actually need to write this! -Logi
  
  thai_cambodia.101.t: "Placeholder text"
@@ -85,6 +105,12 @@
  thai_cambodia.62.a: "Reach out to Phnom Penh"
  CAM_sway_side: "§gIf we played our card correctly, Cambodia could be swayed to our preferred faction.§!"
  
+ thai_cambodia.1002.t: "Hun sen assasinated" 
+ thai_cambodia.1002.d: "Hunsen dead" 
+ thai_cambodia.1002.a: "Request accepted" 
+ Operation_sabotaged: "§gWe will attempt to sabotage their coordination, though there is a risk that this could §Rget out of control!§!§!"
+ thai_cambodia.1002.b: "Request denied" 
+ 
  #News event
  thai_cambodia.51.t: "Hun Sen concede to Protester"
  thai_cambodia.51.d: "Placeholder text"
@@ -99,6 +125,21 @@
  thai_cambodia.86.t: "Military Coup in Phnom Penh" 
  thai_cambodia.86.d: "Bro another coup strucked Southeast Asia" 
  thai_cambodia.86.a: "Cursed Region??" 
+ 
+ thai_cambodia.1001.t: "Hun sen assasinated" 
+ thai_cambodia.1001.d: "Hunsen dead" 
+ thai_cambodia.1001.a: "Hunsen dead" 
+ thai_cambodia.1001.b: "Hunsen dead" 
+ 
+ thai_cambodia.1005.t: "Pisen Gambit succeed!" 
+ thai_cambodia.1005.d: "Hunsen dead" 
+ thai_cambodia.1005.a: "Extract our peoples out" 
+ thai_cambodia.1005.b: "Interesting" 
+ 
+ thai_cambodia.1006.t: "Cambodia Revolution" 
+ thai_cambodia.1006.d: "Big things are happening" 
+ thai_cambodia.1006.a: "Extract our peoples out" 
+ thai_cambodia.1006.b: "How horrible" 
  
  #Report Events
  Thai_Cambodia_Report.1.t: "Diplomat Rotation"

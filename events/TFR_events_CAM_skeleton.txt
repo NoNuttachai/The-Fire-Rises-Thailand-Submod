@@ -252,7 +252,7 @@ country_event = { #Hun Sen contemplate next approach
 			    }
 			    set_country_leader_ideology = autocrat
 				news_event = { id = thai_cambodia.52 days = 7 }
-				country_event = { id = thai_cambodia.7 days = 30 random_days = 14 }
+				country_event = { id = thai_cambodia.11 days = 30 random_days = 14 }
 			}
 		}
     }
@@ -365,6 +365,37 @@ country_event = { #Hun Sen Election, either due to winning divide and Conquer or
 				country_event = { id = thai_cambodia.62 days = 7 }
 				country_event = { id = thai_cambodia.7 days = 365 }
 				country_event = { id = thai_cambodia.8 days = 730 }
+			}
+		}
+    }
+}
+
+country_event = { #Hun Many won, Nothingburger news
+    id = thai_cambodia.61
+    title = thai_cambodia.61.t
+    desc = thai_cambodia.61.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.61.a 
+    }
+}
+
+country_event = { #Mony won, opportunity open
+    id = thai_cambodia.62
+    title = thai_cambodia.62.t
+    desc = thai_cambodia.62.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.62.a 
+		custom_effect_tooltip = CAM_sway_side
+		set_country_flag = CAM_influenceable
+		hidden_effect = {
+		    SIA = {
+		        SIA_Pisanu_Suvanajata = {
+			           unit_leader_event = { id = Thai_Cambodia_Report.3 days = 70 } 
+			    }
 			}
 		}
     }
@@ -598,33 +629,335 @@ country_event = { #After GAW, who care?! (2032 election)
     }
 }
 
-country_event = { #Hun Many won, Nothingburger news
-    id = thai_cambodia.61
-    title = thai_cambodia.61.t
-    desc = thai_cambodia.61.d
+country_event = { #Hun Sen assasinated, Military move to restore order in power gap
+    id = thai_cambodia.10
+    title = thai_cambodia.10.t
+    desc = thai_cambodia.10.d
 	picture = GFX_report_cambodia_skirmish_lost
 	is_triggered_only = yes
     option = { 
-        name = thai_cambodia.61.a 
+        name = thai_cambodia.10.a 
+		Remove_all_CAM_pm = yes
+		set_country_leader_ideology = military_junta
+		set_party_name = { ideology = nationalist long_name = CAM_Junta_RCA name = CAM_Junta_RCA_short }
+		news_event = { id = thai_cambodia.1001 }
+		set_country_flag = CAM_Vong_Pisen
+		add_stability = -0.25
+		add_popularity = {
+			ideology = social_liberal
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = social_democrat
+			popularity = 0.15
+		}
+		add_popularity = {
+			ideology = libertarian_socialist
+			popularity = 0.15
+		}
+		add_popularity = {
+			ideology = communist 
+			popularity = 0.05
+		}
+		news_event = { id = thai_cambodia.1001 hours = 7 }
+		country_event = { id = thai_cambodia.1003 days = 150 }
+		SIA = { country_event = { id = thai_cambodia.1002 days = 90 }
     }
 }
 
-country_event = { #Mony won, opportunity open
-    id = thai_cambodia.62
-    title = thai_cambodia.62.t
-    desc = thai_cambodia.62.d
+news_event = { #Hun Sen assasinated and Military Coup
+    id = thai_cambodia.1001
+    title = thai_cambodia.1001.t
+    desc = thai_cambodia.1001.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	major = yes
+    option = { 
+        name = thai_cambodia.1001.a 
+		trigger = {
+		    tag = SIA
+		}
+		1510 = {
+		   add_manpower = 2500
+		}
+		1513 = {
+		   add_manpower = -2500
+		}
+    }
+    option = { 
+        name = thai_cambodia.1001.b
+		trigger = {
+		    NOT = { tag = SIA }
+		}
+    }
+}
+
+country_event = { #Union revolts and military preparing operation, should we sabotage their military coordination?
+    id = thai_cambodia.1002
+    title = thai_cambodia.1002.t
+    desc = thai_cambodia.1002.d
 	picture = GFX_report_cambodia_skirmish_lost
 	is_triggered_only = yes
     option = { 
-        name = thai_cambodia.62.a 
-		custom_effect_tooltip = CAM_sway_side
-		set_country_flag = CAM_influenceable
-		hidden_effect = {
-		    SIA = {
-		        SIA_Pisanu_Suvanajata = {
-			           unit_leader_event = { id = Thai_Cambodia_Report.3 days = 70 } 
-			    }
+        name = thai_cambodia.1002.a 
+		add_command_power = -25
+		CAM = { set_country_flag = Operation_sabotaged }
+		custom_effect_tooltip = Operation_sabotaged
+    }
+    option = { 
+        name = thai_cambodia.1002.b
+    }
+}
+
+country_event = { #Pisen Performance Check
+    id = thai_cambodia.1003
+    title = thai_cambodia.1003.t
+    desc = thai_cambodia.1003.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.1003.a 
+		random_list = {
+		       75 = { #According to plan
+			      modifier = {
+				      factor = 0.5
+					  has_country_flag = Operation_sabotaged
+				  }
+    		      add_popularity = {
+			         ideology = nationalist
+			         popularity = 0.15
+		          }
+				  news_event = { id = thai_cambodia.1005 }
+				  add_stability = 0.25
+				  country_event = { id = thai_cambodia.1008 days = 30 }
+			   }
+			   25 = { #According to P- They did what?!
+			      modifier = {
+				      factor = 1.5
+					  has_country_flag = Operation_sabotaged
+				  }
+		          add_popularity = {
+			         ideology = social_democrat
+			         popularity = 0.15
+		          }
+		          add_popularity = {
+			         ideology = libertarian_socialist
+			         popularity = 0.15
+		          }
+				  country_event = { id = thai_cambodia.1004 days = 7 }
+				  retire_character = CAM_Rong_Chhun
+				  add_stability = -0.15
+			   }
+		}
+    }
+}
+
+country_event = { #Pisen Last Gambit 
+    id = thai_cambodia.1004
+    title = thai_cambodia.1004.t
+    desc = thai_cambodia.1004.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.1004.a 
+		random_list = {
+		       60 = { #It work 
+    		      add_popularity = {
+			         ideology = nationalist
+			         popularity = 0.05
+		          }
+				  news_event = { id = thai_cambodia.1005 }
+				  add_stability = 0.15
+				  set_country_flag = CPP_military_empowered
+				  country_event = { id = thai_cambodia.1008 days = 60 }
+			   }
+			   40 = { #Freedom Park Massacre, Cambodia Revolution is inevitable
+			      country_event = { id = thai_cambodia.1007 days = 7 }
+			   }
+		}
+    }
+}
+
+news_event = { #Pisen win
+    id = thai_cambodia.1005
+    title = thai_cambodia.1005.t
+    desc = thai_cambodia.1005.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	major = yes
+    option = { 
+        name = thai_cambodia.1005.a 
+		trigger = {
+		    tag = SIA
+		}
+		1510 = {
+		   add_manpower = 2500
+		}
+		1513 = {
+		   add_manpower = -2500
+		}
+    }
+    option = { 
+        name = thai_cambodia.1005.b
+		trigger = {
+		    NOT = { tag = SIA }
+		}
+    }
+}
+
+news_event = { #Cambodia Revolution after Massacre
+    id = thai_cambodia.1006
+    title = thai_cambodia.1006.t
+    desc = thai_cambodia.1006.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	major = yes
+    option = { 
+        name = thai_cambodia.1006.a 
+		trigger = {
+		    tag = SIA
+		}
+		1510 = {
+		   add_manpower = 2500
+		}
+		1513 = {
+		   add_manpower = -2500
+		}
+    }
+    option = { 
+        name = thai_cambodia.1006.b
+		trigger = {
+		    NOT = { tag = SIA }
+		}
+    }
+}
+
+country_event = { #Cambodia Revolution
+    id = thai_cambodia.1007
+    title = thai_cambodia.1007.t
+    desc = thai_cambodia.1007.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	immediate = {
+	    clr_country_flag = head_of_gov_ui_enabled
+		news_event = { id = thai_cambodia.1006 hours = 7 }
+		set_party_name = { ideology = social_democrat long_name = CAM_KCU name = CAM_KCU_short }
+		set_party_name = { ideology = libertarian_socialist long_name = CAM_KCU = CAM_KCU_short }
+		Remove_all_CAM_pm = yes
+		add_stability = 0.35
+	}
+    option = { 
+        name = thai_cambodia.1007.a 
+		trigger = {
+		    check_variable = { global.JAP_influence_SIA_var > global.PRC_influence_SIA_var }
+		}
+		set_politics = {
+            ruling_party = social_democrat
+            elections_allowed = no
+		}
+		add_country_leader_role = {
+			character = CAM_Chea_Mony
+			promote_leader = yes
+			country_leader = {
+				ideology = reformist_socialism
+				expire = "1.1.1.1"
 			}
+		}
+		set_politics = {
+		    ruling_party = social_democrat
+		    elections_allowed = no
+		}
+		add_popularity = {
+			ideology = social_democrat
+			popularity = 0.25
+		}
+		set_cosmetic_tag = CAM_republic
+		Tilt_Cambodia_to_Opposite_Power = yes
+    }
+    option = { 
+        name = thai_cambodia.1007.b
+		trigger = {
+		    check_variable = { global.PRC_influence_SIA_var > global.JAP_influence_SIA_var }
+		}
+		set_politics = {
+            ruling_party = libertarian_socialist
+            elections_allowed = no
+		}
+		add_country_leader_role = {
+			character = CAM_Pao_Vorn
+			promote_leader = yes
+			country_leader = {
+				ideology = labour_syndicalism
+				expire = "1.1.1.1"
+			}
+		}
+		set_politics = {
+		    ruling_party = libertarian_socialist
+		    elections_allowed = no
+		}
+		add_popularity = {
+			ideology = libertarian_socialist
+			popularity = 0.25
+		}
+		set_cosmetic_tag = CAM_council_republic
+		Tilt_Cambodia_to_Opposite_Power = yes
+    }
+}
+
+country_event = { #Pisen step down
+    id = thai_cambodia.1008
+    title = thai_cambodia.1008.t
+    desc = thai_cambodia.1008.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+    option = { 
+        name = thai_cambodia.1008.a 
+		random_list = {
+		      1 = {
+			    Remove_all_CAM_pm = yes
+				set_country_flag = CAM_Pol_Saroeun
+		        set_politics = {
+		           ruling_party = authoritarian_democrat
+			       elections_allowed = no
+		        }
+		        add_popularity = {
+			        ideology = authoritarian_democrat
+			        popularity = 0.15
+		        }
+			  }
+			  1 = {
+			    modifier = {
+				    factor = 0
+					has_country_flag = CPP_military_empowered
+				}
+				Remove_all_CAM_pm = yes
+				set_country_flag = CAM_Hun_Many
+		        set_politics = {
+		           ruling_party = authoritarian_democrat
+			       elections_allowed = no
+		        }
+		        add_popularity = {
+			        ideology = authoritarian_democrat
+			        popularity = 0.25
+		        }
+			  }
+			  1 = {
+			    modifier = {
+				    factor = 0
+					NOT = { has_country_flag = CPP_military_empowered }
+				}
+		        set_politics = {
+		           ruling_party = market_liberal
+			       elections_allowed = no
+		        }
+		        add_popularity = {
+			        ideology = market_liberal
+			        popularity = 0.35
+		        }
+				Remove_all_CAM_pm = yes
+				set_country_flag = CAM_Norodom_Chakravuth
+				set_party_name = { ideology = market_liberal long_name = CAM_FUNCINPEC name = CAM_FUNCINPEC_short }
+			  }
 		}
     }
 }
@@ -674,7 +1007,7 @@ unit_leader_event = { # Embassy come back to Cambodia, New Ambassador
 	}
 }
 
-unit_leader_event = { #Coup might be coming, extract our people out.
+unit_leader_event = { #Military Coup might be coming, extract our people out.
 	id = Thai_Cambodia_Report.4
 	title = Thai_Cambodia_Report.4.t
 	desc = Thai_Cambodia_Report.4.d
@@ -682,8 +1015,12 @@ unit_leader_event = { #Coup might be coming, extract our people out.
 
 	option = {
 		name = Thai_Cambodia_Report.4.a
-		add_manpower = 10000
-		CAM = { add_manpower = -10000 }
-		clr_country_flag = CAM_influenceable
+		1510 = {
+		   add_manpower = 10000
+		}
+		1513 = {
+		   add_manpower = -10000
+		}
+		SIA = { clr_country_flag = CAM_influenceable }
 	}
 }
