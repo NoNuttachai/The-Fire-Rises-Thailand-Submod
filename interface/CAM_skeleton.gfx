@@ -99,4 +99,9 @@ spriteTypes = {
 		texturefile = "gfx/leaders/Occupied_CAM/SIA_Pisanu_Suvanajata.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_CAM_Hun_Many"
+		texturefile = "gfx/leaders/Occupied_CAM/CAM_Hun_Many.png"
+		legacy_lazy_load = no
+	}
 }

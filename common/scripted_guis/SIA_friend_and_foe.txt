@@ -39,6 +39,12 @@ scripted_gui = {
 					has_war = yes
 				}
 			}
+			SIA_cam_interact_Not_influencable_visible = {
+			    OR = {
+			       NOT = { has_country_flag = CAM_influenceable }
+				   NOT = { check_variable = { SIA_faf_mode = 2 } }
+                }				   
+			}
 			SIA_forpol_thai_cambodia_conflict_visible = {
 				has_country_flag = SIA_thai_cambodia_tension
 			}

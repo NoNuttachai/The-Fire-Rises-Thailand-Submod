@@ -65,6 +65,12 @@ guiTypes = {
 				position = { x = 12 y = -8 }
 				pdx_tooltip = SIA_forpol_BRM_alignment_tt
 			}
+			iconType = {
+				name = "SIA_cam_interact_Not_influencable"
+				position = { x = 169 y = 118 }
+				quadTextureSprite = "GFX_SIA_CAM_color"
+				pdx_tooltip = SIA_forpol_CAM_tt
+			}
 			
 			buttonType = {
 				name = "SIA_cam_interact"

@@ -1,0 +1,8 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_SIA_BJT_Newin_texticon"
+		texturefile = "gfx/interface/SIA/BJT/Newin_Chidchob_Advisor.png"
+		legacy_lazy_load = no
+	}
+}

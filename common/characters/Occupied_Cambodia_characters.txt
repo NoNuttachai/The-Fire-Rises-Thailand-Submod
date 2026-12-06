@@ -124,7 +124,7 @@ characters = {
 		name = CAM_Hun_Many
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/Occupied_CAM/CAM_Som_Ek.png"
+				large = "gfx/leaders/Occupied_CAM/CAM_Hun_Many.png"
 			} 
 		}
 		country_leader = {

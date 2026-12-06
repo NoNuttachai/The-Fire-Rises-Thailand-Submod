@@ -1,0 +1,12 @@
+guiTypes = {
+	containerWindowType = {
+		name = "SIA_Fade_to_Blue_mechanics_container"
+		clipping = no
+		
+		#iconType = {
+			#name = "Newin_Advisor"
+			#position = { x = 6 y = -422 }
+			#spriteType = "GFX_SIA_BJT_Newin_texticon"
+		#}
+	}
+}
