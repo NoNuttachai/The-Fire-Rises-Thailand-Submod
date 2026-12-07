@@ -13,6 +13,41 @@ scripted_gui = {
 		dynamic_lists = {
 		}
 		triggers = {
+			SIA_oil_crisis_picture_visible = {
+				has_country_flag = SIA_oil_crisis_ongoing
+			}
+			SIA_oil_crisis_title_visible = {
+				has_country_flag = SIA_oil_crisis_ongoing
+			}
+			SIA_oil_crisis_desc_visible = {
+				has_country_flag = SIA_oil_crisis_ongoing
+			}
+			SIA_policy_title_visible = {
+				has_completed_focus = SIA_the_two_ministers
+			}
+			SIA_policy_desc_visible = {
+				has_completed_focus = SIA_the_two_ministers
+			}
+			SIA_policy_status_visible = {
+				has_completed_focus = SIA_the_two_ministers
+			}
+			
+			SIA_oil_crisis_locked_visible = {
+				NOT = { has_country_flag = SIA_oil_crisis_ongoing }
+			}
+			SIA_twin_crisis_locked_visible = {
+				NOT = { has_completed_focus = SIA_the_two_ministers }
+			}
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
 			
 		}
 

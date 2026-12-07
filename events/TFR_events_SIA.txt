@@ -1944,7 +1944,11 @@ country_event = {
 		set_country_flag = SIA_anti_government_protests
 		set_country_flag = SIA_auto_opposition_focus_on
 		add_ideas = SIA_active_protests_1
-		hidden_effect = { focus_unlock = yes }
+		hidden_effect = { 
+			focus_unlock = yes 
+			set_variable = { SIA_protests_days = 90 }
+			activate_mission = SIA_the_protests_intensify
+		}
 	}
 }
 country_event = { #Wanchalearm Abduction
@@ -1978,7 +1982,6 @@ country_event = { #Wanchalearm Abduction
 			tooltip_side = SIA_loss_side
 		}
 		add_war_support = -0.05
-		activate_mission = SIA_the_protests_intensify
 		set_temp_variable = { increase = 1 }
 		SIA_increase_youth_status = yes
 	}

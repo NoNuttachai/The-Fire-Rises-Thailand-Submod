@@ -133,6 +133,10 @@ spriteTypes = {
 		name = "GFX_terrain_hat_yai"
 		textureFile = "gfx/interface/terrains/hat_yai.png"
 	}
+	spriteType = {
+		name = "GFX_SIA_bakkkk"
+		textureFile = "gfx/leaders/SIA/SIA_bak.png"
+	}
 	# Texticons
 	spriteType = {
 		name = "GFX_SIA_THREE_FINGERS_MOVEMENT"

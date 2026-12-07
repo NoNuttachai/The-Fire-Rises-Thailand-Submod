@@ -170,7 +170,7 @@
  
  SIA_the_two_ministers: "The Two Ministers"
  SIA_the_two_ministers_desc: ""
- SIA_the_two_ministers_tt: "§RTHIS FOCUS IS VERY IMPORTANT IN SOLVING OUR ONGOING CRISIS.§!\n\n§gFocuses will be done §Gautomatically§!, though we can still §Cinfluence§! which branch should we §Gprioritize first§! in the Parliament decision category§!"
+ SIA_the_two_ministers_tt: "§RTHIS FOCUS IS VERY IMPORTANT IN SOLVING OUR ONGOING CRISIS.§!\n\n§gFocuses will be done §Gautomatically§!, though we can still §Cinfluence§! which branch should we §Gprioritize first§! in the §YTwin Crisis§! decision category§!"
  
  
  SIA_deal_with_the_oil_crisis: "§YDeal with the Oil Crisis§!"
@@ -182,7 +182,7 @@
  SIA_increase_gulf_of_thailand_extraction: "§YIncrease Gulf Of Thailand Extraction§!"
  SIA_increase_gulf_of_thailand_extraction_desc: ""
  
- SIA_opportunities_in_africa: "§YDeals With Africa and Brazil§!"
+ SIA_opportunities_in_africa: "§YDeals With Africa and Canada§!"
  SIA_opportunities_in_africa_desc: ""
  
  SIA_thailand_petrol_diplomacy: "Thailand's Petrol Diplomacy"
@@ -506,6 +506,68 @@
  
  
  # PTP Tree
+ SIA_the_paetongtarn_cabinet: "The Paetongtarn Cabinet"
+ SIA_revival_of_the_peoples_populism: "Revival Of The People's Populism"
+ SIA_a_call_to_dubai: "A Call To Dubai"
+ SIA_the_enemy_of_my_enemy_is_my_friend: "The Enemy Of My Enemy Is My Friend"
+ SIA_capitalism_with_empathy: "Capitalism With Empathy"
+ SIA_ignite_thailand: "Ignite Thailand"
+ SIA_rice_and_fish_sauce_issues: "Rice And Fish Sauce Issues"
+ SIA_check_in_with_our_banks: "Check In With Our Banks"
+ SIA_dethrone_singapore: "Dethrone Singapore"
+ SIA_foundations_of_the_future: "Foundations Of The Future"
+ SIA_formulas_of_history: "Formulas Of History"
+ SIA_engine_of_the_thai_economy: "Engine Of The Thai Economy"
+ SIA_vaccinations_for_all: "Vaccinations For All"
+ SIA_thirty_baht_scheme_revived: "30 Baht Scheme, Revived"
+ SIA_the_worlds_doctor: "The World's Doctor"
+ SIA_thailand_opens_to_the_world: "Thailand Opens To The World"
+ SIA_ev_revolution: "EV Revolution"
+ SIA_expand_the_eastern_economic_corridor: "Expand The Eastern Economic Corridor"
+ SIA_the_new_automobile_giant: "The New Automobile Giant"
+ SIA_toyota_thailand: "Toyota Thailand"
+ SIA_electrified_orange_vests: "Electrified Orange Vests"
+ SIA_launch_government_apps: "Launch Government Apps"
+ SIA_test_the_waters: "Test The Waters"
+ SIA_ten_thousand_baht_digital_wallet: "10,000 Baht Digital Wallet"
+ SIA_a_fair_days_wage: "A Fair Day's Wage"
+ SIA_lifting_the_burden: "Lifting The Burden"
+ SIA_learning_from_the_father: "Learning From The Father"
+ 
+ SIA_21st_century_kingdom: "21st Century Kingdom"
+ SIA_freedom_to_love: "Freedom To Love"
+ SIA_a_joint_decision: "A Joint Decision"
+ SIA_reaffirm_our_loyalty: "Reaffirm Our Loyalty"
+ SIA_gubernatorial_elections_for_all: "Gubernatorial Elections For All"
+ SIA_democracy_in_the_streets: "Democracy In The Streets"
+ SIA_thailand_your_land: "Thailand, Your Land"
+ SIA_reconcile_with_the_south: "Reconcile With The South"
+ SIA_pension_boost: "Pension Boost"
+ 
+ 
+ #PTP PM Specific
+ #Paetongtarn
+ SIA_duchess_of_the_east: "Duchess Of The East"
+ SIA_all_hours_are_happy_hours: "All Hours Are Happy Hours"
+ SIA_into_the_new_space_age: "Into The New Space Age"
+ SIA_minister_of_culture: "Minister Of Culture"
+ SIA_pressure_on_the_bot: "Pressure On The BOT"
+ SIA_rejuvenation_of_the_shinawatra_dynasty: "Rejuvenation Of The Shinawatra Dynasty"
+ 
+ #Srettha
+ SIA_ceo_at_the_helm_again: "CEO At The Helm Again"
+ SIA_its_free_real_estate: "It's Free Real Estate"
+ SIA_champions_of_sea: "Champions Of SEA"
+ SIA_reds_back_in_bangkok: "Reds Back In Bangkok"
+ SIA_invite_chinese_businesses: "Invite Chinese Businesses"
+ SIA_thailand_inc: "Thailand Inc."
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  
  
  
@@ -906,7 +968,7 @@
 
  thai_events.5.t: "Formation of the Move Forward Party"
  thai_events.5.d: "Following the Constitutional Court's ruling to dissolve the Future Forward Party, its remaining members, led by Pita Limjaroenrat, announced the formation of a successor political party:\n\n£GFX_orange_party_2 The Move Forward Party. Speaking to the press, Pita pledged to carry on the progressive, left-wing, and anti-junta agenda of his predecessor party. Following the dissolution of the Future Forward Party, 11 of its seats became vacant after those MPs were banned from politics. Of the remaining 65 MPs, 55 pledged their affiliation to the new party. The other 10 MPs, many of whom were already de facto aligned against the party, chose to side with the government coalition: 9 joined Bhumjaithai and 1 joined Chartthaipattana.\n\nConcurrently, Future Forward Party executives who were handed a ten-year ban from political office by the court's decision, led by party founder Thanathorn Juangroongruangkit and secretary-general Piyabutr Saengkanokkul, announced the establishment of a separate political group called:\n\n£GFX_progressive_movement The Progressive Movement. Which will operates as an extra parliamentary leftist think tank and grassroots advocacy organization."
- thai_events.5.a: "It still not over for the orange party"
+ thai_events.5.a: "It's still not over for the orange party"
  
  thai_events.6.t: "Oil Crisis Hits Thailand"
  thai_events.6.d: "Political instability in Saudi Arabia has led to a sharp rise in global oil prices, creating a ripple effect across the economy. Although Saudi Arabia accounted for only around 18-20% of Thailand's oil imports, petrol prices within the country have skyrocketed.\n\nThe Ministry of Energy has already invited oil refineries and oil traders to discuss the situation. The ministry reiterated that Thailand's domestic oil reserves are sufficient to meet demand for approximately 110 days and stated that it is also seeking alternative oil sources from other countries and taking measures to mitigate the impact on local consumers.\n\nPrime Minister Prayut Chan-o-cha told the press that his government is closely monitoring the situation in Saudi Arabia and has already taken preemptive measures to mitigate the impact of such developments.\n\nFears of rising oil prices have led to long lines of commuters filling up their vehicles, with many gas stations running out of fuel and being forced to turn customers away. Public dissatisfaction with the government has also increased significantly, compounded by the recent dissolution of the Future Forward Party and the ongoing COVID-19 pandemic."
@@ -1316,9 +1378,9 @@
  thai_events.106.t: "A Meeting of Utmost Importance"
  thai_events.106.d: "It has become clear that the pandemic we are facing is becoming more dangerous than we thought. Now, with global oil prices shattering, the oil crisis has also hit our shores. Now the question is how do we address this crisis..."
  thai_events.106.a: "We have to manage our resources, let's do it one at a time"
- thai_events_106_tt_a: "§gThe ministers will §Gautomatically§! finish §C1 focus§! at a time every §Y35 days§!, we are able to change our policies in the parliament decision category§!"
+ thai_events_106_tt_a: "§gThe ministers will §Gautomatically§! finish §C1 focus§! at a time every §Y35 days§!, we are able to change our policies in the §YTwin Crisis§! decision category§!"
  thai_events.106.b: "This is a matter of urgency! Split up work to do both"
- thai_events_106_tt_b: "§gThe ministers will §Gautomatically§! finish §C2 focuses§! at a time every §Y70 days§!, we are able to change our policies in the parliament decision category§!"
+ thai_events_106_tt_b: "§gThe ministers will §Gautomatically§! finish §C2 focuses§! at a time every §Y70 days§!, we are able to change our policies in the §YTwin Crisis§! decision category§!"
  
  thai_events.110.t: "Lisa releases “LALISA”"
  thai_events.110.d: "Lalisa "Lisa" Manobal the Thai K-pop star signed with the South Korean talent agency "YG entertainment" best known for her work in the girl group Blackpink has released her debut single album titled Lalisa.\n\nThe music video garnered 73.6 million views on YouTube within its first 24 hours, setting a record for the most views in a single day by a female music artist, and reached number two on the Billboard Global 200 chart. It also features Thai cultural elements reflecting Lisa's heritage, with Lisa wearing a golden Thai chada (traditional headpiece or crown) and traditional Thai attire while performing on a replica of Phanom Rung Stone Castle.\n\nAs one of Thailand's most successful music artists on the global stage, Lisa's song and music video quickly captured national attention.\nPrime Minister [SIAGetCurrentPMName] also issued a statement commending Lisa for her global success and for incorporating Thai heritage into her work. He praised her for introducing Thai culture to an international audience and strengthening Thailand's soft power."
@@ -2059,8 +2121,6 @@
  SIA_extent_travel_subsidy: "Extent Travel Subsidy"
  SIA_increase_funding_to_renewables: "Increase Funding to Renewables"
  SIA_fund_ev_industry: "Fund EV Industry"
-
- SIA_coronavirus_category: "COVID-19 Outbreak"
  
  SIA_twin_crisis_cat: "The Twin Crisis"
  SIA_twin_crisis_cat_desc: "§Y§!"
@@ -2072,26 +2132,80 @@
  SIA_policy_desc_text: "Though the situation is very urgent, we are unprepared to fight a crisis of this magnitude. We will have to formulate a strategy on how the ministers should act and which issue to prioritize."
  SIA_policy_title_line_separate: "-------------------------------------------------------------------------------------------"
  SIA_policy_status_text: "Current §CStrategy§!: [SIATwinCrisisStrategy]\n\nCurrent §YFocus Progress§!: §C[?SIA_days_auto_remain]§!/§Y[?SIA_constant_days_auto]§!\n\nCurrent §gPriority§!: [SIATwinCrisisPriority]"
+ SIA_twin_crisis_locked_text: "§YThis section will be available after completing the §C"The Two Ministers"§! Focus§!"
  SIA_tc_strategy_1: "§YDistributed§! - §LWe will finish 2 focuses every 70 Days§!"
  SIA_tc_strategy_2: "§CConcentrated§! - §LWe will finish 1 focus every 35 Days§!"
  SIA_tc_focus_oil_text: "§LFocus on the §YOil Crisis§!"
  SIA_tc_focus_covid_text: "§LFocus on the§! §RPandemic§!"
  SIA_tc_focus_nothing_text: "§gNo Priority§!"
+ SIA_the_ministers_continue_working: "The Ministers Continue Working"
+ SIA_the_ministers_continue_working_desc: "The Ministers will work on the next focus once the timer runs out"
  SIA_shift_strategy_concentrated: "§CStrategy§!: Shift to §CConcentrated§!"
+ SIA_shift_strategy_concentrated_desc: "§RThis policy will take effect in the next focus§!"
  SIA_shift_strategy_dispersed: "§CStrategy§!: Shift to §YDistributed§!"
+ SIA_shift_strategy_dispersed_desc: "§RThis policy will take effect in the next focus§!"
  SIA_shift_priority_oil_crisis: "§gPriority§!: Shift to the §YOil Crisis§!"
- SIA_shift_priority_covid: "§gPriority§!: Shift to the§! §RPandemic§!"
+ SIA_shift_priority_oil_crisis_desc: "§RThis policy will take effect in the next focus§!"
+ SIA_shift_priority_covid: "§gPriority§!: Shift to the §RPandemic§!"
+ SIA_shift_priority_covid_desc: "§RThis policy will take effect in the next focus§!"
  SIA_shift_priority_nothing: "§gPriority§!: Shift to §gNo Priority§!"
+ SIA_shift_priority_nothing_desc: "§RThis policy will take effect in the next focus§!"
+ SIA_increase_minister_budget: "§GIncrease Ministers Budget§!"
+ SIA_increase_minister_budget_tt: "§C7 Days§!§g will be taken off from the current active focus/focuses§!"
+ SIA_oil_crisis_locked_text: "§YThis section will unlock after a second crisis has hit Thailand§!"
  
  
+ SIA_oil_in_reserves_mission: "Oil in Reserves"
+ SIA_oil_in_reserves_mission_desc: "Our oil reserves are running dangerously low. If the timer runs out, the crisis will worsen."
+ SIA_oil_in_reserves_mission_tt: "For the §RCrisis§! to §Gfade§!, we must have at least §Y600 days§! of §YTotal Accumulated Days§! §Cin order to reassure the people§!.\n\n§OHowever§!, if the §Ysituation§! in the §Y@USA United States§! has §Rcollapsed§!, we will strike a deal to end the Oil Crisis but it §Rwill not raise the approval of our people§! as it has been too late.\n"
+ SIA_oil_distribution_to_stations: "Oil Distribution to Gas Stations"
+ SIA_truckers_start_protesting: "Truckers Start Protesting"
+ 
+ SIA_empty_oil_reserves_causes_damage_mission: "Depleted Oil Reserves Causing Shortages"
+ SIA_empty_oil_reserves_causes_damage_mission_tt: "§gOil in Reserves is currently present§!."
+ SIA_empty_oil_reserves_causes_damage_mission_tt2: "§g§YThe Oil Crisis§! will go back to the first level.§!"
  
  
+ SIA_russian_oil_deal: "@SOV Russian Oil Deal"
+ SIA_russian_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_Prayut_Putin\n\n\n\n\n\nThailand currently does not import oil from Russia due to complex logistical challenges and financial payment hurdles. However, the escalating global energy crisis and skyrocketing domestic fuel prices have pushed the government to reconsider importing Russian oil as a viable economic alternative.\n\nThe Ministry of Energy is prepared to enter talks to buy crude oil from Russia to make up for potential supply shortages."
  
+ SIA_african_oil_deal: "PTT Exploration and Production in @ALG @MZBAfrica"
+ SIA_african_oil_deal_desc: "PTT Exploration and Production (PTTEP), the upstream exploration and production arm of PTT Public Company Limited, will expand into Africa through oil and gas projects in Algeria and Mozambique. Its operations will include crude oil production in Algeria and the large-scale Mozambique Area 1 LNG project, strengthening Thailand's presence in Africa's energy sector."
  
+ SIA_african_oil_deal_2: "Further PTT Exploration and Production in @ALG @MZBAfrica"
+ SIA_african_oil_deal_2_desc: ""
  
+ SIA_increase_american_oil_imports: "Increase @USA American Oil Imports"
+ SIA_increase_american_oil_imports_desc: "[SIAJoeAndTrump]Thailand currently imports a limited volume of oil from the United States due to the higher shipping costs associated with long-distance transpacific logistics and the fact that domestic refineries are traditionally calibrated for Middle Eastern crude. However, given the situation in the Middle East and the need to diversify our energy sources, we should consider significantly increasing oil imports from the United States as a strategic measure."
+ SIA_joe_biden_deal: "\n\n\n\n\n£GFX_SIA_Prayut_and_Brandon\n\n\n\n\n\n"
+ SIA_trump_deal: "\n\n\n\n\n£GFX_SIA_Prayut_Trump\n\n\n\n\n\n"
  
+ SIA_import_from_kazakhstan: "Import From @KAZ Kazakhstan"
+ SIA_negotiate_with_canada: "Negotiate With @CAN Canada"
  
+ SIA_enact_oil_rationing_measures: "Enact Oil Rationing Measures"
+ SIA_enact_oil_rationing_measures_desc: ""
  
+ SIA_expand_fuel_storage_facilities: "Expand Fuel Storage Facilities"
+ SIA_expand_fuel_storage_facilities_desc: ""
+ 
+ SIA_increase_domestic_refining_capacity: "Increase Domestic Refining Capacity"
+ SIA_increase_domestic_refining_capacity_desc: ""
+ 
+ SIA_synthetic_gas_initiative: "Synthetic Gas Initiative"
+ SIA_synthetic_gas_initiative_desc: ""
+ 
+ SIA_accelerate_biofuel_integration: "Accelerate Biofuel Integration"
+ SIA_accelerate_biofuel_integration_desc: "To reduce costly foreign crude oil imports, the government will fast-track the domestic production of alternative fuels. State-backed energy firms will launch the large-scale distribution of B20 diesel, a fuel blend containing 20% palm oil biodiesel. This fuel will be supplied to commercial transport trucks, buses, and industrial machinery to reduce reliance on imported Middle Eastern diesel feedstocks."
+ 
+ SIA_subsidize_solar_energy: "Subsidize Solar Energy"
+ SIA_subsidize_solar_energy_desc: "To reduce dependence on imported fossil fuels and strengthen energy security, the government will establish a national Solar Energy Transition Fund, providing low-interest loans, grants, and tax incentives for households, businesses, and farms to install solar panels. The fund will also support the development of utility-scale solar farms to expand renewable electricity generation nationwide."
+ 
+ SIA_oil_cooperation_with_singapore: "Oil Cooperation with @SIG Singapore"
+ SIA_oil_cooperation_with_singapore_desc: "Thailand could strengthen energy cooperation with Singapore to secure reliable supplies of refined petroleum products. The partnership would expand fuel imports, improve stockpiling, and enhance coordination on energy logistics, leveraging Singapore's role as Asia's leading oil trading and refining hub."
+ 
+ SIA_iran_oil_deal: "@PER Iran Oil Deal"
+ SIA_iran_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_iran_oil_deal\n\n\n\n\n\nDue to U.S.-led sanctions and banking restrictions on Iranian oil exports, Thailand does not officially import crude oil from Iran. However, relations between the two countries have remained positive. During his 2016 visit to Thailand, Iranian President Hassan Rouhani stated that Iran was prepared to expand cooperation with Thailand and welcomed efforts to revive energy cooperation under the existing petroleum memorandum of understanding between the two countries.\n\nWith growing political divisions within the United States, some countries have begun reassessing their policies toward Iran. Germany and several other nations have eased restrictions on Iranian oil imports, creating the possibility that Thailand could also explore renewed energy cooperation with Iran should international sanctions continue to weaken."
  
  SIA_the_pandemic_worsens_mission: "The Pandemic Worsens"
  SIA_the_pandemic_lessens_mission: "The Pandemic Lessens"
@@ -2102,6 +2216,9 @@
  
  SIA_nationwide_vaccinations: "Nationwide Vaccination"
  SIA_nationwide_vaccinations_desc: ""
+ 
+ SIA_track_outbreak_activities: "Track Outbreak Activities"
+ SIA_monitor_cities: "Monitor Cities"
  
  SIA_mask_distribution: "Mask Distribution"
  SIA_mask_distribution_desc: ""
@@ -2206,8 +2323,6 @@
  SIA_decision_deploy_the_army: "Dismantle the Protests"
  SIA_decision_deploy_the_army_tt: "The §RRiots§! will be stopped §Rviolently§!, §YProtests§! will §Ggreatly decay§!"
  
- 
- 
  SIA_secure_support_from_ned: "Secure Support from NED"
  SIA_secure_support_from_ned_desc: "\n\n\n\n\n£GFX_SIA_National_Endowment_for_Democracy\n\n\n\n\n\nThe National Endowment for Democracy (NED) is a quasi-autonomous, non-governmental organization established by the United States Congress in 1983. Its stated mission is to promote democracy worldwide by supporting democratic institutions and civil society organizations, including political associations.\n\nThe NED did not fund or organize Thailand's student-led protests, but it supported projects related to human rights and civic participationsuch as iLaw. Some conservative and right-wing commentators, such as Sondhi Limthongkul, have alleged that the NED indirectly interfered in Thailand's domestic affairs by funding organizations whose objectives aligned with those of the protest movement. Supporters of the NED reject these claims, arguing that it merely supported civil society initiatives rather than influencing Thai politics.\n\n"—and that government of the people, by the people, for the people, shall not perish from the earth."\n-Abraham Lincoln"
  
@@ -2235,59 +2350,6 @@
  SIA_radicalize_the_movement: "Radicalize the Movement"
  SIA_fight_the_arrests_decision: "Fight the Arrests"
  SIA_unify_the_movement: "Unify the Movement"
- 
- 
- SIA_oil_in_reserves_mission: "Oil in Reserves"
- SIA_oil_in_reserves_mission_desc: "Our oil reserves are running dangerously low. If the timer runs out, the crisis will worsen."
- SIA_oil_in_reserves_mission_tt: "For the §RCrisis§! to §Gfade§!, we must have at least §Y600 days§! of §YTotal Accumulated Days§! §Cin order to reassure the people§!.\n\n§OHowever§!, if the §Ysituation§! in the §Y@USA United States§! has §Rcollapsed§!, we will strike a deal to end the Oil Crisis but it §Rwill not raise the approval of our people§! as it has been too late.\n"
- SIA_oil_distribution_to_stations: "Oil Distribution to Gas Stations"
- SIA_truckers_start_protesting: "Truckers Start Protesting"
- 
- SIA_empty_oil_reserves_causes_damage_mission: "Depleted Oil Reserves Causing Shortages"
- SIA_empty_oil_reserves_causes_damage_mission_tt: "§gOil in Reserves is currently present§!."
- SIA_empty_oil_reserves_causes_damage_mission_tt2: "§g§YThe Oil Crisis§! will go back to the first level.§!"
- 
- 
- SIA_russian_oil_deal: "@SOV Russian Oil Deal"
- SIA_russian_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_Prayut_Putin\n\n\n\n\n\nThailand currently does not import oil from Russia due to complex logistical challenges and financial payment hurdles. However, the escalating global energy crisis and skyrocketing domestic fuel prices have pushed the government to reconsider importing Russian oil as a viable economic alternative.\n\nThe Ministry of Energy is prepared to enter talks to buy crude oil from Russia to make up for potential supply shortages."
- 
- SIA_african_oil_deal: "PTT Exploration and Production in @ALG @MZBAfrica"
- SIA_african_oil_deal_desc: "PTT Exploration and Production (PTTEP), the upstream exploration and production arm of PTT Public Company Limited, will expand into Africa through oil and gas projects in Algeria and Mozambique. Its operations will include crude oil production in Algeria and the large-scale Mozambique Area 1 LNG project, strengthening Thailand's presence in Africa's energy sector."
- 
- SIA_african_oil_deal_2: "Further PTT Exploration and Production in @ALG @MZBAfrica"
- SIA_african_oil_deal_2_desc: ""
- 
- SIA_increase_american_oil_imports: "Increase @USA American Oil Imports"
- SIA_increase_american_oil_imports_desc: "[SIAJoeAndTrump]Thailand currently imports a limited volume of oil from the United States due to the higher shipping costs associated with long-distance transpacific logistics and the fact that domestic refineries are traditionally calibrated for Middle Eastern crude. However, given the situation in the Middle East and the need to diversify our energy sources, we should consider significantly increasing oil imports from the United States as a strategic measure."
- SIA_joe_biden_deal: "\n\n\n\n\n£GFX_SIA_Prayut_and_Brandon\n\n\n\n\n\n"
- SIA_trump_deal: "\n\n\n\n\n£GFX_SIA_Prayut_Trump\n\n\n\n\n\n"
- 
- SIA_import_from_kazakhstan: "Import From @KAZ Kazakhstan"
- SIA_negotiate_with_brazil: "Negotiate With @BRA Brazil"
- 
- SIA_enact_oil_rationing_measures: "Enact Oil Rationing Measures"
- SIA_enact_oil_rationing_measures_desc: ""
- 
- SIA_expand_fuel_storage_facilities: "Expand Fuel Storage Facilities"
- SIA_expand_fuel_storage_facilities_desc: ""
- 
- SIA_increase_domestic_refining_capacity: "Increase Domestic Refining Capacity"
- SIA_increase_domestic_refining_capacity_desc: ""
- 
- SIA_synthetic_gas_initiative: "Synthetic Gas Initiative"
- SIA_synthetic_gas_initiative_desc: ""
- 
- SIA_accelerate_biofuel_integration: "Accelerate Biofuel Integration"
- SIA_accelerate_biofuel_integration_desc: "To reduce costly foreign crude oil imports, the government will fast-track the domestic production of alternative fuels. State-backed energy firms will launch the large-scale distribution of B20 diesel, a fuel blend containing 20% palm oil biodiesel. This fuel will be supplied to commercial transport trucks, buses, and industrial machinery to reduce reliance on imported Middle Eastern diesel feedstocks."
- 
- SIA_subsidize_solar_energy: "Subsidize Solar Energy"
- SIA_subsidize_solar_energy_desc: "To reduce dependence on imported fossil fuels and strengthen energy security, the government will establish a national Solar Energy Transition Fund, providing low-interest loans, grants, and tax incentives for households, businesses, and farms to install solar panels. The fund will also support the development of utility-scale solar farms to expand renewable electricity generation nationwide."
- 
- SIA_oil_cooperation_with_singapore: "Oil Cooperation with @SIG Singapore"
- SIA_oil_cooperation_with_singapore_desc: "Thailand could strengthen energy cooperation with Singapore to secure reliable supplies of refined petroleum products. The partnership would expand fuel imports, improve stockpiling, and enhance coordination on energy logistics, leveraging Singapore's role as Asia's leading oil trading and refining hub."
- 
- SIA_iran_oil_deal: "@PER Iran Oil Deal"
- SIA_iran_oil_deal_desc: "\n\n\n\n\n£GFX_SIA_iran_oil_deal\n\n\n\n\n\nDue to U.S.-led sanctions and banking restrictions on Iranian oil exports, Thailand does not officially import crude oil from Iran. However, relations between the two countries have remained positive. During his 2016 visit to Thailand, Iranian President Hassan Rouhani stated that Iran was prepared to expand cooperation with Thailand and welcomed efforts to revive energy cooperation under the existing petroleum memorandum of understanding between the two countries.\n\nWith growing political divisions within the United States, some countries have begun reassessing their policies toward Iran. Germany and several other nations have eased restrictions on Iranian oil imports, creating the possibility that Thailand could also explore renewed energy cooperation with Iran should international sanctions continue to weaken."
  
  SIA_saudi_civil_war: "Saudi Civil War"
  SIA_saudi_civil_war_desc: "Our government has decided to become involved in the Saudi Arabian Civil War, following the major powers of the world, a move that would mark one of Thailand's most significant overseas military commitments in decades.\n\n§YWe are supporting§!: [GetSiaSaudiFaction]"

@@ -1,4 +1,31 @@
 SIA_twin_crisis_cat = {
+	SIA_the_ministers_continue_working = {
+		icon = generic_crisis
+		priority = 10
+		allowed = {
+			tag = SIA
+		}
+		available = {
+			always = no
+		}
+		visible = {
+			
+		}
+		cancel_if_not_visible = yes
+		activation = {
+			always = no
+		}
+		is_good = yes
+		selectable_mission = no
+		days_mission_timeout = 7
+		timeout_effect = {
+			SIA_auto_do_ministers_focus = yes
+			set_variable = { SIA_days_auto_remain = 0 }
+		}
+		complete_effect = {
+			
+		}
+	}
 	SIA_shift_strategy_concentrated = {
 		icon = GFX_decision_generic_research
 		available = { 
@@ -6,6 +33,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			NOT = { check_variable = { SIA_auto_style = 0 } }
+			has_completed_focus = SIA_the_two_ministers
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -21,6 +49,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			NOT = { check_variable = { SIA_auto_style = 1 } }
+			has_completed_focus = SIA_the_two_ministers
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -36,6 +65,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			NOT = { check_variable = { SIA_tc_prio = 1 } }
+			has_completed_focus = SIA_the_two_ministers
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -51,6 +81,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			NOT = { check_variable = { SIA_tc_prio = 2 } }
+			has_completed_focus = SIA_the_two_ministers
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -66,6 +97,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			NOT = { check_variable = { SIA_tc_prio = 0 } }
+			has_completed_focus = SIA_the_two_ministers
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -74,7 +106,26 @@ SIA_twin_crisis_cat = {
 			set_variable = { SIA_tc_prio = 0 }
 		}
 	}
-	
+	SIA_increase_minister_budget = {
+		icon = GFX_decision_unknown
+		available = { 
+			
+		}
+		visible = {
+			has_completed_focus = SIA_the_two_ministers
+		}
+		cost = 30
+		ai_will_do = { factor = 1 }
+		days_re_enable = 20
+
+		complete_effect = {
+			add_to_variable = { SIA_days_auto_remain = 6 }
+			hidden_effect = {
+				SIA_auto_minister_tick = yes
+			}
+			custom_effect_tooltip = SIA_increase_minister_budget_tt
+		}
+	}
 	
 	SIA_oil_in_reserves_mission = {
 		icon = generic_crisis
@@ -505,16 +556,16 @@ SIA_twin_crisis_cat = {
 			}
 		}
 	}
-	SIA_negotiate_with_brazil = {
+	SIA_negotiate_with_canada = {
 		icon = GFX_decision_generic_oil
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_oil_diplomacy 
-			country_exists = BRA
+			country_exists = CAN
 			has_completed_focus = SIA_thailand_petrol_diplomacy
 		}
 		targets = {
-			BRA
+			CAN
 		}
 		ai_will_do = { factor = 1 }
 		fire_only_once = yes
@@ -540,7 +591,7 @@ SIA_twin_crisis_cat = {
 			}
 			add_to_variable = { SIA_total_oil_stockpiled_days = 30 }
 			add_opinion_modifier = {
-				target = BRA
+				target = CAN
 				modifier = SIA_oil_imports
 			}
 		}
@@ -1138,6 +1189,58 @@ SIA_twin_crisis_cat = {
 			hidden_trigger = {
 				NOT = { has_country_flag = SIA_coronavirus_ongoing }
 			}
+		}
+	}
+	SIA_track_outbreak_activities = {
+		icon = GFX_decision_generic_mask
+		allowed = {
+			tag = SIA
+		}
+		visible = {
+			has_country_flag = SIA_coronavirus_ongoing
+			has_active_mission = SIA_the_pandemic_worsens_mission
+			has_completed_focus = SIA_mor_chana_tracking_apps
+		}
+		cancel_if_not_visible = yes
+
+		days_remove = 30
+		days_re_enable = 20
+		cost = 20
+		
+		complete_effect = {
+			add_days_mission_timeout = {
+				mission = SIA_the_pandemic_worsens_mission
+				days = 15
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+	}
+	SIA_monitor_cities = {
+		icon = GFX_decision_generic_mask
+		allowed = {
+			tag = SIA
+		}
+		visible = {
+			has_country_flag = SIA_coronavirus_ongoing
+			has_active_mission = SIA_the_pandemic_worsens_mission
+			has_completed_focus = SIA_mor_chana_tracking_apps
+		}
+		cancel_if_not_visible = yes
+
+		days_remove = 30
+		days_re_enable = 20
+		cost = 35
+		
+		complete_effect = {
+			add_days_mission_timeout = {
+				mission = SIA_the_pandemic_worsens_mission
+				days = 25
+			}
+		}
+		ai_will_do = {
+			base = 10
 		}
 	}
 	SIA_mask_distribution = {

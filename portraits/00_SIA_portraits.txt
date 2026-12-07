@@ -1,0 +1,10 @@
+SIA = {
+	army = {
+		male = {
+			"GFX_SIA_bakkkk"
+		}
+		female = {
+			"GFX_SIA_bakkkk"
+		}
+	}
+}

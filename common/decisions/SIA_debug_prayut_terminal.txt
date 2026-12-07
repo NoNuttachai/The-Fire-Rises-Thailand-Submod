@@ -30,6 +30,7 @@ SIA_debug_prayut_terminal = {
 	SIA_load_2023_utn_tree = {
 		complete_effect = {
 			load_focus_tree = SIA_2023_utn_focus_tree
+			add_ideas = SIA_prayut_chan_o_cha_utn_hog
 		}
 	}
 	SIA_load_2027_utn_tree = {
@@ -51,11 +52,13 @@ SIA_debug_prayut_terminal = {
 			set_country_flag = SIA_forpol_focus_branch_unlocked
 			custom_effect_tooltip = SIA_forpol_unlocked_tt
 			set_country_flag = SIA_2027_elections_finished
+			country_event = thai_events.65
 			focus_unlock = yes
 		}
 	}
 	SIA_load_2023_pheu_thai_tree = {
 		complete_effect = {
+			add_ideas = SIA_paetongtarn_shinawatra_hog
 			load_focus_tree = SIA_2023_pheu_thai_focus_tree
 		}
 	}

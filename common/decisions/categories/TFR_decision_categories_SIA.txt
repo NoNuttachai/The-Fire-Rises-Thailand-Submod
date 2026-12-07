@@ -102,7 +102,10 @@ SIA_twin_crisis_cat = {
 		original_tag = SIA
 	}
 	visible = {
-		has_completed_focus = SIA_the_two_ministers
+		OR = {
+			has_country_flag = SIA_coronavirus_ongoing
+			has_country_flag = SIA_oil_crisis_ongoing
+		}
 	}
 	scripted_gui = SIA_twin_crisis_gui
 	visible_when_empty = yes

@@ -43,6 +43,14 @@ guiTypes = {
 			format = left
 		}
 		instantTextBoxType = {
+			name = "SIA_oil_crisis_locked"
+			position = { x = 15 y = 430 }
+			font = "VCR02_20"
+			maxwidth = 460
+			text = SIA_oil_crisis_locked_text
+			format = center
+		}
+		instantTextBoxType = {
 			name = "SIA_line_separate"
 			position = { x = 15 y = 660 }
 			font = "VCR02_12"
@@ -73,6 +81,14 @@ guiTypes = {
 			maxwidth = 460
 			text = SIA_policy_status_text
 			format = left
+		}
+		instantTextBoxType = {
+			name = "SIA_twin_crisis_locked"
+			position = { x = 15 y = 700 }
+			font = "VCR02_20"
+			maxwidth = 460
+			text = SIA_twin_crisis_locked_text
+			format = center
 		}
 	}
 }
