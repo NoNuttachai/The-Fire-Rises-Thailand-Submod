@@ -3218,9 +3218,7 @@ ideas = {
 				NOT = {
 					has_country_flag = pp_fallout
 				}
-				visible = {
-					check_variable = { SIA_government_leader = 1 }
-				}
+				check_variable = { SIA_government_leader = 1 }
 			}
 			traits = {
 				SIA_ide_pprp

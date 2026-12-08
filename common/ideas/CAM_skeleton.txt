@@ -1,0 +1,34 @@
+ideas = {
+	country = {
+		CAM_Riot_CPP = {
+			picture = GER_victory_in_arabia
+			cancel = {
+				
+			}
+			traits = {
+				ZZZ_blank_idea_trait
+			}
+			
+			allowed = {
+				always = no
+			}
+			modifier = {
+			}
+		}
+		CAM_Riot_CPP2 = {
+			picture = GER_victory_in_arabia
+			cancel = {
+				
+			}
+			traits = {
+				ZZZ_blank_idea_trait
+			}
+			
+			allowed = {
+				always = no
+			}
+			modifier = {
+			}
+		}
+	}
+}
