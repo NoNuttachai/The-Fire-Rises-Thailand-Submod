@@ -360,7 +360,7 @@ country_event = { #Hun Sen Election, either due to winning divide and Conquer or
 				set_party_name = { ideology = social_liberal long_name = CAM_NPP name = CAM_NPP_short }
 				set_country_leader_ideology = liberal_socialism
 			    set_country_flag = CAM_Chea_Mony
-				set_country_flag = 2032_election_possible
+				set_country_flag = election_2032_possible
 				remove_ideas = CAM_Riot_CPP
 				country_event = { id = thai_cambodia.62 days = 7 }
 				country_event = { id = thai_cambodia.7 days = 365 }
@@ -486,7 +486,7 @@ country_event = { #Military Coup
 		}
 		set_country_leader_ideology = military_junta
 		set_country_flag = CAM_Tea_Banh
-		clr_country_flag = 2032_election_possible
+		clr_country_flag = election_2032_possible
 		set_party_name = { ideology = nationalist long_name = CAM_Junta_RCA name = CAM_Junta_RCA_short }
 		news_event = { id = thai_cambodia.86 }
 		Tilt_Cambodia_to_Opposite_Power = yes
@@ -541,7 +541,7 @@ country_event = { #After GAW, who care?! (2032 election)
 	trigger = {
 	     date > 2032.07.20
 		 NOT = { has_global_flag = pan_asian_war_ongoing }
-		 has_country_flag = 2032_election_possible
+		 has_country_flag = election_2032_possible
 	}
     option = { 
         name = thai_cambodia.9.a 
@@ -564,7 +564,7 @@ country_event = { #After GAW, who care?! (2032 election)
 				   }
 				   modifier = {
 				      factor = 0
-					  is_in_faction_wth = SIA
+					  CAM = { is_in_faction_wth = SIA }
 				   }
 			       set_politics = {
 				       ruling_party = authoritarian_democrat
@@ -574,7 +574,7 @@ country_event = { #After GAW, who care?! (2032 election)
 			           ideology = authoritarian_democrat
 			           popularity = 0.05
 		           }
-				   set_country_leader_ideology = hybird_regime
+				   set_country_leader_ideology = hybrid_regime
 				   set_country_flag = CAM_Hun_Many
 				}
 				20 = {
@@ -661,7 +661,7 @@ country_event = { #Hun Sen assasinated, Military move to restore order in power 
 		}
 		news_event = { id = thai_cambodia.1001 hours = 7 }
 		country_event = { id = thai_cambodia.1003 days = 150 }
-		SIA = { country_event = { id = thai_cambodia.1002 days = 90 }
+		SIA = { country_event = { id = thai_cambodia.1002 days = 90 } }
     }
 }
 
