@@ -103,13 +103,13 @@ scripted_gui = {
 			}
 			
 			#UTN Cohesion
-			SIA_utn_cohesion_outline = {
+			SIA_utn_cohesion_outline_visible = {
 				has_country_flag = SIA_utn_2027_victory
 			}
-			SIA_utn_cohesion_fill = {
+			SIA_utn_cohesion_fill_visible = {
 				has_country_flag = SIA_utn_2027_victory
 			}
-			SIA_utn_cohesion_text = {
+			SIA_utn_cohesion_text_visible = {
 				has_country_flag = SIA_utn_2027_victory
 			}
 			

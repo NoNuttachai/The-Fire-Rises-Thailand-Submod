@@ -9,6 +9,22 @@ SIA_specialist_upkeep_dynamic_modifier = {
 	}
 	expense_growth_factor = SIA_specialist_upkeep_expense_growth_factor_var
 }
+SIA_national_approval_dynamic_modifier = {
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+	political_power_factor = SIA_nationwide_approval_pol_power_factor
+	stability_factor = SIA_nationwide_approval_stability
+	authoritarian_democrat_drift = SIA_nat_approval_authoritarian_democrat
+	social_democrat_drift = SIA_nat_approval_social_democrat
+	market_liberal_drift = SIA_nat_approval_market_liberal
+	conservative_drift = SIA_nat_approval_conservative
+}
 SIA_economic_engine_dynamic_modifier = {
 	icon = "GFX_ETH_chinese_investments"
 	enable = {
@@ -209,6 +225,96 @@ SIA_renewable_economy_drive_dynamic_modifier = { #UTN Econ spirit
 }
 
 
-
-
-
+## STATE DYNAMIC MODIFIERS FOR APPROVAL ##
+SIA_area_approval_1_dynamic_modifier = { #Bangkok
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+	local_factories = SIA_area_approval_trend_1_local_factories
+	local_manpower = SIA_area_approval_trend_1_local_manpower
+	state_production_speed_buildings_factor = SIA_area_approval_trend_1_state_production_speed
+	local_factory_energy_consumption = SIA_area_approval_trend_1_local_factory_energy
+}
+SIA_area_approval_2_dynamic_modifier = { #north
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}
+SIA_area_approval_3_dynamic_modifier = { #central
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}
+SIA_area_approval_4_dynamic_modifier = { #east
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}
+SIA_area_approval_5_dynamic_modifier = { #northeast
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}
+SIA_area_approval_6_dynamic_modifier = { #west
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}
+SIA_area_approval_7_dynamic_modifier = { #south
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}
+SIA_area_approval_8_dynamic_modifier = { #pattani
+	icon = "GFX_ETH_chinese_investments"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+}

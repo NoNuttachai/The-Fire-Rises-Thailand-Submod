@@ -176,3 +176,65 @@ defined_text = {
 		localization_key = "area_approval_status_[?SIA_map_var:SIA_state_approval_status]"
 	}
 }
+defined_text = {
+	name = GetAreaApprovalNationwide
+	text = {
+		trigger = {
+			check_variable = { SIA_nationwide_approval < 40 }
+		}
+		localization_key = "SIA_nationwide_approval_disapprove"
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_nationwide_approval > 60 }
+		}
+		localization_key = "SIA_nationwide_approval_approve"
+	}
+	text = { #40-60
+		localization_key = "SIA_nationwide_approval_neutral"
+	}
+}
+defined_text = {
+	name = GrabNatAprTT
+	text = {
+		localization_key = SIA_approval_nationwide_text_tt_actual
+	}
+}
+defined_text = {
+	name = GetAreaTrendSwing
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 1 }
+		}
+		localization_key = SIA_area_trend_change_[?trend]
+	}
+	text = {
+		localization_key = SIA_area_trend_change_[?trend]_not_bangkok
+	}
+}
+defined_text = {
+	name = GetAreaTrendModifiers
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 1 }
+		}
+		localization_key = SIA_areatrend_1
+	}
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { SIA_map_var = 2 }
+				check_variable = { SIA_map_var = 3 }
+				check_variable = { SIA_map_var = 4 }
+				check_variable = { SIA_map_var = 5 }
+				check_variable = { SIA_map_var = 6 }
+				check_variable = { SIA_map_var = 7 }
+				check_variable = { SIA_map_var = 8 }
+			}
+		}
+		localization_key = SIA_areatrend_2
+	}
+	text = {
+		localization_key = SIA_areatrend_0
+	}
+}

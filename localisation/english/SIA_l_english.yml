@@ -918,25 +918,38 @@
  SIA_sino_thai_military_training: "Joint Sino-Thai Training"
  SIA_renewed_sea_diplomatic_efforts: "Renewed SEA Diplomatic Efforts"
  
- SIA_flaming_youth_dynamic_modifier: "Leftist Anti-Establishment Opposition"
+ SIA_flaming_youth_dynamic_modifier: "£pol_idea Leftist Anti-Establishment Opposition"
  SIA_flaming_youth_dynamic_modifier_desc: "\n\n\n\n\n£GFX_SIA_leftist_opposition\n\n\n\n\n\n                       §RPerpetual Opposition§!"
  
- SIA_conservative_revolution_dynamic_modifier: "Conservative Revolution"
+ SIA_conservative_revolution_dynamic_modifier: "£pol_idea Conservative Revolution"
  SIA_conservative_revolution_dynamic_modifier_desc: "\n\n\n\n\n£GFX_SIA_utn_conservative_revolution\n\n\n\n\n\n"
  
- SIA_renewable_economy_drive_dynamic_modifier: "Renewable Economy Drive"
+ SIA_renewable_economy_drive_dynamic_modifier: "£pol_idea Renewable Economy Drive"
  SIA_renewable_economy_drive_dynamic_modifier_desc: "\n\n\n\n\n£GFX_SIA_utn_renewable_drive\n\n\n\n\n\n"
  
- SIA_military_mech_dynamic_modifier: "Royal Army of Thailand"
- SIA_royal_army_of_thailand_dynamic_modifier: "Royal Army of Thailand"
+ SIA_military_mech_dynamic_modifier: "£pol_idea Royal Army of Thailand"
+ SIA_royal_army_of_thailand_dynamic_modifier: "£pol_idea Royal Army of Thailand"
  SIA_royal_army_of_thailand_dynamic_modifier_desc: "\n\n\n\n\n£GFX_SIA_army\n\n\n\n\n\nThe Royal Army of Thailand serves as the first and foremost protectors of our country."
- SIA_royal_airforce_of_thailand_dynamic_modifier: "Royal Airforce of Thailand"
+ SIA_royal_airforce_of_thailand_dynamic_modifier: "£pol_idea Royal Airforce of Thailand"
  SIA_royal_airforce_of_thailand_dynamic_modifier_desc: "\n\n\n\n\n£GFX_SIA_airforce\n\n\n\n\n\nRoyal Airforce of Thailand"
- SIA_royal_navy_of_thailand_dynamic_modifier: "Royal Navy of Thailand"
+ SIA_royal_navy_of_thailand_dynamic_modifier: "£pol_idea Royal Navy of Thailand"
  SIA_royal_navy_of_thailand_dynamic_modifier_desc: "\n\n\n\n\n£GFX_SIA_navy\n\n\n\n\n\nRoyal Navy of Thailand"
  SIA_monthly_environment_upkeep_dynamic_modifier: "Monthly Environment Progress Upkeep"
  SIA_specialist_upkeep_dynamic_modifier: "£GFX_ai_texticon Specialist Upkeep"
- SIA_economic_engine_dynamic_modifier: "Economic Engine"
+ SIA_economic_engine_dynamic_modifier: "£pol_idea Economic Engine"
+ SIA_national_approval_dynamic_modifier: "£pol_idea National Approval"
+ 
+ SIA_area_approval_1_dynamic_modifier: "Area Trend - Bangkok Metropolitan"
+ SIA_area_approval_2_dynamic_modifier: "Area Trend - North"
+ SIA_area_approval_3_dynamic_modifier: "Area Trend - Central"
+ SIA_area_approval_4_dynamic_modifier: "Area Trend - East"
+ SIA_area_approval_5_dynamic_modifier: "Area Trend - Northeast"
+ SIA_area_approval_6_dynamic_modifier: "Area Trend - West"
+ SIA_area_approval_7_dynamic_modifier: "Area Trend - South"
+ SIA_area_approval_8_dynamic_modifier: "Area Trend - Pattani"
+
+ 
+ 
  
  SIA_royal_airforce_of_thailand_made_in_thailand_plane_boost: "Domestic Airforce Production Boost"
  SIA_royal_airforce_of_thailand_thinking_smart_boost: "Rapid Drone Production"
@@ -975,7 +988,7 @@
  thai_events.6.a: "This is worrying"
  
  thai_events.7.t: "A House Divided"
- thai_events.7.d: "The Constitutional Court's decision to dissolve the Future Forward Party sparked a strong public backlash and has been widely perceived as an act of democratic suppression. The reaction was particularly strong among Gen Z supporters and voters, many of whom responded with anger and resentment, leading to demonstrations across high schools, colleges, and universities nationwide. This wave of protests marked the latest surge in a movement that has become increasingly vocal in its demands for political reform. In recent days, the kingdom has witnessed near-daily rallies, largely driven by young protesters denouncing the government of Prime Minister Prayut Chan-o-cha.\n\nIn response, young people have mobilized through activism—raising three-finger salutes, displaying placards and banners with anti-government messages, and organizing sit-ins and flash mobs. Due to the COVID-19 pandemic, much of this activism has shifted online, where the movement has gained further momentum, particularly on Twitter, with activists amplifying their message through coordinated hashtag campaigns and posts.\n\nThe situation now resembles a powder keg: the party's dissolution has pushed public frustration of left wing citizens to a boiling point, while youth-led movements continue to gain momentum. At the same time, conservatives and the government are growing increasingly concerned about what they view as radical far left rhetoric from the protestors. The question now is: which side are you on?"
+ thai_events.7.d: "The Constitutional Court's decision to dissolve the Future Forward Party sparked a strong public backlash and has been widely perceived as an act of democratic suppression. The reaction was particularly strong among Gen Z supporters and voters, many of whom responded with anger and resentment, leading to demonstrations across high schools, colleges, and universities nationwide. This wave of protests marked the latest surge in a movement that has become increasingly vocal in its demands for political reform. In recent days, the kingdom has witnessed near-daily rallies, largely driven by young protesters denouncing the government of Prime Minister Prayut Chan-o-cha.\n\nIn response, young people have mobilized through activism-raising three-finger salutes, displaying placards and banners with anti-government messages, and organizing sit-ins and flash mobs. Due to the COVID-19 pandemic, much of this activism has shifted online, where the movement has gained further momentum, particularly on Twitter, with activists amplifying their message through coordinated hashtag campaigns and posts.\n\nThe situation now resembles a powder keg: the party's dissolution has pushed public frustration of left wing citizens to a boiling point, while youth-led movements continue to gain momentum. At the same time, conservatives and the government are growing increasingly concerned about what they view as radical far left rhetoric from the protestors. The question now is: which side are you on?"
  thai_events.7.a: "Down with the Prayut dictatorship!"
  thai_events.7.b: "The three hooves leftists must be crushed!"
  
@@ -1375,8 +1388,8 @@
  thai_events.105.d: "The Constitutional Court has delivered a ruling allowing Thamanat Prompow to retain his parliamentary seat and his position as Deputy Minister of Agriculture and Cooperatives.Following a petition filed by more than 50 opposition lawmakers, led by Move Forward Party leader Pita Limjaroenrat, challenging Thamanat's eligibility under the constitution, which prohibits anyone convicted of serious drug offenses from holding parliamentary or cabinet office.\n\nThe legal challenge stemmed from a 2019 investigative report by The Sydney Morning Herald, which brought Australian court records back into the international spotlight. Those records detailed a 1993 arrest in Sydney, Australia, where Thamanat then using the alias Manat Bophlom was implicated in a heroin trafficking case. He was arrested by Australian police and sentenced to four years in a New South Wales prison before being deported in 1997.\n\nThe Court reasoned that a judgment issued by an Australian court did not constitute a judgment by a Thai court, and that enforcing a foreign court's ruling or order within Thailand would conflict with the principles of judicial sovereignty. Consequently, Thamanat retained his status as a Member of Parliament and government minister."
  thai_events.105.a: "And he sang as he shoved that heroin in his tucker bag..."
  
- thai_events.106.t: "A Meeting of Utmost Importance"
- thai_events.106.d: "It has become clear that the pandemic we are facing is becoming more dangerous than we thought. Now, with global oil prices shattering, the oil crisis has also hit our shores. Now the question is how do we address this crisis..."
+ thai_events.106.t: "A Gameplan"
+ thai_events.106.d: "It has become increasingly clear that the pandemic we are facing is more dangerous than we thought. Now, with global oil prices shattering, the oil crisis has also hit our shores.\n\nWidespread panic has spread across the country and the government is in a state of emergency on how to mitigate the problems we are facing.\n\nAfter a brief meeting, the Prayut cabinet has come up with one conclusion..."
  thai_events.106.a: "We have to manage our resources, let's do it one at a time"
  thai_events_106_tt_a: "§gThe ministers will §Gautomatically§! finish §C1 focus§! at a time every §Y35 days§!, we are able to change our policies in the §YTwin Crisis§! decision category§!"
  thai_events.106.b: "This is a matter of urgency! Split up work to do both"
@@ -1642,12 +1655,10 @@
  thai_prayut.37.d: "Despite Pirapan getting the L, he supports Akanat"
  thai_prayut.37.a: "Actual party infighting!"
  
- thai_prayut.38.t: "Party disupte idk"
- thai_prayut.38.d: "New leadership fighting and it's Akanat vs Suchart this time, choose who to play as I guess"
- thai_prayut.38.a: "Suchart's the one!"
- thai_prayut_38_a_tt: "§Y§!\n\n\n\n\n\n\n£GFX_hog_SIA_SIA_suchart_chomklin \n\n\n\n\n\n\n\n§PSuchart Chomklin§! will be the §YPrime Minister§! candidate for the £GFX_united_thai_nation §PUnited Thai Nation Party§! in this §Ysnap election§!"
- thai_prayut.38.b: "Akanat for the win"
- thai_prayut_38_b_tt: "§Y§!\n\n\n\n\n\n\n£GFX_hog_SIA_SIA_akanat_promphan \n\n\n\n\n\n\n\n§PAkanat Promphan§! will be the §YPrime Minister§! candidate for the £GFX_united_thai_nation §PUnited Thai Nation Party§! in this §Ysnap election§!"
+ thai_prayut.38.t: "The Third Option"
+ thai_prayut.38.d: "With Pirapan still being pm :))\n\nBut Akanat PM candidate for next election :((( "
+ thai_prayut.38.a: ""Usurper ass, how about he wins against the cambodians instead?" - Pirapan"
+ thai_prayut_38_a_tt: "§Y§!\n\n\n\n\n\n\n£GFX_hog_SIA_SIA_akanat_promphan \n\n\n\n\n\n\n\n§PAkanat Promphan§! will be the §YPrime Minister§! candidate for the £GFX_united_thai_nation §PUnited Thai Nation Party§! in this §Ysnap election§!"
  
  thai_prayut.39.t: "The Dragon or The Rising Sun"
  thai_prayut.39.d: "who"
@@ -1716,7 +1727,7 @@
  thai_cambodia_tension.14.t: "Thailand's Operation Wandering Soul"
  thai_cambodia_tension.14.d: "Over the past four nights, loudspeakers mounted near the border villages of Ban Nong Chan and Ban Nong Ya Kaeo in Khok Sung District, Sa Kaeo Province, have been broadcasting disturbing audio, such as ghostly wails, screams, and creepy music. The operation was an initiative led by prominent Thai public figure and celebrity Kanthat Pongpaiboonwet, widely known as "Gun Jom Palang."  \n\nGun Jom Palang told the press that he used eerie sounds as a non-violent tactic to pressure Cambodian encroachers to leave Thai territory, claiming Cambodians feared ghost sounds. He said the tactic aimed to demonstrate Thai unity and defend national sovereignty without physical violence. Royal Thai Army spokesperson Maj. Gen. Winthai Suvari defended the broadcasts as a peaceful protest stemming from the long-running border dispute over Cambodian encroachment.\n\nThe operation has drawn sharp criticism from Cambodian authorities. Mali Socheata, spokesperson for the Cambodian military, condemned the broadcasts, stating that the high-decibel audio caused widespread panic among Cambodian border civilians, violated humanitarian norms, and constituted a form of psychological warfare.\n\nMany critics in Thailand also questioned the appropriateness and ethics of using noise harassment along the border, as well as the prominent role played by a civilian celebrity rather than official military personnel."
  thai_cambodia_tension.14.a: "More speakers! Give the Khmers a freight!"
- thai_cambodia_tension.14.b: "This is inappropriate actions, let ask him to stop"
+ thai_cambodia_tension.14.b: "This is inappropriate actions, let's ask him to stop"
  
  thai_cambodia_tension.15.t: "Shutting of the Cambodia Border"
  thai_cambodia_tension.15.d: "Recent border clashes, the killing of a Cambodian soldier near the Emerald Triangle, and a subsequent landmine incident have pushed Thai-Cambodian relations to a breaking point. Our government has responded by imposing increasingly severe border restrictions.\n\nWe have taken the step of closing the border with Cambodia, citing national security and the need to prevent further incidents, while the military has moved to restrict crossings across several provinces. This decision has consequences far beyond the disputed frontier: thousands of traders, workers, tourists, and families who depend on regular cross-border movement have suddenly found themselves cut off. Cambodia has responded with its own retaliatory restrictions, banning Thai TV soap operas and Thai fruit imports.\n\nIt is clear that further Cambodian provocations could occur, even at the cost of disrupting local border communities and trade. Yet the longer the crossings remain closed, the greater the risk that a confrontation develops into a much wider crisis between the two countries."
@@ -1832,6 +1843,7 @@
  SIA_utn_in_charge_pirapan_tt: "There is currently a £GFX_united_thai_nation §PUTN§! §YGovernment§! lead by §YPirapan Salirathavibhaga§!"
  SIA_utn_in_charge_suchart_tt: "There is currently a £GFX_united_thai_nation §PUTN§! §YGovernment§! lead by §YSuchart Chomklin§!"
  SIA_ptp_in_charge_tt: "There is currently a £GFX_phua_thai §RPTP§! §YGovernment§!"
+ SIA_ptp_in_charge_paetongtarn_tt: "There is currently a £GFX_phua_thai §RPTP§! §YGovernment§! lead by §YPaetongtarn Shinawatra§!"
  SIA_cambodia_tensions_lock: "Tensions with @CAM §YCambodia§! are ongoing"
  SIA_cambodia_tensions_lock_NOT: "There is no ongoing §RCrisis§! that needs our attention"
  SIA_ptp_in_charge_tt_NOT: "There is currently §RNOT§! a £GFX_phua_thai §RPTP§! §YGovernment§!"
@@ -1889,7 +1901,7 @@
  SIA_parliament_speaker_banner_11.1: "£GFX_SIA_house_speaker_banner_11_1"
  SIA_parliament_speaker_banner_12.1: "£GFX_SIA_house_speaker_banner_12_1"
  
- SIA_parliament_speaker_name_2.1: "Pichet Chuamuangpan"
+ SIA_parliament_speaker_name_2.1: "Suchart Tancharoen"
  SIA_parliament_speaker_name_2.2: "Wan Muhamad Noor Matha"
  SIA_parliament_speaker_name_3.1: "Padipat Suntiphada"
  SIA_parliament_speaker_name_4.1: "Chuan Leekpai"
@@ -2519,7 +2531,7 @@
  SIA_tug_of_war_status_pirapan: "§BPirapan Winning§!"
  SIA_tug_of_war_status_pirapan_tt: "If this continues, §BPirapan§! will §Gwin§! and he will be the §Ycandidate§! for the upcoming elections"
  SIA_tug_of_war_status_tie: "§RStalemate§!"
- SIA_tug_of_war_status_tie_tt: "§RNot having a clear winner will give us a major disadvantage in the upcoming elections§!"
+ SIA_tug_of_war_status_tie_tt: "§RNot having a clear winner will give us a major disadvantage in the upcoming elections.\n\nOr worse, a party fracture if a third party hasn't joined us.§!"
  SIA_tug_of_war_status_suchart: "§PSuchart Winning§!"
  SIA_tug_of_war_status_suchart_tt: "If this continues, §PSuchart§! will §Gwin§! and he will be the §Ycandidate§! for the upcoming elections"
  SIA_tug_of_war_pirapan_booster: "When §YPrayut§! steps down, §BPirapan§! will gain a §Gbetter§! §Ystarting advantage§! in the §gTug Of War§!"
@@ -2682,6 +2694,8 @@
  SIA_situation_escalates: "The Situation Escalates"
  SIA_mediation_settles_in: "Mediation Settles In"
  SIA_the_war_turns_into_a_slog: "The War Turns Into A Slog"
+ SIA_the_frontlines_collapse: "The Frontlines Collapse"
+ SIA_the_frontlines_collapse_desc: "Disaster has struck! Pattaya has been captured by the Cambodians! We must recapture it immediately or risk complete demoralization of our country."
  SIA_cambodia_demonstrates_their_case: "Cambodia Demonstrates Their Case"
  SIA_increase_military_alertness: "Increase Military Alertness"
  SIA_close_the_border: "Close The Border"
@@ -2693,8 +2707,8 @@
  SIA_persuade_china: "Persuade China"
  
  
- Bangkok_SIA: "§GBangkok§! is controlled by @SIA §7Kingdom of Thailand§!"
- Bangkok_CAM: "§GBangkok§! is §Runder siege§!\nThe cabinet is negotiating §Rpeace settlements§! with @CAM §PKingdom of Cambodia§!"
+ Bangkok_SIA: "§GBangkok or Pattaya§! is controlled by @SIA §7Kingdom of Thailand§!"
+ Bangkok_CAM: "§GBangkok or Pattaya§! is §Runder siege§!\nThe cabinet is negotiating §Rpeace settlements§! with @CAM §PKingdom of Cambodia§!"
  PhnomPenh_SIA: "§PPhnom Penh§! is controlled by @SIA §7Kingdom of Thailand§!"
  PhnomPenh_CAM: "§PPhnom Penh§! is controlled by @CAM §PKingdom of Cambodia§!"
  Operation_inactive: "Operation §YSam Phraya§!: §gINACTIVE§!"
@@ -2840,10 +2854,10 @@
  
  
  #Bookmark
- SIA_utn_path_tt: "£GFX_united_thai_nation §PUnited Thai Nation Party§!\n\n\n\n\n£GFX_UTN_victorious\n\n\n\n\n\nDone that, still doing, and will continue to do.\nTrust in General Prayut to lead Thailand forward."
- SIA_mfp_path_tt: "£GFX_orange_party_2 §OMove Forward Party§!\n\n\n\n\n£GFX_mfp_path\n\n\n\n\n\nFeaturing even more failures to form government majority."
- SIA_ptp_path_tt: "£GFX_phua_thai §RPheu Thai Party§!\n\n\n\n\n£GFX_ptp_path\n\n\n\n\n\nThis is an otl reference"
- SIA_bhum_path_tt: "£GFX_bhumjaithai §1Bhumjaithai Party§!\n\n\n\n\n£GFX_bhum_path\n\n\n\n\n\nDread it, run from it, Anutin is destined."
+ SIA_utn_path_tt: "£GFX_united_thai_nation §PUnited Thai Nation Party§!\n§RThe Government won during the Anti-Government Demonstrations\§!\n---------------\n\n\n\n\n£GFX_UTN_victorious\n\n\n\n\n\n§gDone that, still doing, and will continue to do.\nTrust in General Prayut to lead Thailand forward.§!"
+ SIA_mfp_path_tt: "£GFX_orange_party_2 §OMove Forward Party§!\n§RThe Protestors won during the Anti-Government Demonstrations\§!\n---------------\n\n\n\n\n£GFX_mfp_path\n\n\n\n\n\n§gFeaturing even more failures to form government majority.§!"
+ SIA_ptp_path_tt: "£GFX_phua_thai §RPheu Thai Party§!\n---------------\n\n\n\n\n£GFX_ptp_path\n\n\n\n\n\n§gThis is an otl reference§!"
+ SIA_bhum_path_tt: "£GFX_bhumjaithai §1Bhumjaithai Party§!\n§RThe UTN has collapsed // Pheu Thai stalemated the Cambodian War\§!\n---------------\n\n\n\n\n£GFX_bhum_path\n\n\n\n\n\n§gDread it, run from it, Anutin is destined.§!"
 
  #Economic gui 
  SIA_economy_help_tt: "[SIA_economy_help_tt_dyn]"
@@ -2854,6 +2868,7 @@
  
  SIA_environment_icon_tt: "§GThe Environmental Project§!\n-------------\nThere is no greater threat than pollution"
  SIA_engine_icon_tt: "§YThe Economic Engine§!\n-------------\nYou could say we're fueling the... engine"
+ SIA_bangkok_icon_tt: "§YArea Approval and Trends§!\n-------------\nMechanic where Bangkok Deepstate is real and every area needs to kneel before Bangkok"
  SIA_environment_current_progress: "[GrabEnvCurProgTT]"
  SIA_environment_current_progress_actual: "§YCurrent §LEnvironment Progress§!§!: §G[?SIA_environment_current_progress|2]§!/100%\n\n§gDespite our noble goal, the reality is that it's §Rvery expensive and costly to businesses§! when conserving the environment.§!\n\n---§YEffects of Current Monthly Progress ([?SIA_environment_monthly_progress])§!---\n$business_value_factor$: [?SIA_monthly_environment_business_value_factor|-+2%]\n$income_growth_factor$: [?SIA_monthly_environment_income_growth_factor|-+2%]\n$expense_growth_factor$: [?SIA_monthly_environment_expense_growth_factor|+-2%]\n$farming_development_monthly$: [?SIA_monthly_environment_farming_development_monthly|-+1%]\n$society_development_monthly$: [?SIA_monthly_environment_society_development_monthly|-+1%]\n\n\n---§YTarget Thresholds§!---\n§GPerfect§! - >§Y12%§!\n§7Great§! - >§Y8%§!\n§OMiddling§! - >§Y4%§!\n§tBad§! - >§Y2%§!\n§RCatastrophic§! - <§Y2%§!"
  SIA_environment_monthly_progress_text: "§OMonthly§! §LProgress§!:\n§Y[?SIA_environment_monthly_progress]%§!"
@@ -2915,6 +2930,15 @@
  SIA_change_fuel_monthly_base_amount_all_areas_tt: "§YMonthly Fuel Base Growth§! will change by [?change_temp|-+] in all §YAreas§!"
  SIA_change_fuel_monthly_temporary_modifier_amount_tt: "§YTemporary Fuel Growth§! will change by [?change_temp|-+] in all §YAreas§!"
  
+ SIA_change_area_trend_specific_tt_bangkok: "[SIA_selected_econ_area] §LArea Trend§! will lean [GetAreaTrendSwing] by [?change_temp|-+]"
+ SIA_change_area_trend_specific_tt_others: "[SIA_selected_econ_area] §LArea Trend§! will lean [GetAreaTrendSwing] by [?change_temp|-+]"
+ SIA_change_area_trend_all_tt_left: "§gEvery Area's§! §YLeft§! §LArea Trend§! will increase by [?change_temp|-+]"
+ SIA_change_area_trend_all_tt_right: "§gEvery Area's§! §GRight§! §LArea Trend§! will increase by [?change_temp|-+]"
+ SIA_area_trend_change_1: "§YProgress§!"
+ SIA_area_trend_change_2: "§GProsperity§!"
+ SIA_area_trend_change_1_not_bangkok: "§YLocal Control§!"
+ SIA_area_trend_change_2_not_bangkok: "§GCentralized§!"
+ 
  SIA_environment_report_tt_1: "§gThe §YReport§! is out, last year has been a §GPerfect Success§!, reaching more than §Y12%§! progress and §Gsurpassing§! expectations§!"
  SIA_environment_report_tt_2: "§gThe §YReport§! is out, last year has been a §7Great Year§!, reaching more than §Y8%§! progress and §7passing§! several targets§!"
  SIA_environment_report_tt_3: "§gThe §YReport§! is out, last year has been §OMiddling§!, reaching more than §Y4%§! progress but §Owasn't sufficient§! enough§!"
@@ -2939,13 +2963,29 @@
  area_approval_status_3: "Since this is controlled by an §Ropposition member§!, the Area's approval will decrease by §R0.65%§!"
  area_approval_status_4: "Since control is §gdivided§!, the Area's approval will decrease by §R0.45%§!"
  area_approval_status_5: "Since this is controlled by a §gMinor Party§!, the Area's approval will decrease by §R0.35%§!"
- SIA_approval_box_fill_tt: "§GArea £GFX_FRA_Happy_with_Regime_texticon Approval§!: §Y[?SIA_map_var:SIA_state_approval]%/100%§!"
- SIA_local_leader_strength_box_fill_tt: "Area Trend:\n§Y[?SIA_map_var:SIA_state_local_strength|2]%§!:§G[?SIA_map_var:SIA_area_2nd_var_3rd_mech|2]%§!"
+ SIA_approval_box_fill_tt: "£GFX_FRA_Happy_with_Regime_texticon §GArea Approval§!: §Y[?SIA_map_var:SIA_state_approval]%/100%§!"
+ SIA_local_leader_strength_box_fill_tt: "Area Trend:\n§Y[?SIA_map_var:SIA_state_local_strength|2]%§!  |  §G[?SIA_map_var:SIA_area_2nd_var_3rd_mech|2]%§!"
+ SIA_local_leader_strength_box_fill_tt_delayed: "§LModifiers:§!\n[GetAreaTrendModifiers]"
+ SIA_areatrend_0: ""
+ SIA_areatrend_1: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_MANPOWER$: [?1504:SIA_area_approval_trend_1_local_manpower|-+2%]\n$MODIFIER_LOCAL_FACTORIES$: [?1504:SIA_area_approval_trend_1_local_factories|-+2%]\n£energy_consumption_texticon Local Factories Energy Consumption: [?1504:SIA_area_approval_trend_1_local_factory_energy|+-2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?1504:SIA_area_approval_trend_1_state_production_speed|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?1504:SIA_area_approval_trend_1_local_approval|-+2]\nThis Area's Fuel Growth: [?1504:SIA_area_approval_trend_1_engine_growth|-+2]\n\n--§LOther Modifiers§!--\nMonthly Environment Progress: [?1504:SIA_area_approval_trend_1_environment|-+2]"
+ SIA_areatrend_2: ""
  SIA_approval_area_text: "Area Approval of Government"
- SIA_local_leader_strength_text: "Local Control vs Bangkok Control"
- SIA_bangkok_progress_vs_prosperity_text: "Bangkok\nProgress vs Prosperity"
- SIA_approval_nationwide_text: "Nationwide Approval Status: WIP"
+ SIA_local_leader_strength_text: "§YLocal§! Control vs §GCentralized§! Control"
+ SIA_bangkok_progress_vs_prosperity_text: "Bangkok\n§YProgress§! vs §GProsperity§!"
+ SIA_approval_nationwide_text: "Nationwide Approval Status:\n[GetAreaApprovalNationwide] ([?SIA_nationwide_approval|2]%)"
+ SIA_approval_nationwide_text_tt: "[GrabNatAprTT]"
+ SIA_approval_nationwide_text_tt_actual: "§YThis gives us the following modifiers:§!\n£boost_popularity_texticon Start of election ruling party boost: [?SIA_nationwide_approval_election_boost|2-+%]\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_nationwide_approval_pol_power_factor|2-+%]\n$MODIFIER_STABILITY_FACTOR$: [?SIA_nationwide_approval_stability|2-+%]\n£boost_popularity_texticon Ruling Ideology Support: [?SIA_nationwide_approval_ruling_ideology_support|-+2]"
  SIA_approval_mode_switch_tt: "§YChange Map Mode§!\n-----------------------\nClick this button to §Cswitch§! between having the approval colors to §Yalways appear§! or to appear to the §Yareas you have selected§!"
+ SIA_nationwide_approval_disapprove: "§RDisapprove§!"
+ SIA_nationwide_approval_approve: "§GApprove§!"
+ SIA_nationwide_approval_neutral: "§ONeutral§!"
+
+ SIA_change_area_approval_specific_tt: "[SIA_selected_econ_area] £GFX_FRA_Happy_with_Regime_texticon §GArea Approval§! will change by [?change_temp|-+]"
+ SIA_change_area_approval_all_tt: "§gEvery Area's§! £GFX_FRA_Happy_with_Regime_texticon §GArea Approval§! will change by [?change_temp|-+]"
+
+
+
+
 
  #decision tooltip
  SIA_stabilize_Baht_tt: "This Will §GRemove§! §G50§! Days From §RWorldwide Financial Crisis!§!"

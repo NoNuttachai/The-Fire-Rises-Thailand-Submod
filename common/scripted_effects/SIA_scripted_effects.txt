@@ -193,7 +193,7 @@ SIA_increase_protests = {
 			remove_idea = SIA_active_protests_2
 			add_idea = SIA_active_protests_3
 		}
-		1495 = {
+		1504 = {
 			damage_building = {
 			  type = infrastructure
 			  damage = 3

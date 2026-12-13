@@ -328,6 +328,7 @@ country_event = { #Battle of Phnom Penh
     desc = thai_cambodia_tension.11.d
 	picture = GFX_report_phnom_penh
 	is_triggered_only = yes
+	fire_only_once = yes
 	trigger = {
 		has_country_flag = SIA_thai_cambodia_tension
 	}
@@ -1166,19 +1167,21 @@ country_event = { #Akanat becomes important
 		add_ideas = SIA_suchart_chomklin_hog
     }
 }
-country_event = { #Choose either Suchart or Akanat
+country_event = { #Akanat takes control after UTN stalemate in Cambodia
     id = thai_prayut.38
     title = thai_prayut.38.t
     desc = thai_prayut.38.d
+	picture = GFX_report_akanat_promphan
 	is_triggered_only = yes
 
-    option = { #Suchart
+    option = { #
         name = thai_prayut.38.a
+		add_political_power = -25
+		add_popularity = {
+			ideology = authoritarian_democrat
+			popularity = -0.02
+		}
 		custom_effect_tooltip = thai_prayut_38_a_tt
-    }
-	option = { #Akanat
-        name = thai_prayut.38.b
-		custom_effect_tooltip = thai_prayut_38_b_tt
     }
 }
 country_event = { #Lucrative Deals triggered

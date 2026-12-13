@@ -83,6 +83,40 @@ SIA_cambodia_war_category = {
 			country_event = thai_cambodia_tension.8
 		}
 	}
+	SIA_the_frontlines_collapse = {
+		icon = generic_crisis
+		priority = 10
+		allowed = {
+			tag = SIA
+		}
+		available = {
+			controls_state = 1505
+		}
+		visible = {
+			
+		}
+		cancel_if_not_visible = yes
+		activation = {
+			NOT = {
+				controls_state = 1505
+			}
+		}
+		is_good = no
+		selectable_mission = no
+		days_mission_timeout = 3
+		timeout_effect = {
+			set_global_flag = show_peace_popup_alert
+			set_global_flag = war_won
+			CAM = {
+				save_global_event_target_as = winning_country
+			}
+			SIA = {
+				save_global_event_target_as = losing_country
+			}
+			white_peace = CAM
+			country_event = thai_cambodia_tension.7
+		}
+	}
 	SIA_cambodia_demonstrates_their_case = {
 		icon = generic_crisis
 		priority = 10

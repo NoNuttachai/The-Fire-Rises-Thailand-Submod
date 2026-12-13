@@ -606,7 +606,8 @@ SIA_calculate_national_engine_level = {
 }
 
 ### APPROVAL MECH ###
-SIA_update_approval_monthly = {
+SIA_update_approval_monthly = { #Monthly scripted effect
+	set_variable = { SIA_nationwide_approval = 0 }
 	for_each_loop = {  #apply area own decay then go allocate after #1 - Your control 2-Coalitioned Party 3- Oppos 4-Divided 5-Minor
 		array = SIA_map_var 
 		value = v 
@@ -647,15 +648,26 @@ SIA_update_approval_monthly = {
 				}
 				set_temp_variable = { decay = 0.35 }
 			}
-			
 			subtract_from_variable = { v:SIA_state_approval = decay }
+			add_to_variable = { SIA.SIA_nationwide_approval = v:SIA_state_approval }
+			clamp_variable = {
+				var = v:SIA_state_approval
+				min = 0
+				max = 100
+			}
 		}
+	}
+	divide_variable = { SIA_nationwide_approval = 8 }
+	clamp_variable = {
+		var = SIA_nationwide_approval
+		min = 0
+		max = 100
 	}
 	SIA_update_area_approval_status = yes
     SIA_update_area_color = yes
     SIA_update_stats = yes
 }
-SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-BJT 6-KT 7-UTN 8-Minor Party 
+SIA_initiate_area_approvals = {# ONLY USE AT START OF MECH # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-BJT 6-KT 7-UTN 8-Minor Party 
 	for_each_loop = { 
 		array = SIA_map_var 
 		value = v 
@@ -675,7 +687,7 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 2 }
 				set_variable = { SIA_state_approval = 40 }
-				set_variable = { SIA_state_local_strength = 65 }
+				set_variable = { SIA_state_local_strength = 10 } #EVERY AREA AT THE START KOWTOWS TO BANGKOK I LOVE THE CAPITAL
 			}
 			else_if = {
 				limit = { #Central PPRP
@@ -683,7 +695,7 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 1 }
 				set_variable = { SIA_state_approval = 62 }
-				set_variable = { SIA_state_local_strength = 55 }
+				set_variable = { SIA_state_local_strength = 15 }
 			}
 			else_if = {
 				limit = { #East Divided
@@ -691,7 +703,7 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 0 }
 				set_variable = { SIA_state_approval = 54 }
-				set_variable = { SIA_state_local_strength = 55 }
+				set_variable = { SIA_state_local_strength = 15 }
 			}
 			else_if = {
 				limit = { #Northeast PT
@@ -699,7 +711,7 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 2 }
 				set_variable = { SIA_state_approval = 40 }
-				set_variable = { SIA_state_local_strength = 65 }
+				set_variable = { SIA_state_local_strength = 15 }
 			}
 			else_if = {
 				limit = { #West PPRP -> Divided
@@ -707,7 +719,7 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 1 }
 				set_variable = { SIA_state_approval = 72 }
-				set_variable = { SIA_state_local_strength = 55 }
+				set_variable = { SIA_state_local_strength = 15 }
 			}
 			else_if = {
 				limit = { #South Democrats
@@ -715,7 +727,7 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 4 }
 				set_variable = { SIA_state_approval = 57 }
-				set_variable = { SIA_state_local_strength = 65 }
+				set_variable = { SIA_state_local_strength = 20 }
 			}
 			else_if = {
 				limit = { #Pattani Minor
@@ -723,13 +735,174 @@ SIA_initiate_area_approvals = { # 0-Divided 1- PPRP 2-PTP 3-OrangeParty 4-DP 5-B
 				}
 				set_variable = { SIA_state_alignment = 8 }
 				set_variable = { SIA_state_approval = 32 }
-				set_variable = { SIA_state_local_strength = 85 }
+				set_variable = { SIA_state_local_strength = 42 }
 			}
 			
 		}
 	}
-	SIA_update_area_color = yes
+	for_each_loop = { #evil ass for loop in goddamn every scripted effect at this point
+		array = SIA_map_var 
+		value = v 
+	
+		if = {
+			limit = {
+				check_variable = { v = 1 } #Bangkok
+			}
+			1504 = { add_dynamic_modifier = { modifier = SIA_area_approval_1_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 2 } #north
+			}
+			890 = { add_dynamic_modifier = { modifier = SIA_area_approval_2_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 3 } #central
+			}
+			289 = { add_dynamic_modifier = { modifier = SIA_area_approval_3_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 4 } #east
+			}
+			1505 = { add_dynamic_modifier = { modifier = SIA_area_approval_4_dynamic_modifier } }
+			1510 = { add_dynamic_modifier = { modifier = SIA_area_approval_4_dynamic_modifier } }
+			1509 = { add_dynamic_modifier = { modifier = SIA_area_approval_4_dynamic_modifier } }
+			1518 = { add_dynamic_modifier = { modifier = SIA_area_approval_4_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 5 } #northeast
+			}
+			1517 = { add_dynamic_modifier = { modifier = SIA_area_approval_5_dynamic_modifier } }
+			1508 = { add_dynamic_modifier = { modifier = SIA_area_approval_5_dynamic_modifier } }
+			1507 = { add_dynamic_modifier = { modifier = SIA_area_approval_5_dynamic_modifier } }
+			891 = { add_dynamic_modifier = { modifier = SIA_area_approval_5_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 6 } #west
+			}
+			1506 = { add_dynamic_modifier = { modifier = SIA_area_approval_6_dynamic_modifier } }
+			892 = { add_dynamic_modifier = { modifier = SIA_area_approval_6_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 7 } #south
+			}
+			724 = { add_dynamic_modifier = { modifier = SIA_area_approval_7_dynamic_modifier } }
+		}
+		else_if = {
+			limit = {
+				check_variable = { v = 8 } #pattani
+			}
+			1503 = { add_dynamic_modifier = { modifier = SIA_area_approval_8_dynamic_modifier } }
+		}	
+	}
+	
+	SIA_area_approval_calculations = yes
 }
+SIA_change_area_approval_specific = { #Scripted effect for increase in specific state
+	custom_effect_tooltip = SIA_change_area_approval_specific_tt
+	var:SIA_map_var = {
+		add_to_variable = { SIA_state_approval = change_temp }
+	}
+	SIA_area_approval_calculations = yes
+
+}
+SIA_change_area_approval_all = { #Scripted effect for increase of all state
+	custom_effect_tooltip = SIA_change_area_approval_all_tt
+	for_each_loop = { 
+		array = SIA_map_var 
+		value = v 
+		
+		add_to_variable = { v:SIA_state_approval = change_temp }
+	}
+	SIA_area_approval_calculations = yes
+}
+SIA_change_area_trend_specific = { #Scripted effect for increase in specific state
+	if = {
+		limit = {
+			check_variable = { SIA_map_var = 1 }
+		}
+		custom_effect_tooltip = SIA_change_area_trend_specific_tt_bangkok
+	}
+	else = {
+		custom_effect_tooltip = SIA_change_area_trend_specific_tt_others
+	}
+	if = {
+		limit = {
+			check_variable = { trend = 2 }
+		}
+		multiply_temp_variable = { change_temp = -1 }
+	}
+	var:SIA_map_var = {
+		add_to_variable = { var:SIA_state_local_strength = change_temp }
+	}
+	
+	SIA_area_approval_calculations = yes
+
+}
+SIA_change_area_trend_all = { #Scripted effect for increase of all state
+	if = {
+		limit = {
+			check_variable = { trend = 1 }
+		}
+		custom_effect_tooltip = SIA_change_area_trend_all_tt_left
+	}
+	else = {
+		custom_effect_tooltip = SIA_change_area_trend_all_tt_right
+	}
+	if = {
+		limit = {
+			check_variable = { trend = 2 }
+		}
+		multiply_temp_variable = { change_temp = -1 }
+	}
+	for_each_loop = { 
+		array = SIA_map_var 
+		value = v 
+		var:v = {
+			add_to_variable = { var:SIA_state_local_strength = change_temp }
+		}
+	}
+	SIA_area_approval_calculations = yes
+}
+
+SIA_area_approval_calculations = {
+	# GET THE DAMN MEAN
+	set_variable = { SIA_nationwide_approval = 0 }
+	for_each_loop = { 
+		array = SIA_map_var 
+		value = v 
+
+		var:v = {
+			clamp_variable = {
+				var = v:SIA_state_approval
+				min = 0
+				max = 100
+			}
+			add_to_variable = { SIA.SIA_nationwide_approval = v:SIA_state_approval }
+		}
+	}
+	divide_variable = { SIA_nationwide_approval = 8 }
+	clamp_variable = {
+		var = SIA_nationwide_approval
+		min = 0
+		max = 100
+	}
+
+	SIA_update_area_approval_status = yes
+    SIA_update_area_color = yes
+    SIA_update_stats = yes
+}
+
+
+
+
+
+### MATH SLOP IGNORE
 SIA_update_area_approval_status = { #also updates the local strength stuff
 	for_each_loop = { 
 		array = SIA_map_var 
@@ -915,7 +1088,235 @@ SIA_update_area_color = {
 	}
 }
 SIA_update_stats = {
-	#Nationwide approval modifier
-
+	#-- Nationwide approval modifier --
+	
+	#Election boost -7.5 to 7.5
+	set_variable = { SIA_nationwide_approval_election_boost = SIA_nationwide_approval }
+	if = { 
+		limit = {
+			check_variable = { SIA_nationwide_approval_election_boost > 50 }
+		}
+		subtract_from_variable = { SIA_nationwide_approval_election_boost = 50 }
+		multiply_variable = { SIA_nationwide_approval_election_boost = 0.15 }
+		divide_variable = { SIA_nationwide_approval_election_boost = 100 }
+	}
+	else = {
+		add_to_variable = { SIA_nationwide_approval_election_boost = -50 }
+		multiply_variable = { SIA_nationwide_approval_election_boost = 0.15 }
+		divide_variable = { SIA_nationwide_approval_election_boost = 100 }
+	}
+	
+	#Pol Power Factor -15 to 15
+	set_variable = { SIA_nationwide_approval_pol_power_factor = SIA_nationwide_approval }
+	if = { 
+		limit = {
+			check_variable = { SIA_nationwide_approval_pol_power_factor > 50 }
+		}
+		subtract_from_variable = { SIA_nationwide_approval_pol_power_factor = 50 }
+		multiply_variable = { SIA_nationwide_approval_pol_power_factor = 0.3 }
+		divide_variable = { SIA_nationwide_approval_pol_power_factor = 100 }
+	}
+	else = {
+		add_to_variable = { SIA_nationwide_approval_pol_power_factor = -50 }
+		multiply_variable = { SIA_nationwide_approval_pol_power_factor = 0.3 }
+		divide_variable = { SIA_nationwide_approval_pol_power_factor = 100 }
+	}
+	
+	#Stability -20 to 20
+	set_variable = { SIA_nationwide_approval_stability = SIA_nationwide_approval }
+	if = { 
+		limit = {
+			check_variable = { SIA_nationwide_approval_stability > 50 }
+		}
+		subtract_from_variable = { SIA_nationwide_approval_stability = 50 }
+		multiply_variable = { SIA_nationwide_approval_stability = 0.4 }
+		divide_variable = { SIA_nationwide_approval_stability = 100 }
+	}
+	else = {
+		add_to_variable = { SIA_nationwide_approval_stability = -50 }
+		multiply_variable = { SIA_nationwide_approval_stability = 0.4 }
+		divide_variable = { SIA_nationwide_approval_stability = 100 }
+	}
+	
+	#Ruling Party Ideology Drift -0.05 to 0.05
+	set_variable = { SIA_nationwide_approval_ruling_ideology_support = SIA_nationwide_approval }
+	if = { 
+		limit = {
+			check_variable = { SIA_nationwide_approval_ruling_ideology_support > 50 }
+		}
+		subtract_from_variable = { SIA_nationwide_approval_ruling_ideology_support = 50 }
+		multiply_variable = { SIA_nationwide_approval_ruling_ideology_support = 0.4 }
+		divide_variable = { SIA_nationwide_approval_ruling_ideology_support = 100 }
+	}
+	else = {
+		add_to_variable = { SIA_nationwide_approval_ruling_ideology_support = -50 }
+		multiply_variable = { SIA_nationwide_approval_ruling_ideology_support = 0.4 }
+		divide_variable = { SIA_nationwide_approval_ruling_ideology_support = 100 }
+	}
+	# CHECK WHICH PARTY IS IN POWER AND APPLY RULING SUPPORT
+	clear_variable = SIA_nat_approval_authoritarian_democrat
+	clear_variable = SIA_nat_approval_social_democrat
+	clear_variable = SIA_nat_approval_market_liberal
+	clear_variable = SIA_nat_approval_conservative
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_government_leader = 11 } #UTN
+				check_variable = { SIA_government_leader = 12 } #KT
+				check_variable = { SIA_government_leader = 1 } #PPRP
+			}
+		}
+		set_variable = { SIA_nat_approval_authoritarian_democrat = SIA_nationwide_approval_ruling_ideology_support }
+	}
+	else_if = {
+		limit = {
+			check_variable = { SIA_government_leader = 3 } #MFP/PP
+		}
+		set_variable = { SIA_nat_approval_social_democrat = SIA_nationwide_approval_ruling_ideology_support }
+	}
+	else_if = {
+		limit = {
+			check_variable = { SIA_government_leader = 4} #DP
+		}
+		set_variable = { SIA_nat_approval_market_liberal = SIA_nationwide_approval_ruling_ideology_support }
+	}
+	else_if = {
+		limit = {
+			check_variable = { SIA_government_leader = 6} #BJT
+		}
+		set_variable = { SIA_nat_approval_conservative = SIA_nationwide_approval_ruling_ideology_support }
+	}
+	
 	#State wide - apply effects to that array depending on the Area trend
+	
+	# -- Area 1 - Bangkok --
+	#NOTE : SIA_state_local_strength lower = more for right (Centralized/prosperity)
+	#Local Factories -10 to 10 #Progress Biased EQUIVALENT TO LOCAL STRENGTH
+	1504 = {
+		set_variable = { SIA_area_approval_trend_1_local_factories = 1:SIA_state_local_strength }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_local_factories > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_local_factories = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_factories = 0.2 }
+			divide_variable = { SIA_area_approval_trend_1_local_factories = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_local_factories = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_factories = 0.2 }
+			divide_variable = { SIA_area_approval_trend_1_local_factories = 100 }
+		}
+		
+		#Local Manpower -15 to 7.5 #Prosperity Biased INVERSE TO LOCAL STRENGTH
+		set_variable = { SIA_area_approval_trend_1_local_manpower = 1:SIA_area_2nd_var_3rd_mech }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_local_manpower > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_local_manpower = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_manpower = 0.15 }
+			divide_variable = { SIA_area_approval_trend_1_local_manpower = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_local_manpower = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_manpower = 0.3 }
+			divide_variable = { SIA_area_approval_trend_1_local_manpower = 100 }
+		}
+		
+		#Local Construction Speed -15 to 20 #Progress Biased EQUIVALENT TO LOCAL STRENGTH
+		set_variable = { SIA_area_approval_trend_1_state_production_speed = 1:SIA_state_local_strength }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_state_production_speed > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_state_production_speed = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_state_production_speed = 0.4 }
+			divide_variable = { SIA_area_approval_trend_1_state_production_speed = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_state_production_speed = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_state_production_speed = 0.3 }
+			divide_variable = { SIA_area_approval_trend_1_state_production_speed = 100 }
+		}
+		
+		#Local Factory energy consumption -10 to 25 #Progress Biased EQUIVALENT TO LOCAL STRENGTH
+		set_variable = { SIA_area_approval_trend_1_local_factory_energy = 1:SIA_state_local_strength }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_local_factory_energy > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_local_factory_energy = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_factory_energy = 0.5 }
+			divide_variable = { SIA_area_approval_trend_1_local_factory_energy = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_local_factory_energy = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_factory_energy = 0.2 }
+			divide_variable = { SIA_area_approval_trend_1_local_factory_energy = 100 }
+		}
+		
+		#Local Approval -0.25 to 0.25 #Prosperity Biased INVERSE TO LOCAL STRENGTH
+		set_variable = { SIA_area_approval_trend_1_local_approval = 1:SIA_area_2nd_var_3rd_mech }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_local_approval > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_local_approval = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_approval = 0.5 }
+			divide_variable = { SIA_area_approval_trend_1_local_approval = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_local_approval = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_local_approval = 0.5 }
+			divide_variable = { SIA_area_approval_trend_1_local_approval = 100 }
+		}
+		
+		#Local Engine Growth -0.20 to 0.25 #Progress Biased EQUIVALENT TO LOCAL STRENGTH
+		set_variable = { SIA_area_approval_trend_1_engine_growth = 1:SIA_state_local_strength }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_engine_growth > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_engine_growth = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_engine_growth = 0.5 }
+			divide_variable = { SIA_area_approval_trend_1_engine_growth = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_engine_growth = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_engine_growth = 0.4 }
+			divide_variable = { SIA_area_approval_trend_1_engine_growth = 100 }
+		}
+		
+		#Environment -0.15 to 0.15 #Prosperity Biased INVERSE TO LOCAL STRENGTH
+		set_variable = { SIA_area_approval_trend_1_environment = 1:SIA_area_2nd_var_3rd_mech }
+		if = { 
+			limit = {
+				check_variable = { SIA_area_approval_trend_1_environment > 50 }
+			}
+			subtract_from_variable = { SIA_area_approval_trend_1_environment = 50 }
+			multiply_variable = { SIA_area_approval_trend_1_environment = 0.3 }
+			divide_variable = { SIA_area_approval_trend_1_environment = 100 }
+		}
+		else = {
+			add_to_variable = { SIA_area_approval_trend_1_environment = -50 }
+			multiply_variable = { SIA_area_approval_trend_1_environment = 0.3 }
+			divide_variable = { SIA_area_approval_trend_1_environment = 100 }
+		}
+	}
+	
+	
+	# AREA 2-8 - Side Characters who dont matter
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	force_update_dynamic_modifier = yes
 }
