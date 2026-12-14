@@ -1,0 +1,38 @@
+scripted_gui = {
+	SIA_global_affairs_gui = {
+		context_type = decision_category
+		window_name = "SIA_global_affairs_container"
+
+		ai_enabled = {
+			always = no
+		}
+
+		visible = {
+			original_tag = SIA
+		}
+		dynamic_lists = {
+			involved_conflicts_gridbox = {
+				array = SIA_involved_conflict_array
+				entry_container = SIA_involved_conflict_container
+				value = SIA_involved_conflict
+			}
+		}
+		triggers = {
+			
+			
+			
+			
+			
+			
+		}
+
+		effects = {
+			box_outline_click = {
+				set_variable = { SIA_selected_conflict = SIA_involved_conflict }
+			}
+		}
+		properties = {
+			
+		}
+	}
+}

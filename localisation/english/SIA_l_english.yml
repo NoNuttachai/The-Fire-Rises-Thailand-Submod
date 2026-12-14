@@ -153,7 +153,7 @@
  SIA_half_payment_policy_desc: "To support economic recovery, the government will introduce the Khon La Khrueng (Half-Half) program, an economic stimulus measure designed to boost consumer spending and support small businesses. Under this scheme, the government will cover 50% of eligible purchases made at participating local shops, street vendors, and small enterprises through a mobile digital wallet."
  
  SIA_persecute_the_agitators: "Persecute the Agitators"
- SIA_persecute_the_agitators_desc: "Our crosshairs must be focused on the agitators riling up and manipulating the youth to riot, as they threaten the very fabric of the nation. We must halt these evil acts by enforcing the law to prosecute and jail those responsible, doing whatever is necessary to stop them."
+ SIA_persecute_the_agitators_desc: "The Three Hooves are parasites, agitated by leftist bastards to go against the core foundation of our country. We will no longer tolerate their unrest and mass destruction in our own capital. Like any parasite, we must exterminate them from the source from their rat den. We will drag them to prison where they belong."
  
 
 
@@ -182,7 +182,7 @@
  SIA_increase_gulf_of_thailand_extraction: "§YIncrease Gulf Of Thailand Extraction§!"
  SIA_increase_gulf_of_thailand_extraction_desc: ""
  
- SIA_opportunities_in_africa: "§YDeals With Africa and Canada§!"
+ SIA_opportunities_in_africa: "§YInvest In African Oil§!"
  SIA_opportunities_in_africa_desc: ""
  
  SIA_thailand_petrol_diplomacy: "Thailand's Petrol Diplomacy"
@@ -1141,7 +1141,7 @@
  thai_events.38.d: "Lieutenant Commander Santi Lunphae, a legendary Thai tenor, actor, songwriter, and musician, has passed away at the age of 88. Renowned for his distinctive and powerful voice, he was widely admired for his contributions to Thai music, particularly patriotic songs, classical works, and film soundtracks.\n\nSanti's passion for music began at age five, when he taught himself to sing by imitating recordings of the famous Italian opera singer Enrico Caruso. He later served with distinction in the Royal Thai Navy Band and Orchestra, where he performed, taught vocal performance, and arranged musical harmonies before pursuing a full-time career as a singer and classical vocal instructor.\n\nThroughout his illustrious career, he left behind a vast and enduring musical legacy that resonated deeply with the Thai people. He is perhaps best remembered for his iconic renditions of royal compositions by King Rama IX, particularly "The Highest Dream" (Khwam Fan An Sood Sut), a performance he considered the greatest pride of his artistic journey.\n\nHis artistic achievements earned widespread recognition, culminating in his designation as a National Artist in the Performing Arts. In his later years, he continued to teach classical singing and served as an advisor to the Dean of the College of Music at Mahidol University."
  thai_events.38.a: "To gild the back of the Buddha statue....."
  
- thai_events.39.t: "Prayut Vaporizes the Protests"
+ thai_events.39.t: "The Law Prevails"
  thai_events.39.d: ""
  thai_events.39.a: "BOP increase"
  
@@ -1394,6 +1394,11 @@
  thai_events_106_tt_a: "§gThe ministers will §Gautomatically§! finish §C1 focus§! at a time every §Y35 days§!, we are able to change our policies in the §YTwin Crisis§! decision category§!"
  thai_events.106.b: "This is a matter of urgency! Split up work to do both"
  thai_events_106_tt_b: "§gThe ministers will §Gautomatically§! finish §C2 focuses§! at a time every §Y70 days§!, we are able to change our policies in the §YTwin Crisis§! decision category§!"
+ 
+ thai_events.107.t: "China Issues A Warning Over Taiwan Involvement"
+ thai_events.107.d: "Something"
+ thai_events.107.a: "I'm so sorry"
+ thai_events.107.b: "Tell Winnie the Pooh they can't boss us around"
  
  thai_events.110.t: "Lisa releases “LALISA”"
  thai_events.110.d: "Lalisa "Lisa" Manobal the Thai K-pop star signed with the South Korean talent agency "YG entertainment" best known for her work in the girl group Blackpink has released her debut single album titled Lalisa.\n\nThe music video garnered 73.6 million views on YouTube within its first 24 hours, setting a record for the most views in a single day by a female music artist, and reached number two on the Billboard Global 200 chart. It also features Thai cultural elements reflecting Lisa's heritage, with Lisa wearing a golden Thai chada (traditional headpiece or crown) and traditional Thai attire while performing on a replica of Phanom Rung Stone Castle.\n\nAs one of Thailand's most successful music artists on the global stage, Lisa's song and music video quickly captured national attention.\nPrime Minister [SIAGetCurrentPMName] also issued a statement commending Lisa for her global success and for incorporating Thai heritage into her work. He praised her for introducing Thai culture to an international audience and strengthening Thailand's soft power."
@@ -1832,6 +1837,7 @@
  
  SIA_focus_done_automatically: "§YThis Focus is done automatically§!"
  SIA_coronavirus_ongoing: "§RCOVID§! is currently §ROngoing§!"
+ SIA_anti_government_protests: "§OProtests§! are §ROngoing§!"
  SIA_oil_crisis_ongoing: "The §YOil Crisis§! is currently §ROngoing§!"
  SIA_prayut_cant_do_this: "£GFX_palang_pracharath §BPalang Pracharath Party§! §Yinternal dispute has been sorted out§!"
  SIA_prayut_split: "§PPrayut§! and §BPrawit§! has §Rbroken off§!"
@@ -1875,7 +1881,7 @@
  SIA_loss_side: "Opposition Side"
  SIA_balance_range: "Medium Approval"
  SIA_motion_of_no_confidence_voted: "\n§YWhen the day of voting arrives for the Motion of No Confidence,§!"
- SIA_motion_of_no_confidence_voted_requirement1: "§O---2nd Motion of No Confidence---§!\n§CWe must have at least §Y20% Approval§! to survive§!\n §L-Of course, we have enough power to whip out enough votes if we fail to reach that amount, but doing so will leave us vulnerable to a §R3rd challenge§! and will require us §Y50% approval§!§!"
+ SIA_motion_of_no_confidence_voted_requirement1: "§O---2nd Motion of No Confidence---§!\n§CWe must have at least §Y20% Approval§! to survive§!\n §L-Of course, we have enough power to survive if we fail to reach that amount, but doing so will require us a §Y50% approval§! for the §R3rd motion of no confidence§!§!"
  SIA_motion_of_no_confidence_voted_requirementgood: "§O---3rd Motion of No Confidence---§!\n§CWe must have at least §Y30% Approval§! to survive§!"
  SIA_motion_of_no_confidence_voted_requirementbad: "§O---3rd Motion of No Confidence---§!\n§C§RSince we had to pull some strings in the 2nd vote§!, We must have at least §Y50% Approval§! to survive§!"
  SIA_loss_low_control_range: "Low Approval"
@@ -2136,7 +2142,7 @@
  
  SIA_twin_crisis_cat: "The Twin Crisis"
  SIA_twin_crisis_cat_desc: "§Y§!"
- SIA_coronavirus_category_desc: "\n\n\n\n\n£GFX_SIA_covid_banner\n\n\n\n\n\n\n\nThailand became the first country outside China to report a case of the COVID-19 virus on 13 January 2020, marking an early warning of the disease's global spread. \nIn light of this development, it is essential that we act decisively to contain the outbreak and ensure the safety and well-being of our citizens.\n\nThe Current Status of the Outbreak is: [SIA_covid_status]\n\n\n-------------------------------------------------------------------------------------------\n"
+ SIA_coronavirus_category_desc: "\n\n\n\n\n£GFX_SIA_covid_banner\n\n\n\n\n\n\n\nThailand became the first country outside China to report a case of the COVID-19 virus on 13 January 2020, marking an early warning of the disease's global spread. \nIn light of this development, it is essential that we act decisively to contain the outbreak and ensure the safety and well-being of our citizens.\n\nThe Current Status of the Outbreak is: [SIA_covid_status]\n\n\n"
  SIA_oil_crisis_cat_desc: "Our nation is facing the effects of the global oil crisis. Instability in Saudi Arabia have disrupted global energy markets, causing oil prices to surge worldwide.\n\nThe Ministry of Energy has stated that the government still possesses sufficient oil reserves to meet the nation's essential needs. However, these reserves are not unlimited, and supplies are dwindling as global disruptions threaten to cripple the economy. Immediate action is essential to prevent the situation from spiraling out of control.\n\n§YTotal Accumulated Days§!: §g[?SIA_total_oil_stockpiled_days]§!"
  SIA_oil_crisis_cat_title: "§YThe Oil Crisis§!"
  SIA_covid_title: "§YCoronavirus Pandemic§!"
@@ -2165,6 +2171,9 @@
  SIA_increase_minister_budget: "§GIncrease Ministers Budget§!"
  SIA_increase_minister_budget_tt: "§C7 Days§!§g will be taken off from the current active focus/focuses§!"
  SIA_oil_crisis_locked_text: "§YThis section will unlock after a second crisis has hit Thailand§!"
+ SIA_oil_crisis_dealt_with_text: "--§CThe Oil Crisis Has Been Dealt With§!--"
+ SIA_covid_dealt_with_text: "--§CThe Coronavirus Pandemic Has Been Dealt With§!--"
+ SIA_twin_crisis_ministers_done_text: "--§CThe Ministers Have Completed Their Work§!--"
  
  
  SIA_oil_in_reserves_mission: "Oil in Reserves"
@@ -2193,7 +2202,6 @@
  SIA_trump_deal: "\n\n\n\n\n£GFX_SIA_Prayut_Trump\n\n\n\n\n\n"
  
  SIA_import_from_kazakhstan: "Import From @KAZ Kazakhstan"
- SIA_negotiate_with_canada: "Negotiate With @CAN Canada"
  
  SIA_enact_oil_rationing_measures: "Enact Oil Rationing Measures"
  SIA_enact_oil_rationing_measures_desc: ""
@@ -2363,31 +2371,43 @@
  SIA_fight_the_arrests_decision: "Fight the Arrests"
  SIA_unify_the_movement: "Unify the Movement"
  
+ SIA_global_affairs_cat: "Global Affairs"
+ SIA_selected_conflict_title_text: "[GetGlobalAffairConflictTitle]"
+ SIA_selected_conflict_desc_text: "[GetGlobalAffairConflictDesc]"
+ SIA_selected_conflict_tooltip_text: "§Y[GetGlobalAffairConflictTooltip]§!"
+ SIA_selected_conflict_initials_text: "[GetGlobalAffairConflictInitials]"
+ SIA_saudi_civil_war_initials: "§GSCW§!"
+ SIA_arab_israeli_war_initials: "§GA§!-I §RW§!"
+ SIA_2nd_american_civil_war_initials: "§B2§!AC§RW§!"
+ SIA_add_global_affairs_entry_tt: "§LAdded Conflict to Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
+ 
  SIA_saudi_civil_war: "Saudi Civil War"
- SIA_saudi_civil_war_desc: "Our government has decided to become involved in the Saudi Arabian Civil War, following the major powers of the world, a move that would mark one of Thailand's most significant overseas military commitments in decades.\n\n§YWe are supporting§!: [GetSiaSaudiFaction]"
+ SIA_saudi_civil_war_desc: "\n\n\n\n\n£GFX_SIA_royal_thai_army\n\n\n\n\n\n\n\nOur government has decided to become involved in the Saudi Arabian Civil War, following the major powers of the world, a move that would mark one of Thailand's most significant overseas military commitments in decades.\n\n§YWe are supporting§!: [GetSiaSaudiFaction]"
  SIA_saudi_civil_war_support_sau: "§G[SAU.GetNameDef]§! @SAU"
  SIA_saudi_civil_war_support_roc: "§G[ROC.GetNameDef]§! @ROC"
  SIA_saudi_civil_war_support_arr: "§G[ARR.GetNameDef]§! @ARR"
- 
  SIA_saudi_civil_war_send_infantry_equipment: "§YARABIA§!: Send Infantry Equipment"
  SIA_saudi_civil_war_send_infantry_equipment_cost: "£infantry_equipment_text_icon §H350§!"
  SIA_saudi_civil_war_send_infantry_equipment_cost_blocked: "£infantry_equipment_text_icon §R350§!"
- 
  SIA_saudi_civil_war_send_heavy_equipment: "§YARABIA§!: Send Heavy Equipment"
  SIA_saudi_civil_war_send_heavy_equipment_cost: "£GFX_light_mechanized_texticon §H75§!"
  SIA_saudi_civil_war_send_heavy_equipment_cost_blocked: "£GFX_light_mechanized_texticon §R75§!"
- 
  SIA_saudi_civil_war_send_humanitarian: "§YARABIA§!: Send Humanitarian Aid"
  SIA_saudi_civil_war_intensify_volunteers: "§YARABIA§!: Intensify Volunteers"
- 
  SIA_saudi_civil_war_oil_tt: "§GIn exchange for aid, we will be provided oil§!"
+ 
+ SIA_arab_israeli_war: "Arab-Israeli War"
+ SIA_arab_israeli_war_desc: "\n\n\n\n\n£GFX_SIA_royal_thai_army\n\n\n\n\n\n\n\nBig Yahu is in trouble now!"
+ 
+ SIA_2nd_american_civil_war: "2nd American Civil War"
+ SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_royal_thai_army\n\n\n\n\n\n\n\ncrap, no more macdonalds"
+ 
+ 
+ 
+
  
  SIA_Economy_category: "Fueling the Engine"
  SIA_Economy_category_desc: "The Thai economy kinda needs upgrading "Quote here""
- 
- 
- 
- 
  
  SIA_environment_yearly_report: "§GEnvironment§! - Yearly Report"
  SIA_yearly_plan_expire: "--§RThis plan will expire at the next Yearly Report§!--"
@@ -2854,10 +2874,10 @@
  
  
  #Bookmark
- SIA_utn_path_tt: "£GFX_united_thai_nation §PUnited Thai Nation Party§!\n§RThe Government won during the Anti-Government Demonstrations\§!\n---------------\n\n\n\n\n£GFX_UTN_victorious\n\n\n\n\n\n§gDone that, still doing, and will continue to do.\nTrust in General Prayut to lead Thailand forward.§!"
- SIA_mfp_path_tt: "£GFX_orange_party_2 §OMove Forward Party§!\n§RThe Protestors won during the Anti-Government Demonstrations\§!\n---------------\n\n\n\n\n£GFX_mfp_path\n\n\n\n\n\n§gFeaturing even more failures to form government majority.§!"
+ SIA_utn_path_tt: "£GFX_united_thai_nation §PUnited Thai Nation Party§!\n§RThe Government won during the Anti-Government Demonstrations§!\n---------------\n\n\n\n\n£GFX_UTN_victorious\n\n\n\n\n\n§gDone that, still doing, and will continue to do.\nTrust in General Prayut to lead Thailand forward.§!"
+ SIA_mfp_path_tt: "£GFX_orange_party_2 §OMove Forward Party§!\n§RThe Protestors won during the Anti-Government Demonstrations§!\n---------------\n\n\n\n\n£GFX_mfp_path\n\n\n\n\n\n§gFeaturing even more failures to form government majority.§!"
  SIA_ptp_path_tt: "£GFX_phua_thai §RPheu Thai Party§!\n---------------\n\n\n\n\n£GFX_ptp_path\n\n\n\n\n\n§gThis is an otl reference§!"
- SIA_bhum_path_tt: "£GFX_bhumjaithai §1Bhumjaithai Party§!\n§RThe UTN has collapsed // Pheu Thai stalemated the Cambodian War\§!\n---------------\n\n\n\n\n£GFX_bhum_path\n\n\n\n\n\n§gDread it, run from it, Anutin is destined.§!"
+ SIA_bhum_path_tt: "£GFX_bhumjaithai §1Bhumjaithai Party§!\n§RThe UTN has collapsed // Pheu Thai stalemated the Cambodian War§!\n---------------\n\n\n\n\n£GFX_bhum_path\n\n\n\n\n\n§gDread it, run from it, Anutin is destined.§!"
 
  #Economic gui 
  SIA_economy_help_tt: "[SIA_economy_help_tt_dyn]"
@@ -2937,7 +2957,7 @@
  SIA_area_trend_change_1: "§YProgress§!"
  SIA_area_trend_change_2: "§GProsperity§!"
  SIA_area_trend_change_1_not_bangkok: "§YLocal Control§!"
- SIA_area_trend_change_2_not_bangkok: "§GCentralized§!"
+ SIA_area_trend_change_2_not_bangkok: "§GCentralized Control§!"
  
  SIA_environment_report_tt_1: "§gThe §YReport§! is out, last year has been a §GPerfect Success§!, reaching more than §Y12%§! progress and §Gsurpassing§! expectations§!"
  SIA_environment_report_tt_2: "§gThe §YReport§! is out, last year has been a §7Great Year§!, reaching more than §Y8%§! progress and §7passing§! several targets§!"

@@ -16,6 +16,7 @@ SIA_parliament_elections = {
 			country_event = thai_elections.2
 			country_event = thai_elections.3
 			activate_mission = SIA_campaign_cycle_moves
+			party_pos = yes
 		}
 	}
 	SIA_activate_election_2027 = {

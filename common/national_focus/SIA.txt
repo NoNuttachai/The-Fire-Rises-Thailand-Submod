@@ -485,10 +485,6 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			OR = {
-				has_idea = SIA_active_protests_1
-				has_idea = SIA_active_protests_2
-			}
 			has_country_flag = SIA_sided_with_prayut
 		}
 		available_if_capitulated = yes
@@ -541,7 +537,6 @@ focus_tree = {
 			has_country_flag = SIA_raise_trigger
 			
 		}
-		
 		available_if_capitulated = yes
 		
 		completion_reward = {
@@ -1082,7 +1077,6 @@ focus_tree = {
 			}
 			add_to_variable = { SIA_total_oil_stockpiled_days = 30 }
 			unlock_decision_tooltip = SIA_african_oil_deal
-			unlock_decision_tooltip = SIA_negotiate_with_canada
 		}
 	}
 	focus = {

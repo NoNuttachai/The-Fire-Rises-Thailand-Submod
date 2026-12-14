@@ -1424,7 +1424,7 @@ SIA_forpol_category = {
 	SIA_negotiate_with_argentina = {
 		visible = {
 			check_variable = { SIA_faf_nation = SIA }
-			has_completed_focus = SIA_off_continent_diplomacy
+			has_completed_focus = SIA_ventures_in_south_america
 		}
 		available = {
 		}
@@ -1463,7 +1463,7 @@ SIA_forpol_category = {
 	SIA_negotiate_with_brazil = {
 		visible = {
 			check_variable = { SIA_faf_nation = SIA }
-			has_completed_focus = SIA_off_continent_diplomacy
+			has_completed_focus = SIA_ventures_in_south_america
 		}
 		available = {
 		}
@@ -1502,7 +1502,7 @@ SIA_forpol_category = {
 	SIA_negotiate_with_iran = {
 		visible = {
 			check_variable = { SIA_faf_nation = SIA }
-			has_completed_focus = SIA_off_continent_diplomacy
+			has_completed_focus = SIA_middle_eastern_troubles
 		}
 		available = {
 		}
@@ -1545,7 +1545,7 @@ SIA_forpol_category = {
 			NOT = {
 				has_global_flag = saudi_civil_war_flag
 			}
-			has_completed_focus = SIA_off_continent_diplomacy
+			has_completed_focus = SIA_middle_eastern_troubles
 		}
 		available = {
 		}
@@ -1689,7 +1689,7 @@ SIA_forpol_category = {
 			ISR = {
 				has_war = no
 			}
-			has_completed_focus = SIA_off_continent_diplomacy
+			has_completed_focus = SIA_middle_eastern_troubles
 		}
 		available = {
 		}
@@ -1728,7 +1728,7 @@ SIA_forpol_category = {
 	SIA_african_ventures = {
 		visible = {
 			check_variable = { SIA_faf_nation = SIA }
-			has_completed_focus = SIA_off_continent_diplomacy
+			has_completed_focus = SIA_african_adventure
 		}
 		available = {
 		}

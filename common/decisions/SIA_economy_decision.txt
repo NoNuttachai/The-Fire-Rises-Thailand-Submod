@@ -860,9 +860,6 @@ SIA_Economy_category = {
 		}
 		available = {
 			all_core_state = {
-				limit = {
-					is_core_of = SIA
-				}
 				infrastructure > 3
 				office_park > 2
 			}
@@ -1399,7 +1396,7 @@ SIA_Economy_category = {
 			tag = SIA
 		}
 		available = {
-			NOT = { infrastructure = 10 }
+			NOT = { infrastructure > 9 }
 		}
 		visible = {
 			has_country_flag = SIA_econ_activate_generic_infrastructure

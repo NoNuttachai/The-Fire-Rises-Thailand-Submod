@@ -452,6 +452,7 @@ SIA_select_minister_auto_focus = {
 			clr_country_flag = SIA_auto_minister_focus_on
 			clear_variable = SIA_constant_days_auto
 			clear_variable = SIA_auto_style
+			set_variable = { SIA_min_auto_done = 1 }
 		}
 	}
 	

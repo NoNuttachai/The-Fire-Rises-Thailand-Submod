@@ -109,7 +109,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			NOT = { has_country_flag = SIA_sided_with_prayut }
-			has_completed_focus = SIA_workers_union_strikes
+			has_completed_focus = SIA_galvanize_the_left
 			has_active_mission = SIA_the_protests_intensify
 		}
 		days_remove = 15
@@ -150,7 +150,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			NOT = { has_country_flag = SIA_sided_with_prayut }
-			has_completed_focus = SIA_a_leftist_united_front
+			has_completed_focus = SIA_galvanize_the_left
 			has_active_mission = SIA_the_protests_intensify
 		}
 		days_remove = 30
@@ -436,7 +436,7 @@ SIA_protests_category = {
 			tag = SIA
 		}
 		visible = {
-			has_completed_focus = SIA_social_media_activism
+			has_completed_focus = SIA_utilized_the_media
 		}
 		cost = 50
 		fire_only_once = yes
@@ -460,7 +460,7 @@ SIA_protests_category = {
 			tag = SIA
 		}
 		visible = {
-			has_completed_focus = SIA_social_media_activism
+			has_completed_focus = SIA_utilized_the_media
 			check_variable = { SIA_bbc_protests = 0 }
 		}
 		cost = 20
@@ -541,7 +541,7 @@ SIA_protests_category = {
 			tag = SIA
 		}
 		visible = {
-			has_completed_focus = SIA_social_media_activism
+			has_completed_focus = SIA_utilized_the_media
 			check_variable = { SIA_amnesty = 0 }
 		}
 		cost = 20

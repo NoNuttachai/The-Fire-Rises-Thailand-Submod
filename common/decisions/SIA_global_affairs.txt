@@ -1,7 +1,46 @@
-SIA_saudi_civil_war = {
+SIA_global_affairs_cat = {
+	SIA_global_affairs_clear_all = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			clear_array = SIA_involved_conflict_array
+		}
+	}
+	SIA_global_affairs_add_saudi_entry = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { entry = 1 }
+			SIA_add_global_affairs_entry = yes
+		}
+	}
+	SIA_global_affairs_add_israel_entry = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { entry = 2 }
+			SIA_add_global_affairs_entry = yes
+		}
+	}
+	SIA_global_affairs_add_2acw_entry = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { entry = 3 }
+			SIA_add_global_affairs_entry = yes
+		}
+	}
+	
+	## SAUDI CIVIL WAR ##
 	SIA_saudi_civil_war_send_infantry_equipment = {
 		icon = GFX_GER_guns_decision
-		visible = { has_country_flag = SIA_intervene_in_the_saudi_civil_war }
+		visible = {
+			check_variable = { SIA_selected_conflict = 1 }
+		}
 		custom_cost_trigger = {
 			has_equipment = {
 				infantry_equipment > 349
@@ -12,6 +51,7 @@ SIA_saudi_civil_war = {
 				infantry_equipment > 349
 			}
 		}
+		
 		custom_cost_text = SIA_saudi_civil_war_send_infantry_equipment_cost
 		ai_will_do = { factor = 1 }
 		days_re_enable = 15
@@ -79,7 +119,9 @@ SIA_saudi_civil_war = {
 	}
 	SIA_saudi_civil_war_send_heavy_equipment = {
 		icon = GFX_SOV_decision_military_aid
-		visible = { has_country_flag = SIA_intervene_in_the_saudi_civil_war }
+		visible = {
+			check_variable = { SIA_selected_conflict = 1 }
+		}
 		ai_will_do = { factor = 1 }
 		days_re_enable = 15
 		custom_cost_trigger = {
@@ -157,7 +199,9 @@ SIA_saudi_civil_war = {
 	}
 	SIA_saudi_civil_war_send_humanitarian = {
 		icon = GFX_SOV_decision_military_aid
-		visible = { has_country_flag = SIA_intervene_in_the_saudi_civil_war }
+		visible = {
+			check_variable = { SIA_selected_conflict = 1 }
+		}
 		cost = 50
 		ai_will_do = { factor = 1 }
 		days_re_enable = 15
@@ -247,7 +291,7 @@ SIA_saudi_civil_war = {
 	SIA_saudi_civil_war_intensify_volunteers = {
 		icon = GFX_SOV_decision_military_aid
 		visible = { 
-			has_country_flag = SIA_intervene_in_the_saudi_civil_war 
+			check_variable = { SIA_selected_conflict = 1 }
 			NOT = { 
 				has_country_flag = SIA_saudi_civil_war_max_volunteers 
 			} 

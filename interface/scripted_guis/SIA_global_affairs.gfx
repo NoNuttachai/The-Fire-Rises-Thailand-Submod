@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_SIA_involved_conflict_box_outline"
+		textureFile = "gfx/interface/SIA/global_affairs/involved_conflict_box_outline.png"
+	}
+}
