@@ -40,7 +40,12 @@ guiTypes = {
 			format = left
 			alwaystransparent = yes
 		}
-		
+		iconType = {
+			name = "no_conflict_icon"
+			quadTextureSprite = "GFX_SIA_no_conflicts"
+			position = { x = 25 y = 5 }
+			pdx_tooltip = no_conflict_icon_tt
+		}
 		instantTextBoxType = {
 			name = "SIA_line_separate_covid"
 			position = { x = 25 y = 100 }
@@ -53,7 +58,7 @@ guiTypes = {
 		
 		instantTextBoxType = {
 			name = "SIA_selected_conflict_title"
-			position = { x = 75 y = 115 }
+			position = { x = 65 y = 115 }
 			font = "VCR02_26"
 			maxwidth = 375
 			text = SIA_selected_conflict_title_text

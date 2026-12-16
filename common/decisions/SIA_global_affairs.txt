@@ -16,6 +16,15 @@ SIA_global_affairs_cat = {
 			SIA_add_global_affairs_entry = yes
 		}
 	}
+	SIA_global_affairs_remove_saudi_entry = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { entry = 1 }
+			SIA_remove_global_affairs_entry = yes
+		}
+	}
 	SIA_global_affairs_add_israel_entry = {
 		visible = {
 			is_debug = yes
@@ -23,6 +32,15 @@ SIA_global_affairs_cat = {
 		complete_effect = {
 			set_temp_variable = { entry = 2 }
 			SIA_add_global_affairs_entry = yes
+		}
+	}
+	SIA_global_affairs_remove_israel_entry = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { entry = 2 }
+			SIA_remove_global_affairs_entry = yes
 		}
 	}
 	SIA_global_affairs_add_2acw_entry = {
@@ -34,7 +52,15 @@ SIA_global_affairs_cat = {
 			SIA_add_global_affairs_entry = yes
 		}
 	}
-	
+	SIA_global_affairs_remove_2acw_entry = {
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { entry = 3 }
+			SIA_remove_global_affairs_entry = yes
+		}
+	}
 	## SAUDI CIVIL WAR ##
 	SIA_saudi_civil_war_send_infantry_equipment = {
 		icon = GFX_GER_guns_decision

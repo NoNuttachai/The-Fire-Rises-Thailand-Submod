@@ -2379,10 +2379,15 @@
  SIA_saudi_civil_war_initials: "§GSCW§!"
  SIA_arab_israeli_war_initials: "§GA§!-I §RW§!"
  SIA_2nd_american_civil_war_initials: "§B2§!AC§RW§!"
- SIA_add_global_affairs_entry_tt: "§LAdded Conflict to Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
+ SIA_add_global_affairs_entry_tt: "§L§GAdded§! Conflict to Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
+ SIA_remove_global_affairs_entry_tt: "§L§RRemove§! Conflict from Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
+ 
+ SIA_no_conflicts_selected: "The World As It Is"
+ SIA_no_conflicts_selected_desc: "\n\n\n\n\n£GFX_SIA_ministry_of_foreign_affairs_banner\n\n\n\n\n\n\n\nThailand is not known to be active in meddling with global conflicts, but when called, we shouldn't ignore an opportunity to save a government in need."
+ no_conflict_icon_tt: "§LThe world is quiet, or perhaps we have §Rfeigned ignorance§!. For now, our soldiers will be stationed at their barracks knowing they will not be sent to fight in foreign land.§!"
  
  SIA_saudi_civil_war: "Saudi Civil War"
- SIA_saudi_civil_war_desc: "\n\n\n\n\n£GFX_SIA_royal_thai_army\n\n\n\n\n\n\n\nOur government has decided to become involved in the Saudi Arabian Civil War, following the major powers of the world, a move that would mark one of Thailand's most significant overseas military commitments in decades.\n\n§YWe are supporting§!: [GetSiaSaudiFaction]"
+ SIA_saudi_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_1\n\n\n\n\n\n\n\nOur government has decided to become involved in the Saudi Arabian Civil War, following the major powers of the world, a move that would mark one of Thailand's most significant overseas military commitments in decades.\n\n§YWe are supporting§!: [GetSiaSaudiFaction]"
  SIA_saudi_civil_war_support_sau: "§G[SAU.GetNameDef]§! @SAU"
  SIA_saudi_civil_war_support_roc: "§G[ROC.GetNameDef]§! @ROC"
  SIA_saudi_civil_war_support_arr: "§G[ARR.GetNameDef]§! @ARR"
@@ -2397,10 +2402,10 @@
  SIA_saudi_civil_war_oil_tt: "§GIn exchange for aid, we will be provided oil§!"
  
  SIA_arab_israeli_war: "Arab-Israeli War"
- SIA_arab_israeli_war_desc: "\n\n\n\n\n£GFX_SIA_royal_thai_army\n\n\n\n\n\n\n\nBig Yahu is in trouble now!"
+ SIA_arab_israeli_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_2\n\n\n\n\n\n\n\nBig Yahu is in trouble now!"
  
  SIA_2nd_american_civil_war: "2nd American Civil War"
- SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_royal_thai_army\n\n\n\n\n\n\n\ncrap, no more macdonalds"
+ SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3\n\n\n\n\n\n\n\ncrap, no more macdonalds"
  
  
  
@@ -2984,11 +2989,18 @@
  area_approval_status_4: "Since control is §gdivided§!, the Area's approval will decrease by §R0.45%§!"
  area_approval_status_5: "Since this is controlled by a §gMinor Party§!, the Area's approval will decrease by §R0.35%§!"
  SIA_approval_box_fill_tt: "£GFX_FRA_Happy_with_Regime_texticon §GArea Approval§!: §Y[?SIA_map_var:SIA_state_approval]%/100%§!"
+ SIA_approval_box_fill_tt_delayed: "Monthly Decay: [?SIA_map_var:SIA_area_approval_monthly_decay|+-2]"
  SIA_local_leader_strength_box_fill_tt: "Area Trend:\n§Y[?SIA_map_var:SIA_state_local_strength|2]%§!  |  §G[?SIA_map_var:SIA_area_2nd_var_3rd_mech|2]%§!"
  SIA_local_leader_strength_box_fill_tt_delayed: "§LModifiers:§!\n[GetAreaTrendModifiers]"
  SIA_areatrend_0: ""
- SIA_areatrend_1: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_MANPOWER$: [?1504:SIA_area_approval_trend_1_local_manpower|-+2%]\n$MODIFIER_LOCAL_FACTORIES$: [?1504:SIA_area_approval_trend_1_local_factories|-+2%]\n£energy_consumption_texticon Local Factories Energy Consumption: [?1504:SIA_area_approval_trend_1_local_factory_energy|+-2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?1504:SIA_area_approval_trend_1_state_production_speed|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?1504:SIA_area_approval_trend_1_local_approval|-+2]\nThis Area's Fuel Growth: [?1504:SIA_area_approval_trend_1_engine_growth|-+2]\n\n--§LOther Modifiers§!--\nMonthly Environment Progress: [?1504:SIA_area_approval_trend_1_environment|-+2]"
- SIA_areatrend_2: ""
+ SIA_areatrend_1: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_MANPOWER$: [?1504:SIA_area_approval_trend_local_manpower|-+2%]\n$MODIFIER_LOCAL_FACTORIES$: [?1504:SIA_area_approval_trend_local_factories|-+2%]\n£energy_consumption_texticon Local Factories Energy Consumption: [?1504:SIA_area_approval_trend_local_factory_energy|+-2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?1504:SIA_area_approval_trend_state_production_speed|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval1|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth1|-+2]\n\n--§LOther Modifiers§!--\nMonthly Environment Progress: [?SIA_area_approval_trend_environment|-+2]"
+ SIA_areatrend_2: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?890:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?890:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?890:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval2|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth2|-+2]"
+ SIA_areatrend_3: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?289:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?289:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?289:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval3|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth3|-+2]"
+ SIA_areatrend_4: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?1505:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?1505:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?1505:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval4|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth4|-+2]"
+ SIA_areatrend_5: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?891:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?891:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?891:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval5|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth5|-+2]"
+ SIA_areatrend_6: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?1506:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?1506:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?1506:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval6|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth6|-+2]"
+ SIA_areatrend_7: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?724:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?724:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?724:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval7|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth7|-+2]"
+ SIA_areatrend_8: "--§LAREA SPECIFIC§!--\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: [?1503:SIA_area_approval_trend_local_building_slots_factor|-+2%]\n$MODIFIER_STATE_PRODUCTION_SPEED_BUILDINGS_FACTOR$: [?1503:SIA_area_approval_trend_state_production_speed|-+2%]\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: [?1503:SIA_area_approval_trend_local_resources_factor|-+2%]\n\n£GFX_FRA_Happy_with_Regime_texticon This Area's Approval Change: [?SIA_area_approval_trend_local_approval8|-+2]\nThis Area's Fuel Growth: [?SIA_area_approval_trend_engine_growth8|-+2]"
  SIA_approval_area_text: "Area Approval of Government"
  SIA_local_leader_strength_text: "§YLocal§! Control vs §GCentralized§! Control"
  SIA_bangkok_progress_vs_prosperity_text: "Bangkok\n§YProgress§! vs §GProsperity§!"

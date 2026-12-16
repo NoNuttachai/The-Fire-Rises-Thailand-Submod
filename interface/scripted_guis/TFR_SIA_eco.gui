@@ -401,6 +401,7 @@ guiTypes = {
 				position = { x = 226 y = 100 }
 				spriteType = "GFX_SIA_approval_bar_fill"
 				pdx_tooltip = SIA_approval_box_fill_tt
+				pdx_tooltip_delayed = SIA_approval_box_fill_tt_delayed
 			}
 			instantTextBoxType = {
 				name = "SIA_local_leader_text"

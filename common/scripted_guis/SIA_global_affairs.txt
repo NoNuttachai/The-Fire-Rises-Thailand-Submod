@@ -18,7 +18,9 @@ scripted_gui = {
 			}
 		}
 		triggers = {
-			
+			no_conflict_icon_visible = {
+				NOT = { check_variable = { SIA_involved_conflict_array^num > 0 } }
+			}
 			
 			
 			

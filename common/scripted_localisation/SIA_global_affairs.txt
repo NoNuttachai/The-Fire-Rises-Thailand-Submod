@@ -68,7 +68,7 @@ defined_text = {
 		localization_key = SIA_2nd_american_civil_war
 	}
 	text = {
-		
+		localization_key = SIA_no_conflicts_selected
 	}
 }
 defined_text = {
@@ -118,6 +118,6 @@ defined_text = {
 		localization_key = SIA_2nd_american_civil_war_desc
 	}
 	text = {
-		
+		localization_key = SIA_no_conflicts_selected_desc
 	}
 }

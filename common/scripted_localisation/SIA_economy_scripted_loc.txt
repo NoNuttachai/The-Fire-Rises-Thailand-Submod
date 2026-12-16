@@ -222,17 +222,45 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			OR = {
-				check_variable = { SIA_map_var = 2 }
-				check_variable = { SIA_map_var = 3 }
-				check_variable = { SIA_map_var = 4 }
-				check_variable = { SIA_map_var = 5 }
-				check_variable = { SIA_map_var = 6 }
-				check_variable = { SIA_map_var = 7 }
-				check_variable = { SIA_map_var = 8 }
-			}
+			check_variable = { SIA_map_var = 2 }
 		}
 		localization_key = SIA_areatrend_2
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 3 }
+		}
+		localization_key = SIA_areatrend_3
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 4 }
+		}
+		localization_key = SIA_areatrend_4
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 5 }
+		}
+		localization_key = SIA_areatrend_5
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 6 }
+		}
+		localization_key = SIA_areatrend_6
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 7 }
+		}
+		localization_key = SIA_areatrend_7
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_map_var = 8 }
+		}
+		localization_key = SIA_areatrend_8
 	}
 	text = {
 		localization_key = SIA_areatrend_0

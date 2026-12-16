@@ -2971,6 +2971,8 @@ country_event = {
 	
     option = {
         name = thai_events.47.a
+		set_temp_variable = { entry = 1 }
+		SIA_remove_global_affairs_entry = yes
 		add_timed_idea = {
 			idea = SIA_triumph_in_saudi_arabia
 			days = 300

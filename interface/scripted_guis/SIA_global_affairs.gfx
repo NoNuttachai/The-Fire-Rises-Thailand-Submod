@@ -3,4 +3,24 @@ spriteTypes = {
 		name = "GFX_SIA_involved_conflict_box_outline"
 		textureFile = "gfx/interface/SIA/global_affairs/involved_conflict_box_outline.png"
 	}
+	spriteType = {
+		name = "GFX_SIA_no_conflicts"
+		textureFile = "gfx/interface/SIA/global_affairs/no_conflicts.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_ministry_of_foreign_affairs_banner"
+		textureFile = "gfx/texticons/banners/deccat/SIA_ministry_of_foreign_affairs_banner.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_global_affairs_banner_1"
+		textureFile = "gfx/texticons/banners/deccat/SIA_global_affairs_banner_1.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_global_affairs_banner_2"
+		textureFile = "gfx/texticons/banners/deccat/SIA_global_affairs_banner_2.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_global_affairs_banner_3"
+		textureFile = "gfx/texticons/banners/deccat/SIA_global_affairs_banner_3.png"
+	}
 }

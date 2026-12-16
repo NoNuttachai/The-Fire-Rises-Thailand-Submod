@@ -213,7 +213,7 @@ SIA_renewable_economy_drive_dynamic_modifier = { #UTN Econ spirit
 	global_building_slots_factor = SIA_renewable_economy_drive_global_building_slots_factor
 	production_factory_max_efficiency_factor = SIA_renewable_economy_drive_production_factory_max_efficiency_factor
 	production_lack_of_resource_penalty_factor = SIA_renewable_economy_drive_production_lack_of_resource_penalty_factor
-	local_resources_factor = SIA_renewable_economy_drive_local_resources_factor
+	local_resources_factor_factor = SIA_renewable_economy_drive_local_resources_factor_factor
 	industrial_development_monthly = SIA_renewable_economy_drive_industrial_development_monthly
 	poverty_development_monthly = SIA_renewable_economy_drive_poverty_development_monthly
 	farming_development_monthly = SIA_renewable_economy_drive_farming_development_monthly
@@ -236,10 +236,10 @@ SIA_area_approval_1_dynamic_modifier = { #Bangkok
 			is_puppet = yes
 		}
 	}
-	local_factories = SIA_area_approval_trend_1_local_factories
-	local_manpower = SIA_area_approval_trend_1_local_manpower
-	state_production_speed_buildings_factor = SIA_area_approval_trend_1_state_production_speed
-	local_factory_energy_consumption = SIA_area_approval_trend_1_local_factory_energy
+	local_factories = SIA_area_approval_trend_local_factories
+	local_manpower = SIA_area_approval_trend_local_manpower
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_factory_energy_consumption = SIA_area_approval_trend_local_factory_energy
 }
 SIA_area_approval_2_dynamic_modifier = { #north
 	icon = "GFX_ETH_chinese_investments"
@@ -251,6 +251,9 @@ SIA_area_approval_2_dynamic_modifier = { #north
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
 SIA_area_approval_3_dynamic_modifier = { #central
 	icon = "GFX_ETH_chinese_investments"
@@ -262,6 +265,9 @@ SIA_area_approval_3_dynamic_modifier = { #central
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
 SIA_area_approval_4_dynamic_modifier = { #east
 	icon = "GFX_ETH_chinese_investments"
@@ -273,6 +279,9 @@ SIA_area_approval_4_dynamic_modifier = { #east
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
 SIA_area_approval_5_dynamic_modifier = { #northeast
 	icon = "GFX_ETH_chinese_investments"
@@ -284,6 +293,9 @@ SIA_area_approval_5_dynamic_modifier = { #northeast
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
 SIA_area_approval_6_dynamic_modifier = { #west
 	icon = "GFX_ETH_chinese_investments"
@@ -295,6 +307,9 @@ SIA_area_approval_6_dynamic_modifier = { #west
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
 SIA_area_approval_7_dynamic_modifier = { #south
 	icon = "GFX_ETH_chinese_investments"
@@ -306,6 +321,9 @@ SIA_area_approval_7_dynamic_modifier = { #south
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
 SIA_area_approval_8_dynamic_modifier = { #pattani
 	icon = "GFX_ETH_chinese_investments"
@@ -317,4 +335,7 @@ SIA_area_approval_8_dynamic_modifier = { #pattani
 			is_puppet = yes
 		}
 	}
+	local_building_slots_factor = SIA_area_approval_trend_local_building_slots_factor
+	state_production_speed_buildings_factor = SIA_area_approval_trend_state_production_speed
+	local_resources_factor = SIA_area_approval_trend_local_resources_factor
 }
