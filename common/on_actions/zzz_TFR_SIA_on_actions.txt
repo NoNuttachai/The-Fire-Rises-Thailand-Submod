@@ -89,6 +89,84 @@ on_actions = {
 				set_variable = { bangkok_mayor = 0 }
 				activate_mission = SIA_first_no_confidence_vote
 				activate_mission = SIA_2020_budget_bill_vote
+				
+				add_equipment_to_stockpile = {
+					type = motorized_rocket_equipment_1
+					amount = 21
+					producer = PRC
+				}
+				add_equipment_to_stockpile = {
+					type = rocket_artillery_equipment_1
+					amount = 6
+					producer = PRC
+				}
+				add_equipment_to_stockpile = {
+					type = spaa_equipment_1
+					amount = 18
+					producer = USA
+				}
+				add_equipment_to_stockpile = {
+					type = modern_tank_artillery_equipment_1
+					amount = 20
+					producer = USA
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_1
+					amount = 116
+					producer = USA
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment_2
+					amount = 32
+					producer = USA
+				}
+				
+				
+				#Tanks
+				add_equipment_to_stockpile = {
+					type = modern_tank_chassis_2
+					amount = 49
+					variant_name = "VT-4"
+					producer = SIA
+				}
+				add_equipment_to_stockpile = {
+					type = modern_tank_chassis_1
+					amount = 49
+					variant_name = "T-84 Oplot-M"
+					producer = SIA
+				}
+				add_equipment_to_stockpile = {
+					type = modern_tank_chassis_1
+					amount = 178
+					variant_name = "M60A1/A3"
+					producer = SIA
+				}
+				add_equipment_to_stockpile = {
+					type = modern_tank_chassis_1
+					amount = 105
+					variant_name = "M48A5"
+					producer = SIA
+				}
+				
+				#Light Tanks
+				add_equipment_to_stockpile = {
+					type = light_tank_chassis_1
+					amount = 106
+					variant_name = "Stingray"
+					producer = SIA
+				}
+				add_equipment_to_stockpile = {
+					type = light_tank_chassis_1
+					amount = 49
+					variant_name = "FV101 Scorpion"
+					producer = SIA
+				}
+				add_equipment_to_stockpile = {
+					type = light_tank_chassis_0
+					amount = 24
+					variant_name = "M41 Walker Bulldog"
+					producer = SIA
+				}
 			}
 		}
 	}
