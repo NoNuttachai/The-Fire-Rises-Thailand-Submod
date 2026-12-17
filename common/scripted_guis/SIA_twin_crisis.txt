@@ -17,32 +17,48 @@ scripted_gui = {
 				has_country_flag = SIA_oil_crisis_ongoing
 			}
 			SIA_oil_crisis_title_visible = {
-				has_country_flag = SIA_oil_crisis_ongoing
+				OR = {
+					has_country_flag = SIA_oil_crisis_ongoing
+					check_variable = { SIA_oil_dealt = 1 }
+				}
 			}
 			SIA_oil_crisis_desc_visible = {
 				has_country_flag = SIA_oil_crisis_ongoing
 			}
 			SIA_policy_title_visible = {
 				has_completed_focus = SIA_the_two_ministers
+				check_variable = { SIA_min_auto_done = 0 }
 			}
 			SIA_policy_desc_visible = {
 				has_completed_focus = SIA_the_two_ministers
+				check_variable = { SIA_min_auto_done = 0 }
 			}
 			SIA_policy_status_visible = {
 				has_completed_focus = SIA_the_two_ministers
+				check_variable = { SIA_min_auto_done = 0 }
 			}
 			
 			SIA_oil_crisis_locked_visible = {
 				NOT = { has_country_flag = SIA_oil_crisis_ongoing }
+				check_variable = { SIA_oil_dealt = 0 }
 			}
 			SIA_twin_crisis_locked_visible = {
 				NOT = { has_completed_focus = SIA_the_two_ministers }
+				check_variable = { SIA_min_auto_done = 0 }
 			}
-			
-			
-			
-			
-			
+			SIA_twin_crisis_ministers_done_visible = {
+				check_variable = { SIA_min_auto_done = 1 }
+			}
+			SIA_oil_crisis_dealt_with_visible = {
+				NOT = { has_country_flag = SIA_oil_crisis_ongoing }
+				check_variable = { SIA_oil_dealt = 1 }
+			}
+			SIA_covid_desc_visible = {
+				check_variable = { SIA_covid_dealt = 0 }
+			}
+			SIA_covid_dealt_with_visible = {
+				check_variable = { SIA_covid_dealt = 1 }
+			}
 			
 			
 			

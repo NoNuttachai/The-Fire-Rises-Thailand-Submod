@@ -1,0 +1,52 @@
+SIA_add_global_affairs_entry = {
+	if = {
+		limit = {
+			check_variable = { entry = 1 }
+		}
+		add_to_array = { SIA_involved_conflict_array = 1 } #Saudi
+	}
+	else_if = {
+		limit = {
+			check_variable = { entry = 2 }
+		}
+		add_to_array = { SIA_involved_conflict_array = 2 } #Israel
+		
+	}
+	else_if = {
+		limit = {
+			check_variable = { entry = 3 }
+		}
+		add_to_array = { SIA_involved_conflict_array = 3 } #2ACW
+		
+	}
+	custom_effect_tooltip = SIA_add_global_affairs_entry_tt
+}
+SIA_remove_global_affairs_entry = {
+	if = {
+		limit = {
+			check_variable = { entry = 1 }
+		}
+		remove_from_array = { SIA_involved_conflict_array = 1 } #Saudi
+	}
+	else_if = {
+		limit = {
+			check_variable = { entry = 2 }
+		}
+		remove_from_array = { SIA_involved_conflict_array = 2 } #Israel
+		
+	}
+	else_if = {
+		limit = {
+			check_variable = { entry = 3 }
+		}
+		remove_from_array = { SIA_involved_conflict_array = 3 } #2ACW
+		
+	}
+	if = {
+		limit = {
+			check_variable = { SIA_selected_conflict = entry }
+		}
+		set_variable = { SIA_selected_conflict = 0 }
+	}
+	custom_effect_tooltip = SIA_remove_global_affairs_entry_tt
+}

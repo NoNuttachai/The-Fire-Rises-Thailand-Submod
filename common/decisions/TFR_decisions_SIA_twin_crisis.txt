@@ -17,7 +17,7 @@ SIA_twin_crisis_cat = {
 		}
 		is_good = yes
 		selectable_mission = no
-		days_mission_timeout = 7
+		days_mission_timeout = 1
 		timeout_effect = {
 			SIA_auto_do_ministers_focus = yes
 			set_variable = { SIA_days_auto_remain = 0 }
@@ -183,6 +183,7 @@ SIA_twin_crisis_cat = {
 			}
 			set_temp_variable = { increase = 1 }
 			SIA_decrease_youth_status = yes
+			set_variable = { SIA_oil_dealt = 1 }
 		}
 	}
 	SIA_oil_distribution_to_stations = {
@@ -552,46 +553,6 @@ SIA_twin_crisis_cat = {
 			add_to_variable = { SIA_total_oil_stockpiled_days = 50 }
 			add_opinion_modifier = {
 				target = KAZ
-				modifier = SIA_oil_imports
-			}
-		}
-	}
-	SIA_negotiate_with_canada = {
-		icon = GFX_decision_generic_oil
-		available = { has_country_flag = SIA_oil_crisis_ongoing }
-		visible = {
-			has_country_flag = SIA_oil_diplomacy 
-			country_exists = CAN
-			has_completed_focus = SIA_thailand_petrol_diplomacy
-		}
-		targets = {
-			CAN
-		}
-		ai_will_do = { factor = 1 }
-		fire_only_once = yes
-		cost = 30
-		days_remove = 15
-		days_re_enable = 25
-		
-		modifier = {
-			consumer_goods_factor = 0.1
-		}
-		remove_effect = {
-			if = {
-				limit = {
-					NOT = {
-						has_active_mission = SIA_oil_in_reserves_mission
-					}
-				}
-				activate_mission = SIA_oil_in_reserves_mission
-			}
-			add_days_mission_timeout = {
-				mission = SIA_oil_in_reserves_mission
-				days = 30
-			}
-			add_to_variable = { SIA_total_oil_stockpiled_days = 30 }
-			add_opinion_modifier = {
-				target = CAN
 				modifier = SIA_oil_imports
 			}
 		}
@@ -1037,8 +998,8 @@ SIA_twin_crisis_cat = {
 		}
 	}
 	SIA_demonstrate_infront_of_the_ministry_of_energy = {
-		available = { has_completed_focus = SIA_petrol_demonstrations }
-		visible = { has_completed_focus = SIA_petrol_demonstrations }
+		available = { has_completed_focus = SIA_organize_fuel_protests }
+		visible = { has_completed_focus = SIA_organize_fuel_protests }
 		cost = 20
 		fire_only_once = yes
 		ai_will_do = { factor = 1 }
@@ -1059,8 +1020,8 @@ SIA_twin_crisis_cat = {
 		}
 	}
 	SIA_demonstrate_infront_of_the_ptt_headquarters = {
-		available = { has_completed_focus = SIA_petrol_demonstrations }
-		visible = { has_completed_focus = SIA_petrol_demonstrations }
+		available = { has_completed_focus = SIA_organize_fuel_protests }
+		visible = { has_completed_focus = SIA_organize_fuel_protests }
 		cost = 20
 		fire_only_once = yes
 		ai_will_do = { factor = 1 }
@@ -1184,6 +1145,7 @@ SIA_twin_crisis_cat = {
 			}
 			set_temp_variable = { increase = 1 }
 			SIA_decrease_youth_status = yes
+			set_variable = { SIA_covid_dealt = 1 }
 		}
 		cancel_trigger = {
 			hidden_trigger = {

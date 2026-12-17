@@ -1,3 +1,8 @@
+# Focus Tree Design by Logi (this is the 3rd rework)
+# Coded by Totalsand
+
+
+
 focus_tree = {
 	id = SIA_2023_utn_focus_tree
 	country = {

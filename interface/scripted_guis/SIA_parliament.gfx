@@ -61,13 +61,13 @@ spriteTypes = {
 	
 	#PTP Speakers
 	spriteType = {
-		name = "GFX_SIA_speaker_2.1" #Pichet Chuamuangpan
-		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/ptp_pichet.png"
+		name = "GFX_SIA_speaker_2.1" #Suchart Tancharoen
+		textureFile = "gfx/interface/SIA/parliament/speaker_portraits/ptp_suchart.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_house_speaker_banner_2_1"
-		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/pichet.png"
+		texturefile = "gfx/interface/SIA/parliament/speaker_portraits/suchart.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {

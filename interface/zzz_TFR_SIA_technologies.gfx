@@ -1,4 +1,30 @@
 spriteTypes = {
+	## PLANES ##
+	SpriteType = {
+		name = "GFX_SIA_iw_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/Aircraft/SIA_f-16.png"
+	}	
+	SpriteType = {
+		name = "GFX_SIA_basic_small_airframe_medium"
+		texturefile = "gfx/interface/technologies/Aircraft/SIA_gripen.png"
+	}
+	SpriteType = {
+		name = "GFX_SIA_alpha_jet_a"
+		texturefile = "gfx/interface/technologies/Aircraft/SIA_alpha_jet_a.png"
+	}
+	SpriteType = {
+		name = "GFX_SIA_f-5"
+		texturefile = "gfx/interface/technologies/Aircraft/SIA_f-5.png"
+	}
+	## TRAINS ##
+	SpriteType = {
+		name = "GFX_SIA_basic_train_medium"
+		texturefile = "gfx/interface/technologies/Autism/SIA_freight_train_1.png"
+	}	
+	SpriteType = {
+		name = "GFX_SIA_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/Autism/SIA_freight_train_2.png"
+	}
 	## Infantry Weapon ##
 	SpriteType = {
 		name = "GFX_SIA_infantry_weapons1_medium"

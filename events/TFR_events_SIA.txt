@@ -328,6 +328,7 @@ country_event = { #Battle of Phnom Penh
     desc = thai_cambodia_tension.11.d
 	picture = GFX_report_phnom_penh
 	is_triggered_only = yes
+	fire_only_once = yes
 	trigger = {
 		has_country_flag = SIA_thai_cambodia_tension
 	}
@@ -1166,19 +1167,21 @@ country_event = { #Akanat becomes important
 		add_ideas = SIA_suchart_chomklin_hog
     }
 }
-country_event = { #Choose either Suchart or Akanat
+country_event = { #Akanat takes control after UTN stalemate in Cambodia
     id = thai_prayut.38
     title = thai_prayut.38.t
     desc = thai_prayut.38.d
+	picture = GFX_report_akanat_promphan
 	is_triggered_only = yes
 
-    option = { #Suchart
+    option = { #
         name = thai_prayut.38.a
+		add_political_power = -25
+		add_popularity = {
+			ideology = authoritarian_democrat
+			popularity = -0.02
+		}
 		custom_effect_tooltip = thai_prayut_38_a_tt
-    }
-	option = { #Akanat
-        name = thai_prayut.38.b
-		custom_effect_tooltip = thai_prayut_38_b_tt
     }
 }
 country_event = { #Lucrative Deals triggered
@@ -1560,7 +1563,7 @@ country_event = { # 2023 PTP - Paetongtarn Shinawatra
     option = { 
         name = thai_elections.11.a
 		custom_effect_tooltip = thai_elections_11_tt
-		set_variable = { ptp_candidate = 2 } 
+		
 		
 		if = { #regular grab undecided
 			limit = {
@@ -2488,6 +2491,7 @@ country_event = {
 				SIA_oil_crisis_2
 				SIA_oil_crisis_3
 			}
+			set_variable = { SIA_oil_dealt = 1 }
 		}
 	}
 }
@@ -2855,6 +2859,8 @@ country_event = {
 	
     option = {
         name = thai_events.44.a
+		set_temp_variable = { entry = 1 }
+		SIA_add_global_affairs_entry = yes
 		set_variable = { SIA_saudi_civil_war_support = 1 }
 		custom_effect_tooltip = thai_events_44_a_tt
 		set_country_flag = SIA_intervene_in_the_saudi_civil_war
@@ -2865,9 +2871,12 @@ country_event = {
 				days = 300
 			}
 		}
+		
 	}
 	option = {
         name = thai_events.44.b
+		set_temp_variable = { entry = 1 }
+		SIA_add_global_affairs_entry = yes
 		set_variable = { SIA_saudi_civil_war_support = 2 }
 		custom_effect_tooltip = thai_events_44_b_tt
 		set_country_flag = SIA_intervene_in_the_saudi_civil_war
@@ -2881,6 +2890,8 @@ country_event = {
 	}
 	option = {
         name = thai_events.44.c
+		set_temp_variable = { entry = 1 }
+		SIA_add_global_affairs_entry = yes
 		set_variable = { SIA_saudi_civil_war_support = 3 }
 		custom_effect_tooltip = thai_events_44_c_tt
 		set_country_flag = SIA_intervene_in_the_saudi_civil_war
@@ -2960,6 +2971,8 @@ country_event = {
 	
     option = {
         name = thai_events.47.a
+		set_temp_variable = { entry = 1 }
+		SIA_remove_global_affairs_entry = yes
 		add_timed_idea = {
 			idea = SIA_triumph_in_saudi_arabia
 			days = 300
@@ -3917,11 +3930,7 @@ country_event = {
 	picture = GFX_report_apirat_retire
     option = {
         name = thai_events.103.a
-		hidden_effect = {
-			remove_ideas = SIA_apirat_kongsompong_army_chief
-		}
 		retire_character = SIA_apirat_kongsompong_char
-		add_ideas = SIA_narongpan_jitkaewthae_army_chief
 		SIA_narongpan_jitkaewthae_char = {
 			add_skill_level = 2
 			add_attack = 2
@@ -3944,23 +3953,19 @@ country_event = {
 	picture = GFX_report_narongphan_retires
     option = {
         name = thai_events.104.a
-		#hidden_effect = {
-		#	remove_ideas = SIA_narongpan_jitkaewthae_army_chief
-		#}
-		#retire_character = SIA_narongpan_jitkaewthae_char
-		#add_ideas = SIA_charoenchai_hinthao_army_chief
-		#SIA_charoenchai_hinthao_char = {
-		#	add_skill_level = 2
-		#	add_attack = 2
-		#	add_defense = 1
-		#	add_planning = 2
-		#	add_logistics = 2
-		#	promote_leader = yes
-		#	add_timed_unit_leader_trait = {
-		#		trait = recently_promoted
-		#		days = 60
-		#	}
-		#}
+		retire_character = SIA_narongpan_jitkaewthae_char
+		SIA_charoenchai_hinthao_char = {
+			add_skill_level = 2
+			add_attack = 2
+			add_defense = 1
+			add_planning = 2
+			add_logistics = 2
+			promote_leader = yes
+			add_timed_unit_leader_trait = {
+				trait = recently_promoted
+				days = 60
+			}
+		}
 	}
 }
 country_event = { 
@@ -3993,6 +3998,34 @@ country_event = {
 	after = {
 		set_country_flag = SIA_auto_minister_focus_on
 		SIA_auto_do_ministers_focus = yes
+		
+	}
+}
+country_event = { 
+    id = thai_events.107 #China yells at you why are you helping Taiwan
+    title = thai_events.107.t
+    desc = thai_events.107.d
+	fire_only_once = yes
+	trigger = {
+		tag = SIA
+		has_global_flag = PRC_ongoing_taiwan_war
+		PRC = {
+			has_war_with = CHI
+		}
+		CHI = {
+			has_volunteers_amount_from = {
+				tag = SIA
+				count > 0
+			}
+		}
+	}
+	picture = GFX_PRC_minus_soc_credit
+    option = {
+        name = thai_events.107.a
+		recall_volunteers_from = CHI
+	}
+	option = {
+        name = thai_events.107.b
 		
 	}
 }

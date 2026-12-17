@@ -24,3 +24,15 @@
 		}
 	}
 }
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = convoy_1
+			creator = "SIA"
+		}
+		requested_factories = 6
+		progress = 0.3
+	}
+}

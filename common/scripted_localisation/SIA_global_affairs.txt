@@ -1,0 +1,123 @@
+defined_text = {
+	name = GetGlobalAffairEntryAddTitle
+	text = {
+		trigger = {
+			check_variable = { entry = 1 } #Saudi
+		}
+		localization_key = SIA_saudi_civil_war
+	}
+	text = {
+		trigger = {
+			check_variable = { entry = 2 } #Israel
+		}
+		localization_key = SIA_arab_israeli_war
+	}
+	text = {
+		trigger = {
+			check_variable = { entry = 3 } #2acw
+		}
+		localization_key = SIA_2nd_american_civil_war
+	}
+	text = {
+		
+	}
+}
+defined_text = {
+	name = GetGlobalAffairConflictTooltip
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 1 } #Saudi
+		}
+		localization_key = SIA_saudi_civil_war
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 2 } #Israel
+		}
+		localization_key = SIA_arab_israeli_war
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 3 } #2acw
+		}
+		localization_key = SIA_2nd_american_civil_war
+	}
+	text = {
+		
+	}
+}
+
+defined_text = {
+	name = GetGlobalAffairConflictTitle
+	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 1 } #Saudi
+		}
+		localization_key = SIA_saudi_civil_war
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 2 } #Israel
+		}
+		localization_key = SIA_arab_israeli_war
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 3 } #2acw
+		}
+		localization_key = SIA_2nd_american_civil_war
+	}
+	text = {
+		localization_key = SIA_no_conflicts_selected
+	}
+}
+defined_text = {
+	name = GetGlobalAffairConflictInitials
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 1 } #Saudi
+		}
+		localization_key = SIA_saudi_civil_war_initials
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 2 } #Israel
+		}
+		localization_key = SIA_arab_israeli_war_initials
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 3 } #2acw
+		}
+		localization_key = SIA_2nd_american_civil_war_initials
+	}
+	text = {
+		
+	}
+}
+
+
+defined_text = {
+	name = GetGlobalAffairConflictDesc
+	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 1 } #Saudi
+		}
+		localization_key = SIA_saudi_civil_war_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 2 } #Israel
+		}
+		localization_key = SIA_arab_israeli_war_desc
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 3 } #2acw
+		}
+		localization_key = SIA_2nd_american_civil_war_desc
+	}
+	text = {
+		localization_key = SIA_no_conflicts_selected_desc
+	}
+}

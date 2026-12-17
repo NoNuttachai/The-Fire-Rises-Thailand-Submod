@@ -135,9 +135,14 @@ defined_text = {
     name = Bangkok_status
     text= {
 		trigger = {
-			CAM = {
-				controls_state = 1504
-		    }
+			OR = {
+				CAM = {
+					controls_state = 1505
+				}
+				CAM = {
+					controls_state = 1504
+				}
+			}
 		}
 		localization_key = Bangkok_CAM 
 	}

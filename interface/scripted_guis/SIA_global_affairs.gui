@@ -1,0 +1,104 @@
+guiTypes = {
+	
+	containerWindowType = {
+		name = "SIA_global_affairs_container"
+		position = { x = 0 y = 0 }
+		size = { width = 470 height = 460 }
+		
+		containerWindowType = {
+			name = "involved_conflicts_scrollingpurposes"
+			autohide_scrollbars = yes
+			horizontalScrollbar = "bottom_horizontal_slider"
+			smooth_scrolling = yes
+			position = { x = 25 y = 0 }
+			clipping = yes
+			size = { width = 464 height= 100 }
+
+			background = {
+				name = "Background"
+				spriteType ="GFX_tiled_window_transparent"
+			}
+			
+			gridBoxType = {
+				name = "involved_conflicts_gridbox"
+				position = { x = 0 y = 0 }
+				size = { width = 100%% height = 100%% }
+				format = "UPPER_LEFT"
+				slotsize = {
+					width = 116 height = 100
+				}
+				max_slots_horizontal = 99
+				add_horizontal = yes
+			}
+		}
+		instantTextBoxType = {
+			name = "SIA_involved_conflicts_text"
+			position = { x = 15 y = -15 }
+			font = "VCR02_16"
+			maxwidth = 460
+			text = "Involved Conflicts:"
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "no_conflict_icon"
+			quadTextureSprite = "GFX_SIA_no_conflicts"
+			position = { x = 25 y = 5 }
+			pdx_tooltip = no_conflict_icon_tt
+		}
+		instantTextBoxType = {
+			name = "SIA_line_separate_covid"
+			position = { x = 25 y = 100 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_policy_title_line_separate
+			format = left
+			alwaystransparent = yes
+		}
+		
+		instantTextBoxType = {
+			name = "SIA_selected_conflict_title"
+			position = { x = 65 y = 115 }
+			font = "VCR02_26"
+			maxwidth = 375
+			text = SIA_selected_conflict_title_text
+			format = center
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "SIA_selected_conflict_desc"
+			position = { x = 15 y = 145 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_selected_conflict_desc_text
+			format = left
+			alwaystransparent = yes
+		}
+		
+	}
+	containerWindowType = {
+		name = "SIA_involved_conflict_container"
+		size = { width = 116 height = 85 }
+		buttonType = {
+			name = "box_outline"
+			quadTextureSprite = "GFX_SIA_involved_conflict_box_outline"
+			position = { x = 0 y = 5 }
+			pdx_tooltip = SIA_selected_conflict_tooltip_text
+		}
+		iconType = {
+			name = "conflict_icon"
+			quadTextureSprite = "GFX_GER_saudi_proxy"
+			position = { x = 30 y = 5 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "SIA_selected_conflict_initials"
+			position = { x = 43 y = 51 }
+			font = "VCR02_12"
+			maxwidth = 460
+			text = SIA_selected_conflict_initials_text
+			format = left
+			alwaystransparent = yes
+		}
+	}
+}

@@ -56,11 +56,7 @@ guiTypes = {
 				name = "SIA_bangkok_box"
 				position = { x = 338 y = 80 }
 				spriteType = "GFX_SIA_box_outline"
-			}
-			buttonType = {
-				name = "SIA_bangkok_box"
-				position = { x = 338 y = 80 }
-				spriteType = "GFX_SIA_box_outline"
+				pdx_tooltip = SIA_bangkok_icon_tt
 			}
 			instantTextBoxType = {
 				name = "SIA_bangkok_box_text"
@@ -405,6 +401,7 @@ guiTypes = {
 				position = { x = 226 y = 100 }
 				spriteType = "GFX_SIA_approval_bar_fill"
 				pdx_tooltip = SIA_approval_box_fill_tt
+				pdx_tooltip_delayed = SIA_approval_box_fill_tt_delayed
 			}
 			instantTextBoxType = {
 				name = "SIA_local_leader_text"
@@ -435,6 +432,7 @@ guiTypes = {
 				position = { x = 226 y = 200 }
 				spriteType = "GFX_SIA_local_leader_strength_bar_fill"
 				pdx_tooltip = SIA_local_leader_strength_box_fill_tt
+				pdx_tooltip_delayed = SIA_local_leader_strength_box_fill_tt_delayed
 			}
 			instantTextBoxType = {
 				name = "SIA_approval_nationwide_text"
@@ -443,7 +441,7 @@ guiTypes = {
 				maxwidth = 500
 				text = SIA_approval_nationwide_text
 				format = left
-				alwaystransparent = yes
+				pdx_tooltip = SIA_approval_nationwide_text_tt
 			}
 			iconType = {
 				name = "SIA_approval_map_overlay"

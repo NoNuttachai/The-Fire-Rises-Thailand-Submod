@@ -371,13 +371,13 @@ spriteTypes = {
 	#----------------- UNUSED ------------
 	spriteType = {
 		name = "GFX_ministry_of_energy_oil_protests"
-		texturefile = "gfx/texticons/banners/texticon_ministry_of_energy_oil_protests.png"
+		texturefile = "gfx/texticons/banners/events/texticon_ministry_of_energy_oil_protests.png"
 		legacy_lazy_load = no
 	}
 	
 	spriteType = {
 		name = "GFX_protests_in_front_of_ptt_hq"
-		texturefile = "gfx/texticons/banners/texticon_protests_in_front_of_ptt_hq.png"
+		texturefile = "gfx/texticons/banners/events/texticon_protests_in_front_of_ptt_hq.png"
 		legacy_lazy_load = no
 	}
 	
@@ -385,17 +385,17 @@ spriteTypes = {
 	#--------------5-Focus-----------------
 	spriteType = {
 		name = "GFX_SIA_cambodia_war2"
-		texturefile = "gfx/texticons/banners/ideas/cambodia_war2.png"
+		texturefile = "gfx/texticons/banners/focus/cambodia_war2.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_prawit_and_prayut"
-		texturefile = "gfx/texticons/banners/prawit_and_prayut.png"
+		texturefile = "gfx/texticons/banners/focus/prawit_and_prayut.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_brothersforever"
-		texturefile = "gfx/texticons/banners/brothersforever.png"
+		texturefile = "gfx/texticons/banners/focus/brothersforever.png"
 		legacy_lazy_load = no
 	}
 	

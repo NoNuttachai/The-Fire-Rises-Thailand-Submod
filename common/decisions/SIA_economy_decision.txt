@@ -699,6 +699,130 @@ SIA_Economy_category = {
 			add_income = yes
 		}
 	}
+	SIA_boost_trend_10_leftside_selected = {
+		icon = generic_crisis 
+		
+		allowed = {
+			tag = SIA
+		}
+		
+	    available = {
+	   
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { change_temp = 10 }
+			set_temp_variable = { trend = 1 }
+			SIA_change_area_trend_specific = yes
+			
+		}
+	}
+	SIA_boost_trend_10_righttside_selected = {
+		icon = generic_crisis 
+		
+		allowed = {
+			tag = SIA
+		}
+		
+	    available = {
+	   
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { change_temp = 10 }
+			set_temp_variable = { trend = 2 }
+			SIA_change_area_trend_specific = yes
+			
+		}
+	}
+	SIA_boost_trend_10_lefttside_all = {
+		icon = generic_crisis 
+		
+		allowed = {
+			tag = SIA
+		}
+		
+	    available = {
+	   
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { change_temp = 10 }
+			set_temp_variable = { trend = 1 }
+			SIA_change_area_trend_all = yes
+			
+		}
+	}
+	SIA_boost_trend_10_righttside_all = {
+		icon = generic_crisis 
+		
+		allowed = {
+			tag = SIA
+		}
+		
+	    available = {
+	   
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { change_temp = 10 }
+			set_temp_variable = { trend = 2 }
+			SIA_change_area_trend_all = yes
+			
+		}
+	}
+	SIA_boost_approval_10_selected = {
+		icon = generic_crisis 
+		
+		allowed = {
+			tag = SIA
+		}
+		
+	    available = {
+	   
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { change_temp = 10 }
+			SIA_change_area_approval_specific = yes
+			
+		}
+	}
+	SIA_boost_approval_15_all = {
+		icon = generic_crisis 
+		
+		allowed = {
+			tag = SIA
+		}
+		
+	    available = {
+	   
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_temp_variable = { change_temp = 15 }
+			SIA_change_area_approval_all = yes
+			
+		}
+	}
 	SIA_activate_other_two_mechs = {
 		icon = generic_crisis 
 		
@@ -721,6 +845,9 @@ SIA_Economy_category = {
 			add_dynamic_modifier = {
 				modifier = SIA_specialist_upkeep_dynamic_modifier
 			}
+			add_dynamic_modifier = {
+				modifier = SIA_national_approval_dynamic_modifier
+			}
 		}
 	}
 	
@@ -733,9 +860,6 @@ SIA_Economy_category = {
 		}
 		available = {
 			all_core_state = {
-				limit = {
-					is_core_of = SIA
-				}
 				infrastructure > 3
 				office_park > 2
 			}
@@ -1015,7 +1139,7 @@ SIA_Economy_category = {
 		visible = {
 			check_variable = { SIA_econ_tab = 2 } 
 		}
-		days_remove = 120
+		days_remove = 60
 		cost = 75
 		remove_effect = {
 			set_temp_variable = { change_temp = 1 }
@@ -1272,7 +1396,7 @@ SIA_Economy_category = {
 			tag = SIA
 		}
 		available = {
-			NOT = { infrastructure = 10 }
+			NOT = { infrastructure > 9 }
 		}
 		visible = {
 			has_country_flag = SIA_econ_activate_generic_infrastructure

@@ -199,3 +199,80 @@ units = {
 		
 	}
 }
+
+
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_2
+			creator = "SIA"
+		}
+		requested_factories = 2
+		progress = 0.6
+		efficiency = 60
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_2
+			creator = "SIA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 40
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "SIA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 40
+	}
+	add_equipment_production = {
+		equipment = {
+			type = mechanized_equipment_1
+			creator = "SIA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 45
+	}
+	add_equipment_production = {
+		equipment = {
+			type = light_mechanized_equipment_1
+			creator = "SIA" 
+		}
+		requested_factories = 1
+		progress = 0.5
+		efficiency = 40
+	}
+	add_equipment_production = {
+		equipment = {
+			type = modern_tank_artillery_equipment_1
+			creator = "SIA" 
+		}
+		requested_factories = 1
+		progress = 0.3
+		efficiency = 30
+	}
+	add_equipment_production = {
+		equipment = {
+			type = spaa_equipment_1
+			creator = "SIA" 
+		}
+		requested_factories = 0
+		progress = 0
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = utility_helicopter_equipment_1
+			creator = "SIA" 
+		}
+		requested_factories = 0
+		progress = 0
+		efficiency = 50
+	}
+}

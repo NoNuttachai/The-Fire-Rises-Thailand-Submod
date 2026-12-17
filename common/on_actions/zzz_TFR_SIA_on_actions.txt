@@ -89,7 +89,43 @@ on_actions = {
 				set_variable = { bangkok_mayor = 0 }
 				activate_mission = SIA_first_no_confidence_vote
 				activate_mission = SIA_2020_budget_bill_vote
-				add_ideas = SIA_apirat_kongsompong_army_chief
+			}
+		}
+	}
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					FROM.FROM = { state = 1515 }
+				}
+				if =  {
+					limit = {
+						tag = SIA
+						SIA = { has_country_flag = SIA_thai_cambodia_tension }
+					}
+					country_event = thai_cambodia_tension.11
+				}
+			}
+			if = {
+				limit = {
+					FROM.FROM = { state = 1504 }
+				}
+				if =  {
+					limit = {
+						tag = CAM
+						SIA = { has_country_flag = SIA_thai_cambodia_tension }
+					}
+					set_global_flag = show_peace_popup_alert
+					set_global_flag = war_won
+					CAM = {
+						save_global_event_target_as = winning_country
+					}
+					SIA = {
+						save_global_event_target_as = losing_country
+					}
+					white_peace = SIA
+					SIA = { country_event = thai_cambodia_tension.7 }
+				}
 			}
 		}
 	}
@@ -112,6 +148,52 @@ on_actions = {
 					has_country_flag = SIA_auto_opposition_focus_on
 				}
 				SIA_auto_opposition_tick = yes
+			}
+			if = {
+				limit = {
+					SIA = {
+						has_country_flag = SIA_thai_cambodia_tension
+						controls_state = 1515
+						has_war_with = CAM
+					}
+				}
+				white_peace = CAM
+				annex_country = {
+					target = CAM
+				}
+				SIA = {
+					release_puppet = CAM
+					CAM = {
+						set_cosmetic_tag = CAM_thai_occupation_government
+						set_politics = {
+							ruling_party = nationalist
+							long_name = "Thai Occupational Authority"
+							name = "Thai Occupational Authority"
+						}
+						set_popularities = {
+							nationalist = 100
+						}
+						create_country_leader = {
+							name = SIA_Boonsin_Padklang 
+							picture = "gfx/leaders/Occupied_CAM/SIA_Boonsin_Padklang.png"
+							ideology = military_junta
+							traits = {
+							}
+						}
+						remove_ideas = SIA_thai_cambodia_conflict
+						add_ideas = SIA_thai_military_occupation
+					}
+					clr_country_flag = SIA_thai_cambodia_tension
+					country_event = thai_cambodia_tension.6
+				}
+				set_global_flag = show_peace_popup_alert
+				set_global_flag = war_won
+				SIA = {
+					save_global_event_target_as = winning_country
+				}
+				CAM = {
+					save_global_event_target_as = losing_country
+				}
 			}
 		}
 	}
