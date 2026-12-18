@@ -55,24 +55,7 @@ focus_tree = {
 		select_effect = {
 		}	
 		completion_reward = {
-		    set_country_flag = BJT_fadetoblue_enabled
-			set_country_flag = BJT_role_Anutin
-			mark_focus_tree_layout_dirty = yes
-			set_variable = { SIA_BJT_senator = 120 }
-			set_variable = { SIA_BJT_institution_count = 13 }
-			set_variable = { SIA_fadetoblue_income_growth_factor_var = 0.05 }
-			set_variable = { SIA_fadetoblue_production_speed_officepark_factor_var = 0.05 }
-			#Max of independent institution is 42 btw
-			hidden_effect = {
-			   add_dynamic_modifier = { modifier = SIA_fade_to_blue_dynamic_modifier }
-			   add_dynamic_modifier = { modifier = SIA_fadetoblue_hidden_dynamic_modifier }
-			   #Setup the characters
-			   set_variable = { SIA_fadetoblue_political_power_factor_var = 0.1 }
-			   set_variable = { SIA_fadetoblue_political_power_gain_var = 0.025 }
-			   set_variable = { SIA_fadetoblue_business_value_factor_var = 0.05 }
-			   set_variable = { SIA_fadetoblue_stability_factor_var = 5 }
-			   set_variable = { SIA_fadetoblue_conservative_drift_var = 0.01 }
-			}
+		    set_up_fadetoblue = yes
 		}
 	}
 	
