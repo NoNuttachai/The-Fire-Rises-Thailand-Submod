@@ -1,0 +1,1396 @@
+
+focus_tree = {
+	id = SIA_2026_bhumjaithai_focus_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 1
+			tag = SIA
+		}
+	}
+	shared_focus = SIA_presentation
+	shared_focus = SIA_thailand_in_the_world_stage
+	shared_focus = SIA_marching_in_phnom_penh
+	shared_focus = SIA_neither_a_victory_nor_defeat
+	shared_focus = SIA_eastern_conundrum
+	shared_focus = SIA_eastern_showdown
+	shared_focus = SIA_war_of_giants
+	
+	inlay_window = {
+		id = SIA_BJT_focus_inlay_window
+		position = { x = 2250 y = 25 }        
+	}
+	
+	focus = {
+		id = SIA_the_Anutin_cabinet
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 18
+		y = 0
+		cost = 1
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_fade_to_blue
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_the_Anutin_cabinet
+		prerequisite = { focus = SIA_the_Anutin_cabinet }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		    set_country_flag = BJT_fadetoblue_enabled
+			set_country_flag = BJT_role_Anutin
+			mark_focus_tree_layout_dirty = yes
+			set_variable = { SIA_BJT_senator = 120 }
+			set_variable = { SIA_BJT_institution_count = 13 }
+			set_variable = { SIA_fadetoblue_income_growth_factor_var = 0.05 }
+			set_variable = { SIA_fadetoblue_production_speed_officepark_factor_var = 0.05 }
+			#Max of independent institution is 42 btw
+			hidden_effect = {
+			   add_dynamic_modifier = { modifier = SIA_fade_to_blue_dynamic_modifier }
+			   add_dynamic_modifier = { modifier = SIA_fadetoblue_hidden_dynamic_modifier }
+			   #Setup the characters
+			   set_variable = { SIA_fadetoblue_political_power_factor_var = 0.1 }
+			   set_variable = { SIA_fadetoblue_political_power_gain_var = 0.025 }
+			   set_variable = { SIA_fadetoblue_business_value_factor_var = 0.05 }
+			   set_variable = { SIA_fadetoblue_stability_factor_var = 5 }
+			   set_variable = { SIA_fadetoblue_conservative_drift_var = 0.01 }
+			}
+		}
+	}
+	
+	#Anutin tree
+	focus = {
+		id = SIA_BJT_government_digitalization
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Anutin
+			  has_country_flag = BJT_fadetoblue_enabled
+			  NOT = { has_country_flag = BJT_postvote_noconfidence }
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_south_area
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_government_digitalization
+		prerequisite = { focus = SIA_BJT_government_digitalization }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_poonpong_report
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_government_digitalization
+		prerequisite = { focus = SIA_BJT_government_digitalization }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_tomorrow_in_pattaya
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_poonpong_report
+		prerequisite = { focus = SIA_BJT_poonpong_report }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_hold_the_ground
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -9
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Anutin
+			  has_country_flag = BJT_fadetoblue_enabled
+			  NOT = { has_country_flag = BJT_postvote_noconfidence }
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_listen_to_us
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_hold_the_ground
+		prerequisite = { focus = SIA_BJT_hold_the_ground }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_sent_with_love
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Anutin
+			  has_country_flag = BJT_fadetoblue_enabled
+			  NOT = { has_country_flag = BJT_postvote_noconfidence }
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_green_economy
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_sent_with_love
+		prerequisite = { focus = SIA_BJT_sent_with_love }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_agenda_cannabis
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_sent_with_love
+		prerequisite = { focus = SIA_BJT_sent_with_love }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_drug_amendment
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_agenda_cannabis
+		prerequisite = { focus = SIA_BJT_agenda_cannabis }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_manning_the_gun
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 11
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Anutin
+			  has_country_flag = BJT_fadetoblue_enabled
+			  NOT = { has_country_flag = BJT_postvote_noconfidence }
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_supachai_urge
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_manning_the_gun
+		prerequisite = { focus = SIA_BJT_manning_the_gun }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_paradon_grievance
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 2
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_manning_the_gun
+		prerequisite = { focus = SIA_BJT_manning_the_gun }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_left_hypocrisy
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -2
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_manning_the_gun
+		prerequisite = { focus = SIA_BJT_manning_the_gun }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_equal_education #plus
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 3
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_south_area }
+		prerequisite = { focus = SIA_BJT_green_economy }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_shot_fired
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Anutin
+			  has_country_flag = BJT_fadetoblue_enabled
+			  NOT = { has_country_flag = BJT_postvote_noconfidence }
+			  #has_country_flag = BJT_vote_noconfidence
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_out_of_luck
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_shot_fired }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		     #has_country_flag = BJT_vote_of_no_confidence
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	#Newin tree
+	focus = {
+		id = SIA_BJT_spirit_buriram
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Newin
+			  has_country_flag = BJT_fadetoblue_enabled
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_what_on_the_news
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_spirit_buriram
+		prerequisite = { focus = SIA_BJT_spirit_buriram }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_standard_process
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_spirit_buriram
+		prerequisite = { focus = SIA_BJT_spirit_buriram }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_everything_in_buriram
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_standard_process
+		prerequisite = { focus = SIA_BJT_standard_process }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_the_fool_bargain
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -9
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Newin
+			  has_country_flag = BJT_fadetoblue_enabled
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_the_lovers
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -2
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_the_fool_bargain
+		prerequisite = { focus = SIA_BJT_the_fool_bargain }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_the_devil
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_the_fool_bargain
+		prerequisite = { focus = SIA_BJT_the_fool_bargain }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_the_hanged_man
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 3
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_the_fool_bargain
+		prerequisite = { focus = SIA_BJT_the_lovers }
+		prerequisite = { focus = SIA_BJT_the_devil }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_secure_the_senate
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		allow_branch = {
+		      has_country_flag = BJT_role_Newin
+			  has_country_flag = BJT_fadetoblue_enabled
+		}
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_control_committee
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_secure_the_senate
+		prerequisite = { focus = SIA_BJT_secure_the_senate }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_tight_lipped
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_secure_the_senate
+		prerequisite = { focus = SIA_BJT_secure_the_senate }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_with_us_or_against_us
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_tight_lipped
+		prerequisite = { focus = SIA_BJT_tight_lipped }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_five_of_sword
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 9
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		allow_branch = {
+		      has_country_flag = BJT_role_Newin
+			  has_country_flag = BJT_fadetoblue_enabled
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_justice
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_five_of_sword
+		prerequisite = { focus = SIA_BJT_five_of_sword }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_temperance
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 2
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_five_of_sword
+		prerequisite = { focus = SIA_BJT_five_of_sword }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_the_hierophant
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 3
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_five_of_sword
+		prerequisite = { focus = SIA_BJT_justice }
+		prerequisite = { focus = SIA_BJT_temperance }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_supachai_amendment
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 3
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_what_on_the_news }
+		prerequisite = { focus = SIA_BJT_control_committee }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_loud_house
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		allow_branch = {
+		      has_country_flag = BJT_role_Newin
+			  has_country_flag = BJT_fadetoblue_enabled
+			  NOT = { has_country_flag = BJT_postvote_noconfidence }
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_necessary_funding
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_loud_house
+		prerequisite = { focus = SIA_BJT_loud_house }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_victory_for_you_and_me
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_supachai_amendment
+		prerequisite = { focus = SIA_BJT_supachai_amendment }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		allow_branch = {
+		     #has_country_flag = Newin_at_Buriram
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_the_emperor
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 5
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_loud_house
+		prerequisite = { focus = SIA_BJT_victory_for_you_and_me }
+		prerequisite = { focus = SIA_BJT_the_hanged_man focus = SIA_BJT_the_hierophant }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		allow_branch = {
+		     #has_country_flag = Newin_at_Buriram
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	#Post Vote of No Confidence (Legal Route)
+	focus = {
+		id = SIA_BJT_seeing_blue
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		allow_branch = {
+		     has_country_flag = BJT_role_Anutin
+			 has_country_flag = BJT_postvote_noconfidence
+			 NOT = { has_country_flag = BJT_silent_coup }
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_only_beginning
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_seeing_blue
+		prerequisite = { focus = SIA_BJT_seeing_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_walking_fine_line
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_only_beginning
+		prerequisite = { focus = SIA_BJT_only_beginning }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_conservative_magician
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_seeing_blue
+		prerequisite = { focus = SIA_BJT_seeing_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_business_as_usual
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_conservative_magician
+		prerequisite = { focus = SIA_BJT_conservative_magician }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_asia_hysteria
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_seeing_blue
+		prerequisite = { focus = SIA_BJT_seeing_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_in_khmer
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_asia_hysteria
+		prerequisite = { focus = SIA_BJT_asia_hysteria }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_forward_with_bhumjaithai
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 3
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_seeing_blue
+		prerequisite = { focus = SIA_BJT_walking_fine_line }
+		prerequisite = { focus = SIA_BJT_business_as_usual }
+		prerequisite = { focus = SIA_BJT_in_khmer }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_newin_in_buriram
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_forward_with_bhumjaithai
+		prerequisite = { focus = SIA_BJT_forward_with_bhumjaithai }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_police_action_east
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_forward_with_bhumjaithai
+		prerequisite = { focus = SIA_BJT_forward_with_bhumjaithai }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_guardian_of_sea
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_forward_with_bhumjaithai
+		prerequisite = { focus = SIA_BJT_police_action_east }
+		prerequisite = { focus = SIA_BJT_newin_in_buriram }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	
+	
+	#Post Vote of no confidence (Silent Coup route)
+	focus = {
+		id = SIA_BJT_avoiding_tragedy
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_fade_to_blue
+		prerequisite = { focus = SIA_BJT_fade_to_blue }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		allow_branch = {
+		     has_country_flag = BJT_role_Anutin
+			  has_country_flag = BJT_postvote_noconfidence
+			  has_country_flag = BJT_silent_coup
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_only_beginning_SC
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_avoiding_tragedy
+		prerequisite = { focus = SIA_BJT_avoiding_tragedy }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_rely_on_military
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_only_beginning_SC
+		prerequisite = { focus = SIA_BJT_only_beginning_SC }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_behead_devils
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_avoiding_tragedy
+		prerequisite = { focus = SIA_BJT_avoiding_tragedy }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_blue_democracy
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_behead_devils
+		prerequisite = { focus = SIA_BJT_behead_devils }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_spectre_of_communism
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 3
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_avoiding_tragedy
+		prerequisite = { focus = SIA_BJT_avoiding_tragedy }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_in_khmer_SC
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 1
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_spectre_of_communism
+		prerequisite = { focus = SIA_BJT_spectre_of_communism }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_in_our_palm
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 3
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_avoiding_tragedy
+		prerequisite = { focus = SIA_BJT_rely_on_military }
+		prerequisite = { focus = SIA_BJT_blue_democracy }
+		prerequisite = { focus = SIA_BJT_in_khmer_SC }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_newin_in_buriram_SC
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = -2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_in_our_palm
+		prerequisite = { focus = SIA_BJT_in_our_palm }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_police_action_east_SC
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 2
+		y = 1
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_in_our_palm
+		prerequisite = { focus = SIA_BJT_in_our_palm }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = SIA_BJT_forge_our_own_path
+		icon = GFX_goal_SIA_Another_Year_with_Prayut
+		x = 0
+		y = 2
+		cost = 2
+		ai_will_do = {
+			factor = 10
+		}
+		relative_position_id = SIA_BJT_in_our_palm
+		prerequisite = { focus = SIA_BJT_newin_in_buriram_SC }
+		prerequisite = { focus = SIA_BJT_police_action_east_SC }
+		available = {
+			SIA_BJT_in_charge = yes
+		}
+		available_if_capitulated = yes
+		select_effect = {
+		}	
+		completion_reward = {
+		}
+	}
+	
+	
+	#focus = {
+	    #id = focus1
+		#icon = GFX_goal_SIA_Another_Year_with_Prayut
+		#cost = 1
+		#x = 5
+		#y = 1
+		#relative_position_id = SIA_the_Anutin_cabinet
+		#prerequisite = {
+			#focus = SIA_the_Anutin_cabinet
+		#}
+		#available = {
+			#SIA_BJT_in_charge = yes
+		#}
+		#select_effect = {
+		#}		
+		#completion_reward = {
+		#}
+	#}
+}

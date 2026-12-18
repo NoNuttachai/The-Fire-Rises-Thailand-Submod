@@ -62,6 +62,13 @@ SIA_debug_prayut_terminal = {
 			load_focus_tree = SIA_2023_pheu_thai_focus_tree
 		}
 	}
+	SIA_load_2026_bhumjaithai_tree = {
+		complete_effect = {
+			add_ideas = SIA_anutin_charnvirakul_hog
+			load_focus_tree = SIA_2026_bhumjaithai_focus_tree
+			set_variable = { SIA_government_leader = 6 }
+		}
+	}
 	SIA_show_mechanic_decisions = {
 		visible = {
 			NOT = {
@@ -286,6 +293,7 @@ SIA_debug_prayut_terminal = {
 		}
 		complete_effect = {
 			add_ideas = SIA_anutin_charnvirakul_hog
+			set_variable = { SIA_government_leader = 6 }
 			hidden_effect = {
 				SIA_change_ideology_bjt = yes
 				set_party_name = {

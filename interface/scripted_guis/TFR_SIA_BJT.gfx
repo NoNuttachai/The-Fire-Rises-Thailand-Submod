@@ -5,4 +5,38 @@ spriteTypes = {
 		texturefile = "gfx/interface/SIA/BJT/Newin_Chidchob_Advisor.png"
 		legacy_lazy_load = no
 	}
+	corneredTileSpriteType = {
+		name = "GFX_TFR_tiles_dialog"
+		size= { x=96 y=96 }
+		textureFile = "gfx/interface/tiles/tiles_dialog.dds"
+		borderSize = { x=40 y=20 }
+		tilingCenter = yes
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}	
+	spriteType = {
+		name = "GFX_SIA_BJT_Newin_role_banner"
+		texturefile = "gfx/interface/SIA/BJT/Newin_role.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_Anutin_role_banner"
+		texturefile = "gfx/interface/SIA/BJT/Anutin_role.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_left_arrow"
+		texturefile = "gfx/interface/SIA/BJT/arrow_left.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_right_arrow"
+		texturefile = "gfx/interface/SIA/BJT/arrow_right.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_newin_name"
+		texturefile = "gfx/interface/SIA/BJT/Newin_name.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_anutin_name"
+		texturefile = "gfx/interface/SIA/BJT/Anutin_name.png"
+	}
 }

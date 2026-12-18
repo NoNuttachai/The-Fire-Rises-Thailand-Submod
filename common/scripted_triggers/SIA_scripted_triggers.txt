@@ -73,6 +73,7 @@ SIA_ptp_in_charge = {
 		tooltip = SIA_ptp_in_charge_tt
 	}
 }
+
 SIA_ptp_in_charge_shinawatra = {
 	custom_trigger_tooltip = {
 		check_variable = { SIA_government_leader = 2 }
@@ -80,6 +81,14 @@ SIA_ptp_in_charge_shinawatra = {
 		tooltip = SIA_ptp_in_charge_paetongtarn_tt
 	}
 }
+
+SIA_BJT_in_charge = {
+	custom_trigger_tooltip = {
+		check_variable = { SIA_government_leader = 6 }
+		tooltip = SIA_bjt_in_charge_tt
+	}
+}
+
 SIA_cambodia_tensions_lock = {
 	custom_trigger_tooltip = {
 		has_country_flag = SIA_thai_cambodia_tension

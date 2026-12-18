@@ -9,4 +9,62 @@ guiTypes = {
 			#spriteType = "GFX_SIA_BJT_Newin_texticon"
 		#}
 	}
+	containerWindowType = {
+		name = "sia_role_ui_window"
+		orientation = lower_left
+		position = { x = 0 y = 0 }
+		size = { width = 340 height = 250 }
+		clipping = no
+		
+		background = {
+			name = "background"
+			quadTextureSprite = "GFX_TFR_tiles_dialog"
+			alwaystransparent = yes
+		}
+        instantTextboxType = {
+			name = "Bhumjaithai_title"
+			position = { x = 80 y = 20 }
+			maxWidth = 167
+			maxHeight = 43
+			format = center
+			font = "VCR02_14"
+			text = "BJT_role"
+		}
+		iconType = {
+			name = "tree_banner"
+			position = { x = 20 y = 45 }
+			spriteType = "GFX_SIA_BJT_Newin_texticon"
+			alwaystransparent = yes
+			scale = 0.6
+		}
+		buttonType = {
+			name = "BJT_focus_left" 
+			position = { x = 20 y = 170 }
+			spriteType = "GFX_SIA_BJT_left_arrow"
+			scale = 0.75
+		}
+		buttonType = {
+			name = "BJT_focus_right" 
+			position = { x = 290 y = 170 }
+			spriteType = "GFX_SIA_BJT_right_arrow"
+			scale = 0.75
+		}
+		iconType = {
+			name = "tree_name"
+			position = { x = 55 y = 175 }
+			spriteType = "GFX_SIA_BJT_Newin_texticon"
+			alwaystransparent = yes
+			scale = 0.9
+		}
+		buttonType = {
+			name = "BJT_focus_confirm" 
+			position = { x = 85 y = 215 }
+			quadTextureSprite = "button_type_4"
+			buttonText = "BJT_focus_apply"
+			buttonFont = "VCR02_16"
+			clicksound = click_ok
+			centerposition = yes
+			scale = 0.5
+		}
+	}
 }

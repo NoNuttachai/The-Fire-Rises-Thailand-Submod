@@ -1,0 +1,84 @@
+
+SIA_BJT_focus_inlay_window = {
+
+    window_name = sia_role_ui_window
+    internal = yes
+    visible = {
+	    has_country_flag = BJT_fadetoblue_enabled
+    }
+	
+	scripted_images = {
+	    tree_banner = {
+		      GFX_SIA_BJT_Newin_role_banner = {
+			          check_variable = { SIA_BJT_role_focus = 1 }
+			  }
+			  GFX_SIA_BJT_Anutin_role_banner = {
+			          check_variable = { SIA_BJT_role_focus = 0 }
+			  }
+		}
+		tree_name = {
+		      GFX_SIA_BJT_newin_name = {
+			          check_variable = { SIA_BJT_role_focus = 1 }
+			  }
+			  GFX_SIA_BJT_anutin_name = {
+			          check_variable = { SIA_BJT_role_focus = 0 }
+			  }
+		}
+	}
+	
+	scripted_buttons = {
+	    BJT_focus_left = {
+			    available = {
+			    }
+		        click_effect = {
+			         if = {
+					  limit = {
+					    check_variable = { SIA_BJT_role_focus = 0 }
+					  }
+					  set_variable = { SIA_BJT_role_focus = 1 }
+					 }
+					 else = {
+					  set_variable = { SIA_BJT_role_focus = 0 }
+					 }
+			    }
+		}
+		
+		BJT_focus_right = {
+			    available = {
+			    }
+		        click_effect = {
+			         if = {
+					  limit = {
+					    check_variable = { SIA_BJT_role_focus = 0 }
+					  }
+					  set_variable = { SIA_BJT_role_focus = 1 }
+					 }
+					 else = {
+					  set_variable = { SIA_BJT_role_focus = 0 }
+					 }
+				}
+		}
+		BJT_focus_confirm = {
+			    available = {
+			    }
+		        click_effect = {
+			         clr_country_flag = BJT_role_Anutin
+					 clr_country_flag = BJT_role_Newin
+			         if = {
+					  limit = {
+					    check_variable = { SIA_BJT_role_focus = 0 }
+					  }
+					  set_country_flag = BJT_role_Anutin
+					  mark_focus_tree_layout_dirty = yes
+					 }
+			         if = {
+					  limit = {
+					    check_variable = { SIA_BJT_role_focus = 1 }
+					  }
+					  set_country_flag = BJT_role_Newin
+					  mark_focus_tree_layout_dirty = yes
+					 }
+			    }
+		}
+    }
+}

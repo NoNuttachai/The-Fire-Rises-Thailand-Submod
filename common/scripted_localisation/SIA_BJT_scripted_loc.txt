@@ -1,0 +1,57 @@
+	
+	defined_text = {
+		name = fadetobluescriptloc_Anutin
+		text = { 
+			trigger = {
+				has_country_flag = BJT_silent_coup
+			}
+			localization_key = "SIA_fadetoblue_characters_anutin_3"
+		}
+		text = { 
+			trigger = {
+				has_country_flag = BJT_postvote_noconfidence
+			}
+			localization_key = "SIA_fadetoblue_characters_anutin_2"
+		}
+		text = { 
+			trigger = {
+				has_country_flag = BJT_fadetoblue_enabled
+			}
+			localization_key = "SIA_fadetoblue_characters_anutin_1"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	}
+	
+	defined_text = {
+		name = fadetobluescriptloc_Newin
+		text = { 
+			trigger = {
+				has_country_flag = BJT_fadetoblue_enabled
+			}
+			localization_key = "SIA_fadetoblue_characters_newin"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	} 
+
+	defined_text = {
+		name = Senateinstitution_check
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_fadetoblue_enabled
+			}
+			localization_key = "SIA_fadetoblue_senateinstitutiton_count"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	} 

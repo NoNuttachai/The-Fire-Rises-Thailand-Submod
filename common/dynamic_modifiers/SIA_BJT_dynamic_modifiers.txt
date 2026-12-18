@@ -1,0 +1,51 @@
+
+SIA_fade_to_blue_dynamic_modifier = {
+	icon = "GFX_idea_fadetoblue_dynamic_modifier"
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+	#conservative_drift = SIA_fadetoblue_conservative_drift_var
+	#authoritarian_democrat_drift = SIA_fadetoblue_paternalist_drift_var
+	party_popularity_stability_factor = SIA_fadetoblue_popularity_stability_var
+	#stability_factor = SIA_fadetoblue_stability_factor_var
+	academic_development_monthly = SIA_fadetoblue_academic_development_monthly_var
+	society_development_monthly = SIA_fadetoblue_society_development_monthly_var
+	income_growth_factor = SIA_fadetoblue_income_growth_factor_var
+	business_value_factor = SIA_fadetoblue_business_value_factor_var
+	production_speed_office_park_factor = SIA_fadetoblue_production_speed_officepark_factor_var
+	consumer_goods_factor = SIA_fadetoblue_consumer_goods_factor_var
+	compliance_growth_on_our_occupied_states = SIA_fadetoblue_compliance_growth_on_our_occupied_states_var
+	resistance_damage_to_garrison_on_our_occupied_states = SIA_fadetoblue_resistance_damage_to_garrison_on_our_occupied_states_var
+	custom_modifier_tooltip = SIA_fadetoblue_characters
+}  
+
+SIA_fadetoblue_hidden_dynamic_modifier = {
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		SIA = {
+			is_puppet = yes
+		}
+	}
+	political_power_factor = SIA_fadetoblue_political_power_factor_var
+	#Anutin
+	political_power_gain = SIA_fadetoblue_political_power_gain_var
+	business_value_factor = SIA_fadetoblue_business_value_factor_var
+	
+	#Fighter
+	war_support_factor = SIA_fadetoblue_war_support_factor_var
+	communist_drift = SIA_fadetoblue_anti_statist_drift_var
+	libertarian_socialist_drift = SIA_fadetoblue_anti_statist_drift_var
+	social_democrat_drift = SIA_fadetoblue_anti_statist_drift_var
+	
+	#Newin
+	stability_factor = SIA_fadetoblue_stability_factor_var
+    conservative_drift = SIA_fadetoblue_conservative_drift_var
+    authoritarian_democrat_drift = SIA_fadetoblue_authoritarian_democrat_drift_var
+}  
