@@ -31,19 +31,21 @@ SIA_debug_prayut_terminal = {
 		complete_effect = {
 			load_focus_tree = SIA_2023_utn_focus_tree
 			add_ideas = SIA_prayut_chan_o_cha_utn_hog
+			SIA_change_ideology_utn_prayut = yes
+		}
+	}
+	SIA_load_2026_utn_cambodia_victory_tree = {
+		complete_effect = {
+			add_ideas = SIA_pirapan_salirathavibhaga_hog
+			SIA_change_ideology_utn_pirapan = yes
+			set_country_flag = SIA_cambodia_war_victory
+			focus_unlock = yes
 		}
 	}
 	SIA_load_2027_utn_tree = {
 		complete_effect = {
 			load_focus_tree = SIA_2023_utn_focus_tree
 			set_country_flag = SIA_utn_2027_victory
-			focus_unlock = yes
-		}
-	}
-	SIA_load_cambodia_victory_utn_tree = {
-		complete_effect = {
-			add_ideas = SIA_pirapan_salirathavibhaga_hog
-			set_country_flag = SIA_cambodia_war_victory
 			focus_unlock = yes
 		}
 	}

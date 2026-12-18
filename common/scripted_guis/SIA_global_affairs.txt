@@ -21,7 +21,9 @@ scripted_gui = {
 			no_conflict_icon_visible = {
 				NOT = { check_variable = { SIA_involved_conflict_array^num > 0 } }
 			}
-			
+			2acw_shuffle_button_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+			}
 			
 			
 			
@@ -32,9 +34,22 @@ scripted_gui = {
 			box_outline_click = {
 				set_variable = { SIA_selected_conflict = SIA_involved_conflict }
 			}
+			2acw_shuffle_button_click = {
+				if = {
+					limit = {
+						check_variable = { SIA_global_affairs_2acw = 1 }
+					}
+					set_variable = { SIA_global_affairs_2acw = 0 }
+				}
+				else = {
+					set_variable = { SIA_global_affairs_2acw = 1 }
+				}
+			}
 		}
 		properties = {
-			
+			conflict_icon = {
+				image = "[GetGlobalAffairConflictIcon]"
+			}
 		}
 	}
 }

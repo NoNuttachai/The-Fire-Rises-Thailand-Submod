@@ -16,6 +16,9 @@ focus_tree = {
 	shared_focus = SIA_thailand_in_the_world_stage
 	shared_focus = SIA_marching_in_phnom_penh
 	shared_focus = SIA_neither_a_victory_nor_defeat
+	shared_focus = SIA_eastern_conundrum
+	shared_focus = SIA_eastern_showdown
+	shared_focus = SIA_war_of_giants
 	
 	focus = {
 		id = SIA_the_paetongtarn_cabinet

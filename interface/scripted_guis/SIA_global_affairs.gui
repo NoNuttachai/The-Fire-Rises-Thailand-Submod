@@ -75,6 +75,13 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		
+		
+		buttonType = {
+			name = "2acw_shuffle_button"
+			quadTextureSprite = "GFX_SIA_shuffle_button_2acw"
+			position = { x = 30 y = 115 }
+			pdx_tooltip = SIA_2nd_american_civil_war_switch_tt
+		}
 	}
 	containerWindowType = {
 		name = "SIA_involved_conflict_container"
@@ -87,7 +94,6 @@ guiTypes = {
 		}
 		iconType = {
 			name = "conflict_icon"
-			quadTextureSprite = "GFX_GER_saudi_proxy"
 			position = { x = 30 y = 5 }
 			alwaystransparent = yes
 		}

@@ -63,7 +63,15 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { SIA_selected_conflict = 3 } #2acw - UN
+			check_variable = { SIA_global_affairs_2acw = 0 }
+		}
+		localization_key = SIA_2nd_american_civil_war_un_florida
+	}
+	text = {
+		trigger = {
 			check_variable = { SIA_selected_conflict = 3 } #2acw
+			check_variable = { SIA_global_affairs_2acw = 1 }
 		}
 		localization_key = SIA_2nd_american_civil_war
 	}
@@ -95,7 +103,12 @@ defined_text = {
 		
 	}
 }
-
+defined_text = {
+	name = GetGlobalAffairConflictIcon
+	text = {
+		localization_key = SIA_involved_conflict_[?SIA_involved_conflict]
+	}
+}
 
 defined_text = {
 	name = GetGlobalAffairConflictDesc
@@ -113,7 +126,15 @@ defined_text = {
 	}
 	text = {
 		trigger = {
+			check_variable = { SIA_selected_conflict = 3 } #2acw - UN
+			check_variable = { SIA_global_affairs_2acw = 0 }
+		}
+		localization_key = SIA_2nd_american_civil_war_florida_un_desc
+	}
+	text = {
+		trigger = {
 			check_variable = { SIA_selected_conflict = 3 } #2acw
+			check_variable = { SIA_global_affairs_2acw = 1 }
 		}
 		localization_key = SIA_2nd_american_civil_war_desc
 	}

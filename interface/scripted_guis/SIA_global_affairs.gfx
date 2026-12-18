@@ -2,25 +2,57 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_SIA_involved_conflict_box_outline"
 		textureFile = "gfx/interface/SIA/global_affairs/involved_conflict_box_outline.png"
+		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_no_conflicts"
 		textureFile = "gfx/interface/SIA/global_affairs/no_conflicts.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_shuffle_button_2acw"
+		textureFile = "gfx/interface/SIA/global_affairs/shuffle_button.png"
+		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_ministry_of_foreign_affairs_banner"
 		textureFile = "gfx/texticons/banners/deccat/SIA_ministry_of_foreign_affairs_banner.png"
+		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_global_affairs_banner_1"
 		textureFile = "gfx/texticons/banners/deccat/SIA_global_affairs_banner_1.png"
+		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_global_affairs_banner_2"
 		textureFile = "gfx/texticons/banners/deccat/SIA_global_affairs_banner_2.png"
+		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_global_affairs_banner_3"
 		textureFile = "gfx/texticons/banners/deccat/SIA_global_affairs_banner_3.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_global_affairs_banner_3_1"
+		texturefile = "gfx/interface/decisions/USA/category/USA_counting_heads_picture.png"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "SIA_involved_conflict_1"
+		texturefile = "gfx/interface/decisions/GER/GER_saudi_proxy.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_involved_conflict_2"
+		texturefile = "gfx/interface/decisions/GER/GER_saudi_proxy.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_involved_conflict_3"
+		texturefile = "gfx/interface/decisions/USA/category/USA_civil_war.png" 
+		legacy_lazy_load = no
 	}
 }

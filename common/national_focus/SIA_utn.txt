@@ -1,14 +1,11 @@
 # Focus Tree Design by Logi (this is the 3rd rework)
 # Coded by Totalsand
-
-
-
 focus_tree = {
 	id = SIA_2023_utn_focus_tree
 	country = {
 		factor = 0
 		modifier = {
-			add = 1
+			add = 999
 			tag = SIA
 		}
 	}
@@ -221,7 +218,7 @@ focus_tree = {
 			set_temp_variable = { campaign_slot_total_var_temp = 1 }
 			add_total_campaign_slot = yes
 			unlock_decision_tooltip = SIA_utn_promote_green_energy
-			1497 = {
+			1506 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = energy_farm
@@ -352,6 +349,7 @@ focus_tree = {
 			add_to_variable = { SIA_renewable_economy_drive_farming_development_monthly = 0.01 }
 			add_to_variable = { SIA_renewable_economy_drive_monthly_population = 0.1 }
 			add_to_variable = { SIA_renewable_economy_drive_expense_growth_factor = 0.1 }
+			add_to_variable = { SIA_renewable_economy_drive_production_speed_energy_farm_factor = 0.25 }
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = SIA_renewable_economy_drive_dummy
@@ -604,6 +602,11 @@ focus_tree = {
 		prerequisite = { focus = SIA_finish_the_work }
 		
 		completion_reward = {
+			set_temp_variable = { change_temp = 10 }
+			set_temp_variable = { trend = 1 }
+			set_temp_variable = { SIA_map_var = 1 }
+			SIA_change_area_trend_specific = yes
+			
 			set_temp_variable = { change_temp = 3 }
 			SIA_change_prayut_legacy = yes
 			set_temp_variable = { change_temp = 1 }
@@ -629,6 +632,9 @@ focus_tree = {
 			add_to_variable = { SIA_renewable_economy_drive_expense_growth_factor = 0.1 }
 			add_to_variable = { SIA_renewable_economy_drive_research_speed_factor = 0.05 }
 			add_to_variable = { SIA_renewable_economy_drive_farming_development_monthly = -0.01 }
+			
+			
+			
 			effect_tooltip = {
 				swap_ideas = {
 					remove_idea = SIA_renewable_economy_drive_dummy

@@ -2377,7 +2377,7 @@
  SIA_selected_conflict_tooltip_text: "§Y[GetGlobalAffairConflictTooltip]§!"
  SIA_selected_conflict_initials_text: "[GetGlobalAffairConflictInitials]"
  SIA_saudi_civil_war_initials: "§GSCW§!"
- SIA_arab_israeli_war_initials: "§GA§!-I §RW§!"
+ SIA_arab_israeli_war_initials: "§GA§!-§CI§! §RW§!"
  SIA_2nd_american_civil_war_initials: "§B2§!AC§RW§!"
  SIA_add_global_affairs_entry_tt: "§L§GAdded§! Conflict to Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
  SIA_remove_global_affairs_entry_tt: "§L§RRemove§! Conflict from Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
@@ -2404,9 +2404,13 @@
  SIA_arab_israeli_war: "Arab-Israeli War"
  SIA_arab_israeli_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_2\n\n\n\n\n\n\n\nBig Yahu is in trouble now!"
  
- SIA_2nd_american_civil_war: "2nd American Civil War"
- SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3\n\n\n\n\n\n\n\ncrap, no more macdonalds"
  
+ SIA_2nd_american_civil_war: "2nd American Civil War"
+ SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3_1\n\n\n\n\n\n\n\ncrap, no more macdonalds"
+ 
+ SIA_2nd_american_civil_war_un_florida: "UN - Florida Peacekeeping"
+ SIA_2nd_american_civil_war_florida_un_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3\n\n\n\n\n\n\n\nWe are gonna drain the swamp"
+ SIA_2nd_american_civil_war_switch_tt: "Click to switch the theatre of the 2ACW"
  
  
 
@@ -2989,7 +2993,7 @@
  area_approval_status_4: "Since control is §gdivided§!, the Area's approval will decrease by §R0.45%§!"
  area_approval_status_5: "Since this is controlled by a §gMinor Party§!, the Area's approval will decrease by §R0.35%§!"
  SIA_approval_box_fill_tt: "£GFX_FRA_Happy_with_Regime_texticon §GArea Approval§!: §Y[?SIA_map_var:SIA_state_approval]%/100%§!"
- SIA_approval_box_fill_tt_delayed: "Monthly Decay: [?SIA_map_var:SIA_area_approval_monthly_decay|+-2]"
+ SIA_approval_box_fill_tt_delayed: "Monthly Change: [?SIA_map_var:SIA_area_approval_monthly_decay|+-2]"
  SIA_local_leader_strength_box_fill_tt: "Area Trend:\n§Y[?SIA_map_var:SIA_state_local_strength|2]%§!  |  §G[?SIA_map_var:SIA_area_2nd_var_3rd_mech|2]%§!"
  SIA_local_leader_strength_box_fill_tt_delayed: "§LModifiers:§!\n[GetAreaTrendModifiers]"
  SIA_areatrend_0: ""

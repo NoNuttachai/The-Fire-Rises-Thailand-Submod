@@ -2052,6 +2052,7 @@ ideas = {
 				farming_development_monthly = 0.01
 				monthly_population = 0.1
 				expense_growth_factor = 0.1
+				production_speed_energy_farm_factor = 0.25
 			}
 		}
 		SIA_renewable_economy_drive_toward_a_greener_future = {
