@@ -39,4 +39,9 @@ spriteTypes = {
 		name = "GFX_SIA_BJT_anutin_name"
 		texturefile = "gfx/interface/SIA/BJT/Anutin_name.png"
 	}
+	spriteType = {
+		name = "GFX_SIA_BJT_dynamod_banner"
+		texturefile = "gfx/texticons/banners/ideas/SIA_BJT_dynamod.png"
+		legacy_lazy_load = no
+	}
 }
