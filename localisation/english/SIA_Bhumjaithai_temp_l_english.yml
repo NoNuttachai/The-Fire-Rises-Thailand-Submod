@@ -152,7 +152,7 @@
  
  #Dynamic Modifier
  SIA_fade_to_blue_dynamic_modifier: "Bhumjaithai's Conservatism"
- SIA_fadetoblue_characters: "[fadetobluescriptloc_Anutin]\n\n[fadetobluescriptloc_Newin]\n\n[Senateinstitution_check]\n-----------------------------------------------\n\n"
+ SIA_fadetoblue_characters: "[fadetobluescriptloc_Anutin]\n\n[fadetobluescriptloc_Newin]\n\n[Senateinstitution_check]\n"
  SIA_fadetoblue_characters_anutin_1: "§YAnutin Charnvirakul - 'The Scion'§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §G+2.5%§!\n$business_value_factor$: §G+5%§!"
  SIA_fadetoblue_characters_anutin_2: "§YAnutin Charnvirakul - 'The Statesman'§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §G+5%§!\n$business_value_factor$: §G+7.5%§!"
  SIA_fadetoblue_characters_anutin_3: "§YAnutin Charnvirakul - 'The Fighter'§!\n$MODIFIER_WAR_SUPPORT_FACTOR$: §G+7.5%§!\n£boost_popularity_texticon Daily£GFX_orange_party_3 §RAnti-Thai Groups§! Support: §R-0.01§!"
