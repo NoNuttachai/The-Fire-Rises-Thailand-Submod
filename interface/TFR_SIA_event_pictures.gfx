@@ -612,6 +612,10 @@ spriteTypes = {
 		name = "GFX_report_akanat_promphan"
 		texturefile = "gfx/event_pictures/report_akanat_promphan.png"
 	}
+	spriteType = {
+		name = "GFX_report_trinuch_utn_candidate"
+		texturefile = "gfx/event_pictures/report_trinuch_utn_candidate.png"
+	}
 	#World News
 	spriteType = {
 		name = "GFX_global_event_2020_thai_protests"

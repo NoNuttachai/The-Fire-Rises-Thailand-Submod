@@ -347,6 +347,30 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = SIA_lack_of_pol_leg_dynamic_title
+	text = {
+		trigger = {
+			has_completed_focus = SIA_side_with_uncle_tuu
+		}
+		localization_key = SIA_strong_parliamentary_opposition
+	}
+	text = {
+		localization_key = SIA_lack_of_the_political_legitimacy_text
+	}
+}
+defined_text = {
+	name = SIA_lack_of_pol_leg_dynamic_desc
+	text = {
+		trigger = {
+			has_completed_focus = SIA_side_with_uncle_tuu
+		}
+		localization_key = SIA_strong_parliamentary_opposition_desc
+	}
+	text = {
+		localization_key = SIA_lack_of_the_political_legitimacy_desc_text
+	}
+}
+defined_text = {
 	name = SIATwinCrisisStrategy
 	text = {
 		trigger = {

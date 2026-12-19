@@ -2688,6 +2688,19 @@ ideas = {
 				consumer_goods_factor = -0.075
 			}
 		}
+		SIA_ongoing_bureaucratic_overhaul = {
+			allowed = {
+				original_tag = SIA
+			}
+			on_remove = {
+				add_ideas = SIA_streamlined_bureaucracy
+			}
+			modifier = {
+				political_power_gain = -0.3
+				expense_growth_factor = 0.25
+				stability_factor = -0.1
+			}
+		}
 		SIA_streamlined_bureaucracy = {
 			allowed = {
 				original_tag = SIA

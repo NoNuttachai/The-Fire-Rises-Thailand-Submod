@@ -6,11 +6,10 @@ SIA_military_reformation = {
 			tag = SIA
 		}
 		available = {
-			hidden_trigger = {
-				OR = {
-					has_completed_focus = SIA_rally_around_the_flag
-					check_variable = { SIA_combat_readiness_var < 0.3 }
-				}
+			custom_trigger_tooltip = {
+				has_completed_focus = SIA_rally_around_the_flag
+				check_variable = { SIA_combat_readiness_var < 0.3 }
+				tooltip = SIA_readiness_falters_stop_tt
 			}
 		}
 		visible = {
@@ -40,11 +39,10 @@ SIA_military_reformation = {
 			tag = SIA
 		}
 		available = {
-			hidden_trigger = {
-				OR = {
-					has_completed_focus = SIA_rally_around_the_flag
-					check_variable = { SIA_public_perception_var < 0.3 }
-				}
+			custom_trigger_tooltip = {
+				has_completed_focus = SIA_rally_around_the_flag
+				check_variable = { SIA_public_perception_var < 0.3 }
+				tooltip = SIA_perception_decreases_stop_tt
 			}
 		}
 		visible = {

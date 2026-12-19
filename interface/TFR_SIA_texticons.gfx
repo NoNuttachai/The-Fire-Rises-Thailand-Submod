@@ -187,6 +187,11 @@ spriteTypes = {
 		texturefile = "gfx/texticons/banners/ideas/southern_fire_banner.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_SIA_banner_ptp_and_mfp_cooperation"
+		texturefile = "gfx/texticons/banners/ideas/SIA_ptp_and_mfp_cooperation.png"
+		legacy_lazy_load = no
+	}
 	#--------------2-Deccat-----------------
 	spriteType = {
 		name = "GFX_SIA_protest_banner"

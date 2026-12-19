@@ -84,7 +84,7 @@ SIA_parliament_elections = {
 }
 
 SIA_protests_category = {
-	icon = GFX_decision_cat_SIA_parliament
+	icon = GFX_decision_SIA_category_protest
 
 	priority = 7
 	allowed = {
@@ -96,7 +96,7 @@ SIA_protests_category = {
 	visible_when_empty = yes
 }
 SIA_twin_crisis_cat = {
-	icon = GFX_decision_PRC_covid_19_cat
+	icon = GFX_decision_SIA_category_twin_crisis
 	priority = 6
 	allowed = {
 		original_tag = SIA
@@ -111,7 +111,7 @@ SIA_twin_crisis_cat = {
 	visible_when_empty = yes
 }
 SIA_global_affairs_cat = {
-	icon = GFX_GER_saudi_proxy
+	icon = GFX_decision_SIA_category_global_affairs
 	priority = 6
 	allowed = {
 		original_tag = SIA

@@ -215,6 +215,8 @@ focus_tree = {
 		prerequisite = { focus = SIA_finish_the_work }
 		
 		completion_reward = {
+			set_temp_variable = { change_temp = 0.075 }
+			SIA_change_environment_monthly = yes
 			set_temp_variable = { campaign_slot_total_var_temp = 1 }
 			add_total_campaign_slot = yes
 			unlock_decision_tooltip = SIA_utn_promote_green_energy
@@ -481,8 +483,12 @@ focus_tree = {
 			set_temp_variable = { change_temp = 2.5 }
 			SIA_change_prayut_legacy = yes
 			add_timed_idea = {
-				idea = SIA_streamlined_bureaucracy
+				idea = SIA_ongoing_bureaucratic_overhaul
 				days = 300
+			}
+			custom_effect_tooltip = SIA_promoting_innovation_programs_tt
+			effect_tooltip = {
+				add_ideas = SIA_streamlined_bureaucracy
 			}
 			set_temp_variable = { academic_development_var_temp = 0.1 }
 			add_academic_development = yes
@@ -567,7 +573,7 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { change_temp = 2.5 }
 			SIA_change_prayut_legacy = yes
-			1494 = {
+			1503 = {
 				add_core_of = ROOT
 			}
 			add_stability = 0.05
@@ -607,11 +613,11 @@ focus_tree = {
 			set_temp_variable = { SIA_map_var = 1 }
 			SIA_change_area_trend_specific = yes
 			
-			set_temp_variable = { change_temp = 3 }
+			set_temp_variable = { change_temp = 5 }
 			SIA_change_prayut_legacy = yes
 			set_temp_variable = { change_temp = 1 }
 			SIA_change_specialist_effectiveness = yes
-			set_temp_variable = { change_temp = 1.25 }
+			set_temp_variable = { change_temp = 2.5 }
 			for_each_loop = { 
 				array = SIA_map_var 
 				value = v 
