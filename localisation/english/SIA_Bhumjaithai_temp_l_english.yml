@@ -159,7 +159,7 @@
  SIA_fadetoblue_characters_newin: "§YNewin Chidchob - 'The Patriarch'§!\n$MODIFIER_STABILITY_FACTOR$: §G+5%§!\n£boost_popularity_texticon Daily£GFX_bhumjaithai §1Bhumjaithai§! Support: §G+0.01§!"
  SIA_fadetoblue_senateinstitutiton_count: "§gBecause we controlled §Y[?SIA_BJT_senator]§! senators and §Y[?SIA_BJT_institution_count]§! institutiton positions which grant:§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_fadetoblue_political_power_factor_var|0-+%]"
  SIA_fadetoblue_characters_nothing: ""
- SIA_fadetoblue_resistance: "\n\n                §YResistance to Bhumjaithai§!\n\n\n\n\n£GFX_SIA_BJT_resistance_banner\n\n\n\n\n\n\n §gDue to the strength§Y ([?BJT_resistance_meter|0%])§! of the resistance and the opposition, it will penalize us:§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_fadetoblue_resistance_political_power_factor_var|0-+%]\n£boost_popularity_texticon Daily£GFX_orange_party_3 [check_if_anyone_else] [Ioo_checkifanyoneelse] Support: [?SIA_fadetoblue_opposition_drift_var|2-+%]"
+ SIA_fadetoblue_resistance: "\n\n                §YResistance to Bhumjaithai§!\n\n\n\n\n£GFX_SIA_BJT_resistance_banner\n\n\n\n\n\n\n §gDue to the strength§Y ([?BJT_resistance_meter|0%])§! of the activists and the opposition, it will penalize us:§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_fadetoblue_resistance_political_power_factor_var|0-+%]\n£boost_popularity_texticon Daily£GFX_orange_party_3 [check_if_anyone_else] [Ioo_checkifanyoneelse] Support: [?SIA_fadetoblue_opposition_drift_var|2-+]"
  SIA_fadetoblue_resistance_pt_logo: "£GFX_phua_thai"
  SIA_fadetoblue_resistance_dp_logo: "£GFX_democrat"
  SIA_fadetoblue_resistance_all_logo: "£GFX_phua_thai £GFX_democrat"
