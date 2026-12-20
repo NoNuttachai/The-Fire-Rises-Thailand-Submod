@@ -25,7 +25,9 @@ set_up_fadetoblue = {
 			   set_variable = { BJT_media_meter = 1 }
 			   set_country_flag = UTN_win_2023
 			   set_variable = { SIA_fadetoblue_resistance_political_power_factor_var = -0.5 }
-			   set_variable = { SIA_fadetoblue_opposition_drift_var = 0.05 }
+			   set_variable = { SIA_fadetoblue_opposition_pp_drift_var = 0.05 }
+			   set_variable = { SIA_fadetoblue_opposition_pt_drift_var = 0.05 }
+			   set_variable = { SIA_fadetoblue_opposition_dp_drift_var = 0.05 }
 			   set_variable = { SIA_fadetoblue_drift_defence_factor_var = -0.25 }
 			   set_variable = { SIA_fadetoblue_stability_weekly_factor_var = -0.01 }
 			}

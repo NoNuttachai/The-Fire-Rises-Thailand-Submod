@@ -59,9 +59,9 @@ SIA_fadetoblue_resistance_hidden_modifier = {
 			is_puppet = yes
 		}
 	}
-	social_democrat_drift = SIA_fadetoblue_opposition_drift_var
-	social_liberal_drift = SIA_fadetoblue_opposition_drift_var
-	market_liberal_drift = SIA_fadetoblue_opposition_drift_var
+	social_democrat_drift = SIA_fadetoblue_opposition_pp_drift_var
+	social_liberal_drift = SIA_fadetoblue_opposition_pt_drift_var
+	market_liberal_drift = SIA_fadetoblue_opposition_dp_drift_var
 	political_power_factor = SIA_fadetoblue_resistance_political_power_factor_var
 }  
 
