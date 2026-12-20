@@ -54,4 +54,103 @@
 			}
 			localization_key = "SIA_fadetoblue_characters_nothing"
 		}
-	} 
+	}  
+	defined_text = {
+		name = resistancecheck
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_fadetoblue_enabled
+			   has_country_flag = BJT_post_rally
+			}
+			localization_key = "SIA_fadetoblue_resistance"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	}
+	defined_text = {
+		name = Mediacheck
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_fadetoblue_enabled
+			   has_country_flag = BJT_post_rally
+			}
+			localization_key = "SIA_fadetoblue_mediafight"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	}
+	defined_text = {
+		name = Constitutionalamendmentcheck
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_fadetoblue_enabled
+			   has_country_flag = BJT_post_rally
+			}
+			localization_key = "SIA_fadetoblue_Conamendment"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	}
+	defined_text = {
+		name = check_if_anyone_else
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_democrat_joined
+			   has_country_flag = UTN_pt_joined
+			}
+			localization_key = "SIA_fadetoblue_resistance_all_logo"
+		}
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_democrat_joined
+			}
+			localization_key = "SIA_fadetoblue_resistance_dp_logo"
+		}
+		text = { 
+			trigger = {
+			   has_country_flag = UTN_pt_joined
+			}
+			localization_key = "SIA_fadetoblue_resistance_pt_logo"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_characters_nothing"
+		}
+	}
+	defined_text = {
+		name = Ioo_checkifanyoneelse
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_democrat_joined
+			   has_country_flag = UTN_pt_joined
+			}
+			localization_key = "SIA_fadetoblue_resistance_with_everyone"
+		}
+		text = { 
+			trigger = {
+			   has_country_flag = BJT_democrat_joined
+			}
+			localization_key = "SIA_fadetoblue_resistance_withdp"
+		}
+		text = { 
+			trigger = {
+			   has_country_flag = UTN_pt_joined
+			}
+			localization_key = "SIA_fadetoblue_resistance_withpt"
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = "SIA_fadetoblue_resistance_withoutpt"
+		}
+	}

@@ -732,6 +732,7 @@ country_event = { #Prayut wins 2023 Elections
 		SIA_increase_youth_status = yes
 		add_political_power = 30
 		add_ideas = SIA_prayut_chan_o_cha_utn_hog
+		set_country_flag = UTN_win_2023
 		
     }
 }
@@ -1716,6 +1717,7 @@ country_event = { #Pheu Thai Wins 2023
 		}
 		add_political_power = 25
 		add_ideas = SIA_paetongtarn_shinawatra_hog
+		set_country_flag = PT_win_2023
     }
 }
 country_event = { #Thaksin Shinawatra reacts to PTP victory

@@ -44,4 +44,9 @@ spriteTypes = {
 		texturefile = "gfx/texticons/banners/ideas/SIA_BJT_dynamod.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_SIA_BJT_resistance_banner"
+		texturefile = "gfx/texticons/banners/ideas/SIA_three_fingers.png"
+		legacy_lazy_load = no
+	}
 }

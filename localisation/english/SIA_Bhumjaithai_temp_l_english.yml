@@ -152,14 +152,26 @@
  
  #Dynamic Modifier
  SIA_fade_to_blue_dynamic_modifier: "Bhumjaithai's Conservatism"
- SIA_fadetoblue_characters: "§G§!\n\n\n£GFX_SIA_BJT_dynamod_banner\n\n\n\n\n\n\n [fadetobluescriptloc_Anutin]\n\n[fadetobluescriptloc_Newin]\n\n[Senateinstitution_check]\n"
+ SIA_fadetoblue_characters: "§G§!\n\n\n£GFX_SIA_BJT_dynamod_banner\n\n\n\n\n\n\n [fadetobluescriptloc_Anutin]\n\n[fadetobluescriptloc_Newin]\n\n[Senateinstitution_check][Constitutionalamendmentcheck][resistancecheck][Mediacheck]\n\n                 ----- §YParty Policies§! -----\n"
  SIA_fadetoblue_characters_anutin_1: "§YAnutin Charnvirakul - 'The Scion'§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §G+2.5%§!\n$business_value_factor$: §G+5%§!"
  SIA_fadetoblue_characters_anutin_2: "§YAnutin Charnvirakul - 'The Statesman'§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §G+5%§!\n$business_value_factor$: §G+7.5%§!"
  SIA_fadetoblue_characters_anutin_3: "§YAnutin Charnvirakul - 'The Fighter'§!\n$MODIFIER_WAR_SUPPORT_FACTOR$: §G+7.5%§!\n£boost_popularity_texticon Daily£GFX_orange_party_3 §RAnti-Thai Groups§! Support: §R-0.01§!"
  SIA_fadetoblue_characters_newin: "§YNewin Chidchob - 'The Patriarch'§!\n$MODIFIER_STABILITY_FACTOR$: §G+5%§!\n£boost_popularity_texticon Daily£GFX_bhumjaithai §1Bhumjaithai§! Support: §G+0.01§!"
- SIA_fadetoblue_senateinstitutiton_count: "§gBecause we controlled §Y[?SIA_BJT_senator]§! senators and §Y[?SIA_BJT_institution_count]§! institutiton positions which grant:§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_fadetoblue_political_power_factor_var|0-+%]\n"
+ SIA_fadetoblue_senateinstitutiton_count: "§gBecause we controlled §Y[?SIA_BJT_senator]§! senators and §Y[?SIA_BJT_institution_count]§! institutiton positions which grant:§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_fadetoblue_political_power_factor_var|0-+%]"
  SIA_fadetoblue_characters_nothing: ""
-
+ SIA_fadetoblue_resistance: "\n\n                §YResistance to Bhumjaithai§!\n\n\n\n\n£GFX_SIA_BJT_resistance_banner\n\n\n\n\n\n\n §gDue to the strength§Y ([?BJT_resistance_meter|0%])§! of the resistance and the opposition, it will penalize us:§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: [?SIA_fadetoblue_resistance_political_power_factor_var|0-+%]\n£boost_popularity_texticon Daily£GFX_orange_party_3 [check_if_anyone_else] [Ioo_checkifanyoneelse] Support: [?SIA_fadetoblue_opposition_drift_var|2-+%]"
+ SIA_fadetoblue_resistance_pt_logo: "£GFX_phua_thai"
+ SIA_fadetoblue_resistance_dp_logo: "£GFX_democrat"
+ SIA_fadetoblue_resistance_all_logo: "£GFX_phua_thai £GFX_democrat"
+ SIA_fadetoblue_resistance_withoutpt: "§OOpposition§!"
+ SIA_fadetoblue_resistance_withpt: "§OOppos§!§Ritions§!"
+ SIA_fadetoblue_resistance_withdp: "§OOppos§!§Citions§!"
+ SIA_fadetoblue_resistance_with_everyone: "§OOppo§!§Rsiti§!§Cons§!"
+ SIA_fadetoblue_mediafight: "\n\n§gBecause of the Scrutiny§Y ([?BJT_media_meter|0%])§! of the media, we suffer:§!\n$MODIFIER_DRIFT_DEFENCE_FACTOR$: [?SIA_fadetoblue_drift_defence_factor_var|0-+%]\n$MODIFIER_STABILITY_WEEKLY_FACTOR$: [?SIA_fadetoblue_stability_weekly_factor_var|0-+%]"
+ SIA_fadetoblue_Conamendment: "\n\n§gThe Constitutional Changes is currently on hold...§!"
+ SIA_fadetoblue_hidden_dynamic_modifier: "Bhumjaithai's Conservatism"
+ SIA_fadetoblue_resistance_hidden_modifier: "Opposition Rabblerouser"
+ SIA_fadetoblue_media_hidden_modifier: "Media Scrutiny"
 
  #Scion
  #political_power_gain: "2.5%"
