@@ -42,6 +42,16 @@ CAM_pdrk2 = {
 	color_ui = rgb { 178 0 0 }
 }
 
+CAM_occupied_default = {
+	color = rgb { 157 164 204 }
+	color_ui = rgb { 157 164 204 }
+}
+
+CAM_thai_occupation_government = {
+	color = rgb { 161 178 151 }
+	color_ui = rgb { 161 178 151 }
+}
+
 
 PDF_burma = {
 	color = rgb { 214 50 59 }

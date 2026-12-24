@@ -67,6 +67,11 @@
  thai_cambodia.1008.d: "He stepped down" 
  thai_cambodia.1008.a: "He stepped down" 
  
+ thai_cambodia.12.t: "Constitution check" 
+ thai_cambodia.12.d: "See what thailand do" 
+ thai_cambodia.12.a: "Sar Kheng Clique came out on top and start reestablishing new regime in service of oligarch interests" 
+ thai_cambodia.12.b: "Sokkha and the pro-democracy clique took victory by default" 
+ 
  #Thailand Events aka Someone actually need to write this! -Logi
  
  thai_cambodia.101.t: "Placeholder text"
@@ -140,6 +145,11 @@
  thai_cambodia.1006.d: "Big things are happening" 
  thai_cambodia.1006.a: "Extract our peoples out" 
  thai_cambodia.1006.b: "How horrible" 
+ 
+ thai_cambodia.11.t: "Committee on Constitutional Reformation" 
+ thai_cambodia.11.d: "text: Gathering all cambodian toward reworking on document post dynastic legacy of Hun Sen, Some figures came back from exile or recently been repealed vs some of more "estabsishment" figure who denounce HUn Sen and claims that they have been wronged and willing to work with the thai government to create a just cambodia" 
+ thai_cambodia.11.a: "Let it play out" 
+ thai_cambodia.11.b: "Help Sar Kheng folk since he look good concession wise" 
  
  #Report Events
  Thai_Cambodia_Report.1.t: "Diplomat Rotation"

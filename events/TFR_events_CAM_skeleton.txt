@@ -252,7 +252,7 @@ country_event = { #Hun Sen contemplate next approach
 			    }
 			    set_country_leader_ideology = autocrat
 				news_event = { id = thai_cambodia.52 days = 7 }
-				country_event = { id = thai_cambodia.11 days = 30 random_days = 14 }
+				country_event = { id = thai_cambodia.10 days = 30 random_days = 14 }
 			}
 		}
     }
@@ -959,6 +959,80 @@ country_event = { #Pisen step down
 				set_party_name = { ideology = market_liberal long_name = CAM_FUNCINPEC name = CAM_FUNCINPEC_short }
 			  }
 		}
+    }
+}
+
+country_event = { #Thai authority pick smth
+    id = thai_cambodia.11
+    title = thai_cambodia.11.t
+    desc = thai_cambodia.11.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	immediate = {
+	   CAM = { country_event = { id = thai_cambodia.12 days = 90 } }
+	}
+    option = { 
+        name = thai_cambodia.11.a 
+		set_country_flag = SIA_choose_dem
+    }
+    option = { 
+        name = thai_cambodia.11.b
+		set_country_flag = SIA_choose_auth
+    }
+}
+
+country_event = { #Occupation Authority steps down
+    id = thai_cambodia.12
+    title = thai_cambodia.12.t
+    desc = thai_cambodia.12.d
+	picture = GFX_report_cambodia_skirmish_lost
+	is_triggered_only = yes
+	immediate = {
+	     Remove_all_CAM_pm = yes
+         add_country_leader_role = {
+             character = CAM_norodom_sihamoni_char
+             promote_leader = yes
+             country_leader = {
+                 ideology = absolute_monarchist
+                 expire="1.1.1.1"
+                 id=-1
+                 traits = { }
+             }
+         }
+		 set_politics = {
+                ruling_party = nationalist
+                elections_allowed = no
+		 }
+		 set_cosmetic_tag = CAM_occupied_default
+	}
+    option = { 
+        name = thai_cambodia.12.a 
+		trigger = {
+		    has_country_flag = SIA_choose_auth
+		}
+		 set_politics = {
+                ruling_party = authoritarian_democrat
+                elections_allowed = no
+		 }
+		 set_country_leader_ideology = hybrid_regime
+		 Remove_all_CAM_pm = yes
+		 set_country_flag = CAM_Sar_Kheng
+		 set_party_name = { ideology = authoritarian_democrat long_name = CAM_CLP name = CAM_CLP_short }
+    }
+    option = { 
+        name = thai_cambodia.12.b
+		trigger = {
+		    has_country_flag = SIA_choose_dem
+		}
+	    set_politics = {
+              ruling_party = conservative
+              elections_allowed = no
+	    }
+	    set_country_leader_ideology = supervised_democracy
+		Remove_all_CAM_pm = yes
+		set_country_flag = CAM_Kem_Sokkha
+		set_party_name = { ideology = conservative long_name = CAM_HRP name = CAM_HRP_short }
+		set_party_name = { ideology = market_liberal long_name = CAM_R_CLP name = CAM_R_CLP_short }
     }
 }
 
