@@ -23,9 +23,8 @@ scripted_gui = {
 			}
 			2acw_shuffle_button_visible = {
 				check_variable = { SIA_selected_conflict = 3 }
+				has_country_flag = SIA_un_florida_intervene
 			}
-			
-			
 			
 			
 		}
@@ -49,6 +48,9 @@ scripted_gui = {
 		properties = {
 			conflict_icon = {
 				image = "[GetGlobalAffairConflictIcon]"
+			}
+			conflict_bg = {
+				image = "[GetGlobalAffairConflictIconBG]"
 			}
 		}
 	}

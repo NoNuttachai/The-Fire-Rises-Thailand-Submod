@@ -3,83 +3,8 @@ guiTypes = {
 		name = "SIA_utn_party_mechanics_container"
 		clipping = no
 		
-		iconType = {
-			name = "SIA_UTN_legacy_bg"
-			position = { x = 6 y = -422 }
-			spriteType = "GFX_SIA_UTN_legacy_background"
-		}
-		containerWindowType = {
-			name = "SIA_utn_party_mechanics_prayut_legacy_container"
-			clipping = no
-			
-			iconType = {
-				name = "SIA_UTN_logo_1st_layer"
-				position = { x = 183 y = -416 }
-				spriteType = "GFX_SIA_UTN_logo_1st_layer"
-			}
-			iconType = {
-				name = "SIA_UTN_logo_2nd_layer"
-				position = { x = 155 y = -393 }
-				spriteType = "GFX_SIA_UTN_logo_2nd_layer"
-			}
-			iconType = {
-				name = "SIA_UTN_logo_3rd_layer"
-				position = { x = 144 y = -373 }
-				spriteType = "GFX_SIA_UTN_logo_3rd_layer"
-			}
-			iconType = {
-				name = "SIA_UTN_logo_4th_layer"
-				position = { x = 136 y = -343 }
-				spriteType = "GFX_SIA_UTN_logo_4th_layer"
-			}
-			iconType = {
-				name = "SIA_UTN_logo_5th_layer"
-				position = { x = 125 y = -326 }
-				spriteType = "GFX_SIA_UTN_logo_5th_layer"
-			}
-			iconType = {
-				name = "SIA_UTN_logo_outline"
-				position = { x = 125 y = -415 }
-				spriteType = "GFX_SIA_UTN_logo_outline"
-				pdx_tooltip = SIA_UTN_logo_outline_tt
-			}
-			iconType = {
-				name = "SIA_UTN_prayut_legacy_prayut_portrait"
-				position = { x = 15 y = -415 }
-				spriteType = "GFX_SIA_UTN_prayut_portrait"
-				scale = 0.6
-			}
-			iconType = {
-				name = "SIA_UTN_prayut_legacy_pirapan_portrait"
-				position = { x = 393 y = -415 }
-				spriteType = "GFX_SIA_UTN_pirapan_portrait"
-				scale = 0.6
-			}
-			instantTextBoxType = {
-				name = "SIA_prayut_title"
-				position = { x = 5 y = -283 }
-				font = "VCR02_14"
-				maxwidth = 130
-				text = SIA_prayut_title
-				format = center
-			}
-			instantTextBoxType = {
-				name = "SIA_pirapan_title"
-				position = { x = 383 y = -283 }
-				font = "VCR02_14"
-				maxwidth = 130
-				text = SIA_pirapan_title
-				format = center
-			}
-			instantTextBoxType = {
-				name = "SIA_prayut_legacy_bottom_text"
-				position = { x = 130 y = -268 }
-				font = "VCR02_24"
-				maxwidth = 250
-				text = SIA_prayut_legacy_bottom_text
-				format = center
-			}
-		}
+		
+		
 		
 		containerWindowType = {
 			name = "SIA_pvs_container"

@@ -109,7 +109,12 @@ defined_text = {
 		localization_key = SIA_involved_conflict_[?SIA_involved_conflict]
 	}
 }
-
+defined_text = {
+	name = GetGlobalAffairConflictIconBG
+	text = {
+		localization_key = SIA_involved_conflict_bg_[?SIA_involved_conflict]
+	}
+}
 defined_text = {
 	name = GetGlobalAffairConflictDesc
 	text = {

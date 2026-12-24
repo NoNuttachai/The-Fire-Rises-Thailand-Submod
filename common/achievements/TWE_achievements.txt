@@ -1,0 +1,20 @@
+unique_id = the_fire_rises_the_white_elephant
+
+testing = {
+	possible = {
+		has_achievements_enabled = yes
+	}
+	happened = {
+		always = no
+	}
+}
+friendship_forever = { #UTN path - merge with PPRP and have both Prawit and Trinuch 
+	possible = {
+		has_achievements_enabled = yes
+	}
+	happened = {
+		always = no
+	}
+}
+
+

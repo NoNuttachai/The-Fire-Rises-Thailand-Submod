@@ -61,7 +61,12 @@ focus_tree = {
 			hidden_effect = {
 				country_event = { id = thai_events.65 days = 150 }
 			}
-			
+			set_variable = { SIA_utn_person_1 = -1 }
+			set_variable = { SIA_utn_person_2 = -1 }
+			set_variable = { SIA_utn_person_3 = -1 }
+			set_variable = { SIA_utn_cohesion_var = 80 }
+			set_variable = { SIA_new_normal_var = 3 }
+			set_variable = { SIA_conservative_fervor_var = 12 }
 		}
 	}
 	focus = {

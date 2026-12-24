@@ -437,6 +437,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			has_completed_focus = SIA_utilized_the_media
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 50
 		fire_only_once = yes
@@ -462,6 +463,7 @@ SIA_protests_category = {
 		visible = {
 			has_completed_focus = SIA_utilized_the_media
 			check_variable = { SIA_bbc_protests = 0 }
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 20
 		fire_only_once = yes
@@ -489,6 +491,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			check_variable = { SIA_bbc_protests = 1 }
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 20
 		fire_only_once = yes
@@ -516,6 +519,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			check_variable = { SIA_bbc_protests = 2 }
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 40
 		fire_only_once = yes
@@ -543,6 +547,7 @@ SIA_protests_category = {
 		visible = {
 			has_completed_focus = SIA_utilized_the_media
 			check_variable = { SIA_amnesty = 0 }
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 20
 		fire_only_once = yes
@@ -566,6 +571,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			check_variable = { SIA_amnesty = 1 }
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 20
 		fire_only_once = yes
@@ -589,6 +595,7 @@ SIA_protests_category = {
 		}
 		visible = {
 			check_variable = { SIA_amnesty = 2 }
+			has_country_flag = SIA_sided_with_protests
 		}
 		cost = 40
 		fire_only_once = yes

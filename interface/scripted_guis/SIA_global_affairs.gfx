@@ -47,12 +47,27 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "SIA_involved_conflict_2"
-		texturefile = "gfx/interface/decisions/GER/GER_saudi_proxy.png"
+		textureFile = "gfx/interface/SIA/global_affairs/involved_conflict_icon_2.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "SIA_involved_conflict_3"
 		texturefile = "gfx/interface/decisions/USA/category/USA_civil_war.png" 
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_involved_conflict_bg_1"
+		textureFile = "gfx/interface/SIA/global_affairs/SAU_civil_war.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_involved_conflict_bg_2"
+		textureFile = "gfx/interface/SIA/global_affairs/ISR_arab_war.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_involved_conflict_bg_3"
+		textureFile = "gfx/interface/SIA/global_affairs/USA_civil_war.png"
 		legacy_lazy_load = no
 	}
 }

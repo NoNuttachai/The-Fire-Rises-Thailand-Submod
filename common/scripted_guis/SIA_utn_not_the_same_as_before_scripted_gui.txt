@@ -1,0 +1,278 @@
+scripted_gui = {
+	SIA_utn_not_the_same_as_before_scripted_gui = {
+		context_type = decision_category
+		window_name = "SIA_utn_not_the_same_as_before_container"
+
+		ai_enabled = {
+			always = no
+		}
+
+		visible = {
+			original_tag = SIA
+		}
+		dynamic_lists = {
+		}
+		triggers = {
+			# PRAYUT LEGACY AND UTN Cohesion
+			SIA_UTN_logo_outline_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+			}
+			SIA_UTN_legacy_bg_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+			}
+			SIA_UTN_leader_portrait_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+			}
+			SIA_leader_title_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+			}
+			SIA_prayut_legacy_bottom_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+				check_variable = { SIA_utn_mech_1_mode = 0 }
+				has_idea = SIA_prayut_chan_o_cha_utn_hog
+			}
+			SIA_UTN_logo_1st_layer_visible = {
+				check_variable = { SIA_prayut_legacy_frame_1 > 0 }
+				check_variable = { SIA_utn_mech_vis = 1 }
+
+			}
+			SIA_UTN_logo_2nd_layer_visible = {
+				check_variable = { SIA_prayut_legacy_frame_2 > 0 }
+				check_variable = { SIA_utn_mech_vis = 1 }
+
+			}
+			SIA_UTN_logo_3rd_layer_visible = {
+				check_variable = { SIA_prayut_legacy_frame_3 > 0 }
+				check_variable = { SIA_utn_mech_vis = 1 }
+
+			}
+			SIA_UTN_logo_4th_layer_visible = {
+				check_variable = { SIA_prayut_legacy_frame_4 > 0 }
+				check_variable = { SIA_utn_mech_vis = 1 }
+
+			}
+			SIA_UTN_logo_5th_layer_visible = {
+				check_variable = { SIA_prayut_legacy_frame_5 > 0 }
+				check_variable = { SIA_utn_mech_vis = 1 }
+
+			}
+			SIA_utn_cohesion_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+				check_variable = { SIA_utn_mech_1_mode = 1 }
+			}
+			utn_1st_mech_shuffle_button_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+				has_idea = SIA_prayut_chan_o_cha_utn_hog
+			}
+			SIA_UTN_leader_portrait_frame_visible = {
+				check_variable = { SIA_utn_mech_vis = 1 }
+			}
+			# PIRAPAN VS SUCHART
+			SIA_white_outline_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_pirapan_picture_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_suchart_picture_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_pirapan_bar_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_white_outline_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_utn_tug_of_war_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_utn_tug_of_war_status_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_utn_tug_of_war_status_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_utn_tug_of_war_influence_breakdown_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_pirapan_name_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_suchart_name_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_UTN_pvs_bg_visible = {
+				check_variable = { SIA_utn_mech_vis = 2 }
+			}
+			
+			#Party Men
+			SIA_button_implement_visible = {
+				check_variable = { SIA_utn_partys_men_cooldown = 0 }
+			}
+			SIA_button_implement_disabled_visible = {
+				check_variable = { SIA_utn_partys_men_cooldown > 0 }
+			}
+			SIA_utn_fake_dec_visible = {
+				check_variable = { SIA_utn_partys_men_cooldown = 0 }
+			}
+			SIA_utn_fake_dec_disabled_visible = {
+				check_variable = { SIA_utn_partys_men_cooldown > 0 }
+			}
+			SIA_utn_fake_dec_timer_days_visible = {
+				check_variable = { SIA_utn_partys_men_cooldown > 0 }
+			}
+			SIA_utn_fake_dec_timer_visible = {
+				check_variable = { SIA_utn_partys_men_cooldown > 0 }
+			}
+			
+			#Party Overview
+			SIA_UTN_logo_bg_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_new_normal_bar_outline_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_conservative_fervor_bar_outline_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_new_normal_bar_fill_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_conservative_fervor_bar_fill_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_party_agenda_outline_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_new_normal_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_conservative_fervor_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_party_agenda_text_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_party_agenda_title_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			SIA_party_agenda_banner_visible = {
+				check_variable = { SIA_utn_mech_vis = 3 }
+			}
+			
+			
+			SIA_UTN_top_button_2_visible = {
+				has_country_flag = SIA_utn_party_mech_dispute
+			}
+			SIA_UTN_top_button_2_name_visible = {
+				has_country_flag = SIA_utn_party_mech_dispute
+			}
+			
+			
+		}
+
+		effects = {
+			SIA_UTN_top_button_1_click = {
+				set_variable = { SIA_utn_mech_vis = 1 }
+			}
+			SIA_UTN_top_button_2_click = {
+				set_variable = { SIA_utn_mech_vis = 2 }
+			}
+			SIA_UTN_top_button_3_click = {
+				set_variable = { SIA_utn_mech_vis = 3 }
+			}
+			utn_1st_mech_shuffle_button_click = {
+				if = {
+					limit = {
+						check_variable = { SIA_utn_mech_1_mode = 1 }
+					}
+					set_variable = { SIA_utn_mech_1_mode = 0 }
+					SIA_change_legacy_frame = yes
+				}
+				else = {
+					set_variable = { SIA_utn_mech_1_mode = 1 }
+					SIA_change_cohesion_frame = yes
+				}
+			}
+			SIA_button_left_click = {
+				SIA_UTN_party_men_change_selection_decrease = yes
+				
+			}
+			SIA_button_right_click = {
+				SIA_UTN_party_men_change_selection_increase = yes
+			}
+			SIA_UTN_partys_men_slot_1_frame_click = {
+				set_variable = { SIA_UTN_men_selected = 1 }
+			}
+			SIA_UTN_partys_men_slot_2_frame_click = {
+				set_variable = { SIA_UTN_men_selected = 2 }
+			}
+			SIA_UTN_partys_men_slot_3_frame_click = {
+				set_variable = { SIA_UTN_men_selected = 3 }
+			}
+			SIA_button_implement_click = {
+				if = {
+					limit = {
+						check_variable = { SIA_UTN_men_selected = 1 }
+					}
+					set_variable = { SIA_utn_person_1 = SIA_appoint_current_var }
+				}
+				else_if = {
+					limit = {
+						check_variable = { SIA_UTN_men_selected = 2 }
+					}
+					set_variable = { SIA_utn_person_2 = SIA_appoint_current_var }
+				}
+				else_if = {
+					limit = {
+						check_variable = { SIA_UTN_men_selected = 3 }
+					}
+					set_variable = { SIA_utn_person_3 = SIA_appoint_current_var }
+				}
+				set_variable = { SIA_utn_partys_men_cooldown = 60 }
+				SIA_UTN_party_men_change_selection_increase = yes
+				SIA_UTN_party_men_implement_effects = yes
+			}
+		}
+		properties = {
+			SIA_UTN_logo_1st_layer = {
+				frame = SIA_prayut_legacy_frame_1
+			}
+			SIA_UTN_logo_2nd_layer = {
+				frame = SIA_prayut_legacy_frame_2
+			}
+			SIA_UTN_logo_3rd_layer = {
+				frame = SIA_prayut_legacy_frame_3
+			}
+			SIA_UTN_logo_4th_layer = {
+				frame = SIA_prayut_legacy_frame_4
+			}
+			SIA_UTN_logo_5th_layer = {
+				frame = SIA_prayut_legacy_frame_5
+			}
+			SIA_UTN_leader_portrait = {
+				image = "[SIA_UTN_leader_portrait]"
+			}
+			SIA_UTN_partys_men_slot_1_portrait = {
+				image = "[SIA_UTN_ALL_THE_PARTYS_MEN_1]"
+			}
+			SIA_UTN_partys_men_slot_2_portrait = {
+				image = "[SIA_UTN_ALL_THE_PARTYS_MEN_2]"
+			}
+			SIA_UTN_partys_men_slot_3_portrait = {
+				image = "[SIA_UTN_ALL_THE_PARTYS_MEN_3]"
+			}
+			# PIRAPAN VS SUCHART
+			SIA_pirapan_bar = {
+				frame = SIA_pirapan_influ
+			}
+			#Party Overview
+			SIA_new_normal_bar_fill = {
+				frame = SIA_new_normal_var
+			}
+			SIA_conservative_fervor_bar_fill = {
+				frame = SIA_conservative_fervor_var
+			}
+		}
+	}
+}

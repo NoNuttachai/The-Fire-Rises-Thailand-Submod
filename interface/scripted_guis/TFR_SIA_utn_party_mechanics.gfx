@@ -8,15 +8,6 @@ spriteTypes = {
 		name = "GFX_SIA_UTN_legacy_background"
 		texturefile = "gfx/interface/SIA/prayut_legacy/legacy_background.png"
 	}
-	spriteType = {
-		name = "GFX_SIA_UTN_pirapan_portrait"
-		texturefile = "gfx/interface/SIA/prayut_legacy/UTN_pirapan_portrait.png"
-	}
-	spriteType = {
-		name = "GFX_SIA_UTN_prayut_portrait"
-		texturefile = "gfx/interface/SIA/prayut_legacy/UTN_prayut_portrait.png"
-	}
-	
 	progressbartype = {
 		name = "GFX_SIA_UTN_logo_1st_layer"
 		texturefile1 = "gfx/interface/SIA/prayut_legacy/UTN_logo_1st_layer.png"
@@ -104,6 +95,118 @@ spriteTypes = {
 		size = { x = 438 y = 56 }
 		steps = 100 
 		horizontal = yes
+		effectfile = "gfx/FX/progress.shader"
+	}
+	
+	### NEW SLOPPPP
+	spriteType = {
+		name = "GFX_SIA_utn_utn_mech_outline_overall"
+		texturefile = "gfx/interface/SIA/UTN/utn_mech_outline_overall.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_party_men_bg"
+		texturefile = "gfx/interface/SIA/UTN/party_men_bg.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_fake_decision_bg"
+		texturefile = "gfx/interface/SIA/UTN/fake_decision_bg.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_fake_decision_bg_disabled"
+		texturefile = "gfx/interface/SIA/UTN/fake_decision_bg_disabled.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_fake_decision_button"
+		texturefile = "gfx/interface/SIA/UTN/fake_decision_button.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_fake_decision_button_disabled"
+		texturefile = "gfx/interface/SIA/UTN/fake_decision_button_disabled.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_fake_decision_timer"
+		texturefile = "gfx/interface/SIA/UTN/fake_decision_timer.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_portrait_frame"
+		texturefile = "gfx/interface/SIA/UTN/portrait_frame.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_-1"
+		texturefile = "gfx/interface/SIA/parliament_elections/SIA_parliament_elections_2.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_0"
+		texturefile = "gfx/leaders/SIA/SIA_pirapan_salirathavibhaga.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_1"
+		texturefile = "gfx/leaders/SIA/SIA_suchart_chomklin.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_2"
+		texturefile = "gfx/leaders/SIA/SIA_akanat_promphan.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_3"
+		texturefile = "gfx/leaders/SIA/SIA_trinuch_thienthong.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_4"
+		texturefile = "gfx/leaders/SIA/SIA_prawit_wongsuwan.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_party_men_5"
+		texturefile = "gfx/interface/SIA/parliament_elections/SIA_parliament_elections_2.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_UTN_prayut_portrait"
+		texturefile = "gfx/leaders/SIA/SIA_prayut_2.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_party_mech_pirapanvssuchart_bg"
+		texturefile = "gfx/interface/SIA/UTN/pirapan_vs_suchart_bg.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_UTN_logo_bg"
+		texturefile = "gfx/interface/SIA/UTN/UTN_logo_bg.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_3rdmechbaroutine"
+		texturefile = "gfx/interface/SIA/UTN/3rdmechbaroutine.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_agenda_outline"
+		texturefile = "gfx/interface/SIA/UTN/agenda_outline.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_utn_agenda_1"
+		texturefile = "gfx/interface/SIA/UTN/utn_agenda_1.png"
+		legacy_lazy_load = no
+	}
+	progressbartype = {
+		name = "GFX_SIA_UTN_bar_fervor"
+		texturefile1 = "gfx/interface/SIA/UTN/bar_fervor.png"
+		texturefile2 = "gfx/interface/SIA/parliament/sia_parliament_donut_blank.dds"
+		size = { x = 52 y = 186 }
+		steps = 100 
+		horizontal = no
+		effectfile = "gfx/FX/progress.shader"
+	}
+	progressbartype = {
+		name = "GFX_SIA_UTN_bar_newnormal"
+		texturefile1 = "gfx/interface/SIA/UTN/bar_newnormal.png"
+		texturefile2 = "gfx/interface/SIA/parliament/sia_parliament_donut_blank.dds"
+		size = { x = 52 y = 186 }
+		steps = 100 
+		horizontal = no
 		effectfile = "gfx/FX/progress.shader"
 	}
 }

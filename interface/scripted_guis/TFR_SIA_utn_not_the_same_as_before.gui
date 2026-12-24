@@ -1,0 +1,462 @@
+guiTypes = {
+	containerWindowType = {
+		name = "SIA_utn_not_the_same_as_before_container"
+		clipping = no
+		size = { width = 470 height = 560 }
+		
+		iconType = {
+			name = "SIA_utn_mech_outline_overall"
+			position = { x = 6 y = 69 }
+			spriteType = "GFX_SIA_utn_utn_mech_outline_overall"
+		}
+	
+		containerWindowType = {
+			name = "SIA_utn_not_the_same_as_before_top_row_container"
+			clipping = no
+			
+			buttonType = {
+				name = "SIA_UTN_top_button_1" #Legacy/Cohesion
+				position = { x = 12 y = 0 }
+				spriteType = "GFX_SIA_box_outline"
+			}
+			buttonType = {
+				name = "SIA_UTN_top_button_2" #Pirapan vs Suchart
+				position = { x = 180 y = 0 }
+				spriteType = "GFX_SIA_box_outline"
+			}
+			buttonType = {
+				name = "SIA_UTN_top_button_3" #Party Mech
+				position = { x = 346 y = 0 }
+				spriteType = "GFX_SIA_box_outline"
+			}
+			instantTextBoxType = {
+				name = "SIA_UTN_top_button_1_name"
+				position = { x = 25 y = 15 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = "Legacy And Cohesion"
+				format = center
+			}
+			instantTextBoxType = {
+				name = "SIA_UTN_top_button_2_name"
+				position = { x = 185 y = 15 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = "Piraplants vs Sumbies"
+				format = center
+			}
+			instantTextBoxType = {
+				name = "SIA_UTN_top_button_3_name"
+				position = { x = 360 y = 15 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = "Party Overview"
+				format = center
+			}
+			
+		}
+		containerWindowType = {
+			name = "SIA_utn_mech_1_container"
+			clipping = no
+			position = { x = 0 y = 80 }
+			
+			iconType = {
+				name = "SIA_UTN_legacy_bg"
+				position = { x = 6 y = -11 }
+				spriteType = "GFX_SIA_UTN_legacy_background"
+			}
+			iconType = {
+				name = "SIA_UTN_logo_1st_layer"
+				position = { x = 183 y = 0 }
+				spriteType = "GFX_SIA_UTN_logo_1st_layer"
+			}
+			iconType = {
+				name = "SIA_UTN_logo_2nd_layer"
+				position = { x = 156 y = 24 }
+				spriteType = "GFX_SIA_UTN_logo_2nd_layer"
+			}
+			iconType = {
+				name = "SIA_UTN_logo_3rd_layer"
+				position = { x = 144 y = 42 }
+				spriteType = "GFX_SIA_UTN_logo_3rd_layer"
+			}
+			iconType = {
+				name = "SIA_UTN_logo_4th_layer"
+				position = { x = 136 y = 70 }
+				spriteType = "GFX_SIA_UTN_logo_4th_layer"
+			}
+			iconType = {
+				name = "SIA_UTN_logo_5th_layer"
+				position = { x = 125 y = 90 }
+				spriteType = "GFX_SIA_UTN_logo_5th_layer"
+			}
+			iconType = {
+				name = "SIA_UTN_logo_outline"
+				position = { x = 125 y = 0 }
+				spriteType = "GFX_SIA_UTN_logo_outline"
+				pdx_tooltip = SIA_UTN_logo_outline_tt
+			}
+			iconType = {
+				name = "SIA_UTN_leader_portrait"
+				position = { x = 19 y = 3 }
+				scale = 0.6
+			}
+			iconType = {
+				name = "SIA_UTN_leader_portrait_frame"
+				position = { x = 15 y = -2 }
+				spriteType = "GFX_SIA_utn_portrait_frame"
+				scale = 0.6
+			}
+			
+			instantTextBoxType = {
+				name = "SIA_leader_title"
+				position = { x = 5 y = 132 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = SIA_leader_title
+				format = center
+			}
+			
+			instantTextBoxType = {
+				name = "SIA_prayut_legacy_bottom_text"
+				position = { x = 130 y = 155 }
+				font = "VCR02_24"
+				maxwidth = 250
+				text = SIA_prayut_legacy_bottom_text
+				format = center
+			}
+			instantTextBoxType = {
+				name = "SIA_utn_cohesion_text"
+				position = { x = 90 y = 155 }
+				font = "VCR02_24"
+				maxwidth = 330
+				text = SIA_utn_cohesion_text
+				format = center
+			}
+			
+			buttonType = {
+				name = "utn_1st_mech_shuffle_button"
+				quadTextureSprite = "GFX_SIA_shuffle_button_2acw"
+				position = { x = 450 y = 0 }
+			}
+			
+			
+			
+			
+			
+			#The Party's Men
+			iconType = {
+				name = "SIA_UTN_partys_men_bg"
+				position = { x = 6 y = 236 }
+				spriteType = "GFX_SIA_utn_party_men_bg"
+			}
+			instantTextBoxType = {
+				name = "SIA_partys_men_text"
+				position = { x = 130 y = 230 }
+				font = "VCR02_16"
+				maxwidth = 250
+				text = SIA_partys_men_text
+				format = center
+			}
+			
+			iconType = {
+				name = "SIA_UTN_partys_men_slot_1_portrait"
+				position = { x = 39 y = 270 }
+				scale = 0.6
+			}
+			
+			iconType = {
+				name = "SIA_UTN_partys_men_slot_2_portrait"
+				position = { x = 204 y = 270 }
+				scale = 0.6
+			}
+			
+			iconType = {
+				name = "SIA_UTN_partys_men_slot_3_portrait"
+				position = { x = 369 y = 270 }
+				scale = 0.6
+			}
+			
+			buttonType = {
+				name = "SIA_UTN_partys_men_slot_1_frame"
+				position = { x = 35 y = 265 }
+				spriteType = "GFX_SIA_utn_portrait_frame"
+				scale = 0.6
+				pdx_tooltip = SIA_UTN_partys_men_slot_1_frame_tt
+			}
+			buttonType = {
+				name = "SIA_UTN_partys_men_slot_2_frame"
+				position = { x = 200 y = 265 }
+				spriteType = "GFX_SIA_utn_portrait_frame"
+				scale = 0.6
+				pdx_tooltip = SIA_UTN_partys_men_slot_2_frame_tt
+			}
+			buttonType = {
+				name = "SIA_UTN_partys_men_slot_3_frame"
+				position = { x = 365 y = 265 }
+				spriteType = "GFX_SIA_utn_portrait_frame"
+				scale = 0.6
+				pdx_tooltip = SIA_UTN_partys_men_slot_3_frame_tt
+			}
+			instantTextBoxType = {
+				name = "SIA_slot_1_title"
+				position = { x = 24 y = 399 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = SIA_slot_1_title_text
+				format = center
+				alwaystransparent = yes
+			}
+			
+			instantTextBoxType = {
+				name = "SIA_slot_2_title"
+				position = { x = 188 y = 399 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = SIA_slot_2_title_text
+				format = center
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "SIA_slot_3_title"
+				position = { x = 354 y = 398 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = SIA_slot_3_title_text
+				format = center
+				alwaystransparent = yes
+			}
+			
+		}
+		containerWindowType = {
+			name = "SIA_fake_decision_container"
+			clipping = no
+			position = { x = 1 y = 536 }
+			size = { width = 512 height = 40 }
+			
+			iconType = {
+				name = "SIA_utn_fake_dec" 
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_SIA_utn_fake_decision_bg"
+				pdx_tooltip = SIA_button_implement_tt
+			}
+			iconType = {
+				name = "SIA_utn_fake_dec_disabled" 
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_SIA_utn_fake_decision_bg_disabled"
+				pdx_tooltip = SIA_button_implement_tt
+			}
+			iconType = {
+				name = "SIA_utn_fake_dec_icon" 
+				position = { x = 16 y = 5 }
+				spriteType = "GFX_decision_unknown"
+			}
+			instantTextBoxType = {
+				name = "SIA_utn_fake_dec_timer_days"
+				position = { x = 325 y = 10 }
+				font = "VCR02_12"
+				maxwidth = 500
+				text = SIA_utn_fake_dec_timer_days_text
+				format = left
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "SIA_utn_fake_dec_timer" 
+				position = { x = 380 y = 1 }
+				spriteType = "GFX_SIA_utn_fake_decision_timer"
+			}
+			buttonType = {
+				name = "SIA_button_left"
+				position = { x = 420 y = 10 }
+				spriteType = "GFX_SIA_BJT_left_arrow"
+				scale = 0.6
+			}
+			buttonType = {
+				name = "SIA_button_right"
+				position = { x = 445 y = 10 }
+				spriteType = "GFX_SIA_BJT_right_arrow"
+				scale = 0.6
+			}
+			buttonType = {
+				name = "SIA_button_implement"
+				position = { x = 473 y = 9 }
+				spriteType = "GFX_SIA_utn_fake_decision_button"
+				pdx_tooltip = SIA_button_implement_tt
+			}
+			iconType = {
+				name = "SIA_button_implement_disabled"
+				position = { x = 473 y = 9 }
+				spriteType = "GFX_SIA_utn_fake_decision_button_disabled"
+			}
+			instantTextBoxType = {
+				name = "SIA_decision_text"
+				position = { x = 53 y = 10 }
+				font = "VCR02_12"
+				maxwidth = 500
+				text = SIA_decision_text
+				format = left
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name = "SIA_pvs_container"
+			clipping = no
+			position = { x = 0 y = 280 }
+			
+			iconType = {
+				name = "SIA_UTN_pvs_bg"
+				position = { x = 6 y = -210 }
+				spriteType = "GFX_SIA_utn_party_mech_pirapanvssuchart_bg"
+			}
+			iconType = {
+				name = "SIA_pirapan_picture"
+				position = { x = 26 y = -179 }
+				spriteType = "GFX_SIA_pvs_pirapan"
+			}
+			instantTextBoxType = {
+				name = "SIA_pirapan_name"
+				position = { x = 5 y = -70 }
+				font = "VCR02_14"
+				maxwidth = 130
+				text = SIA_tug_of_war_pirapan_text
+				format = center
+			}
+			iconType = {
+				name = "SIA_suchart_picture"
+				position = { x = 401 y = -179 }
+				spriteType = "GFX_SIA_pvs_suchart"
+			}
+			instantTextBoxType = {
+				name = "SIA_suchart_name"
+				position = { x = 400 y = -70 }
+				font = "VCR02_14"
+				maxwidth = 80
+				text = SIA_tug_of_war_suchart_text
+				format = center
+			}
+			iconType = {
+				name = "SIA_pirapan_bar"
+				position = { x = 106 y = -147 }
+				spriteType = "GFX_SIA_pirapan_bar"
+			}
+			
+			iconType = {
+				name = "SIA_white_outline"
+				position = { x = 25 y = -180 }
+				spriteType = "GFX_SIA_pvs_bar"
+			}
+			
+			instantTextBoxType = {
+				name = "SIA_utn_tug_of_war_text"
+				position = { x = 20 y = -200 }
+				font = "VCR02_36"
+				maxwidth = 460
+				text = SIA_tug_of_war_top_text
+				format = center
+			}
+			instantTextBoxType = {
+				name = "SIA_utn_tug_of_war_status_text"
+				position = { x = 100 y = -100 }
+				font = "VCR02_16"
+				maxwidth = 300
+				text = SIA_tug_of_war_status_text
+				format = center
+			}
+			instantTextBoxType = {
+				name = "SIA_utn_tug_of_war_status"
+				position = { x = 100 y = -50 }
+				font = "VCR02_24"
+				maxwidth = 300
+				text = SIA_tug_of_war_status_grab
+				format = center
+				pdx_tooltip = SIA_tug_of_war_status_tt_grab
+			}
+			instantTextBoxType = {
+				name = "SIA_utn_tug_of_war_influence_breakdown"
+				position = { x = 20 y = -15 }
+				font = "VCR02_16"
+				maxwidth = 460
+				text = SIA_tug_of_war_variable_breakdown
+				format = center
+				
+			}
+		}
+		containerWindowType = {
+			name = "SIA_party_overview_container"
+			clipping = no
+			
+			iconType = {
+				name = "SIA_UTN_logo_bg"
+				position = { x = 53 y = 96 }
+				spriteType = "GFX_SIA_utn_UTN_logo_bg"
+			}
+			iconType = {
+				name = "SIA_new_normal_bar_outline"
+				position = { x = 26 y = 82 }
+				spriteType = "GFX_SIA_utn_3rdmechbaroutine"
+			}
+			iconType = {
+				name = "SIA_conservative_fervor_bar_outline"
+				position = { x = 99 y = 82 }
+				spriteType = "GFX_SIA_utn_3rdmechbaroutine"
+			}
+			iconType = {
+				name = "SIA_new_normal_bar_fill"
+				position = { x = 27 y = 82 }
+				spriteType = "GFX_SIA_UTN_bar_newnormal"
+			}
+			iconType = {
+				name = "SIA_conservative_fervor_bar_fill"
+				position = { x = 100 y = 82 }
+				spriteType = "GFX_SIA_UTN_bar_fervor"
+			}
+			iconType = {
+				name = "SIA_party_agenda_outline"
+				position = { x = 180 y = 105 }
+				spriteType = "GFX_SIA_utn_agenda_outline"
+			}
+			iconType = {
+				name = "SIA_party_agenda_banner"
+				position = { x = 181 y = 106 }
+				spriteType = "GFX_SIA_utn_agenda_1"
+			}
+			instantTextBoxType = {
+				name = "SIA_new_normal_text"
+				position = { x = 25 y = 275 }
+				font = "VCR02_12"
+				maxwidth = 60
+				text = "New Normal"
+				format = center
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "SIA_conservative_fervor_text"
+				position = { x = 80 y = 275 }
+				font = "VCR02_12"
+				maxwidth = 100
+				text = "Conserv. Fervor"
+				format = center
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "SIA_party_agenda_text"
+				position = { x = 184 y = 74 }
+				font = "VCR02_20"
+				maxwidth = 300
+				text = "Party Agenda"
+				format = center
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "SIA_party_agenda_title"
+				position = { x = 184 y = 240 }
+				font = "VCR02_16"
+				maxwidth = 300
+				text = "Encourage Economic Activity"
+				format = center
+				alwaystransparent = yes
+			}
+		}
+	}
+}

@@ -616,6 +616,18 @@ spriteTypes = {
 		name = "GFX_report_trinuch_utn_candidate"
 		texturefile = "gfx/event_pictures/report_trinuch_utn_candidate.png"
 	}
+	spriteType = {
+		name = "GFX_report_lady_liberty"
+		texturefile = "gfx/event_pictures/report_lady_liberty.png"
+	}
+	spriteType = {
+		name = "GFX_report_united_nations_flag"
+		texturefile = "gfx/event_pictures/report_united_nations_flag.png"
+	}
+	spriteType = {
+		name = "GFX_report_israel_conflict"
+		texturefile = "gfx/event_pictures/report_israel_conflict.png"
+	}
 	#World News
 	spriteType = {
 		name = "GFX_global_event_2020_thai_protests"

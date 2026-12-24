@@ -1,70 +1,3 @@
-
-
-defined_text = {
-	name = SIA_UTN_PARTY_MECH_BANNER
-	text = { #Starting UTN party mech
-		trigger = {
-			has_idea = SIA_prayut_chan_o_cha_utn_hog
-			NOT = { has_country_flag = SIA_utn_2027_victory }
-		}
-		localization_key = SIA_utn_banner_prayut
-	}
-	text = { #UTN Pirapan Vs Suchart
-		trigger = {
-			has_idea = SIA_pirapan_salirathavibhaga_hog
-			has_country_flag = SIA_utn_party_mech_dispute
-			NOT = { has_country_flag = SIA_utn_2027_victory }
-		}
-		localization_key = SIA_utn_banner_prayutvssuchart
-	}
-	text = { #Pirapan secured nomination
-		trigger = {
-			has_idea = SIA_pirapan_salirathavibhaga_hog
-			NOT = {
-				has_country_flag = SIA_utn_2027_victory
-				has_country_flag = SIA_utn_party_mech_dispute
-			}
-			check_variable = { utn_candidate = 1 }
-		}
-		localization_key = SIA_utn_banner_pirapan
-	}
-	text = { #Suchart secured nomination
-		trigger = {
-			has_idea = SIA_pirapan_salirathavibhaga_hog
-			NOT = {
-				has_country_flag = SIA_utn_2027_victory
-				has_country_flag = SIA_utn_party_mech_dispute
-			}
-			check_variable = { utn_candidate = 2 }
-		}
-		localization_key = SIA_utn_banner_suchart
-	}
-	text = { #Trinuch Compromise
-		trigger = {
-			has_idea = SIA_trinuch_thienthong_hog
-			NOT = { has_country_flag = SIA_utn_2027_victory }
-		}
-		localization_key = SIA_utn_banner_trinuch_compromise
-	}
-	text = { #Stalemate
-		trigger = {
-			has_idea = SIA_suchart_chomklin_hog
-			has_country_flag = SIA_cambodia_war_stalemate
-			NOT = { has_country_flag = SIA_utn_2027_victory }
-		}
-		localization_key = SIA_utn_banner_suchart_stalemate
-	}
-}
-defined_text = {
-	name = SIA_UTN_PARTY_MECH_BANNER2027
-	text = { 
-		trigger = {
-			has_country_flag = SIA_utn_2027_victory
-		}
-		localization_key = SIA_utn_banner_2027
-	}
-}
-
 defined_text = {
 	name = SIA_utn_tug_of_war_winning
 	text = {
@@ -123,5 +56,126 @@ defined_text = {
 	}
 	text = {
 		localization_key = SIA_prayut_legacy_view_1
+	}
+}
+defined_text = {
+	name = SIA_UTN_leader_portrait
+	text = { 
+		trigger = {
+			has_idea = SIA_pirapan_salirathavibhaga_hog
+		}
+		localization_key = "GFX_SIA_party_men_0"
+	}
+	text = { 
+		trigger = {
+			has_idea = SIA_suchart_chomklin_hog
+		}
+		localization_key = "GFX_SIA_party_men_1"
+	}
+	text = { 
+		trigger = {
+			has_idea = SIA_trinuch_thienthong_hog
+		}
+		localization_key = "GFX_SIA_party_men_3"
+	}
+	text = { 
+		trigger = {
+			has_idea = SIA_akanat_promphan_hog
+		}
+		localization_key = "GFX_SIA_party_men_2"
+	}
+	text = { 
+		localization_key = "GFX_SIA_UTN_prayut_portrait"
+	}
+}
+defined_text = {
+	name = SIA_UTN_LOGO_TT
+	text = { 
+		trigger = {
+			check_variable = { SIA_utn_mech_1_mode = 0 }
+		}
+		localization_key = SIA_UTN_logo_outline_prayut_legacy_tt
+	}
+	text = { 
+		localization_key = SIA_UTN_logo_outline_cohesion_tt
+	}
+}
+defined_text = {
+	name = SIA_UTN_ALL_THE_PARTYS_MEN_1
+	text = { 
+		localization_key = "GFX_SIA_party_men_[?SIA_utn_person_1]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_ALL_THE_PARTYS_MEN_1_title
+	text = { 
+		localization_key = "SIA_party_man_name_[?SIA_utn_person_1]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_ALL_THE_PARTYS_MEN_2
+	text = { 
+		localization_key = "GFX_SIA_party_men_[?SIA_utn_person_2]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_ALL_THE_PARTYS_MEN_2_title
+	text = { 
+		localization_key = "SIA_party_man_name_[?SIA_utn_person_2]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_ALL_THE_PARTYS_MEN_3
+	text = { 
+		localization_key = "GFX_SIA_party_men_[?SIA_utn_person_3]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_ALL_THE_PARTYS_MEN_3_title
+	text = { 
+		localization_key = "SIA_party_man_name_[?SIA_utn_person_3]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_appoint_dynamic
+	text = { 
+		localization_key = "SIA_party_men_appoint_[?SIA_appoint_current_var]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_fake_dec_text
+	text = { 
+		trigger = {
+			check_variable = { SIA_utn_partys_men_cooldown > 0 }
+		}
+		localization_key = "SIA_decision_text_cooldown"
+	}
+	text = { 
+		localization_key = "SIA_decision_text_regular"
+	}
+}
+defined_text = {
+	name = SIA_UTN_frame_1_tt
+	text = { 
+		localization_key = "SIA_party_man_tt_[?SIA_utn_person_1]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_frame_2_tt
+	text = { 
+		localization_key = "SIA_party_man_tt_[?SIA_utn_person_2]"
+	}
+}
+defined_text = {
+	name = SIA_UTN_frame_3_tt
+	text = { 
+		localization_key = "SIA_party_man_tt_[?SIA_utn_person_3]"
+	}
+}
+
+defined_text = {
+	name = SIA_UTN_appoint_effect_tt
+	text = { 
+		localization_key = "SIA_party_man_button_tt_[?SIA_appoint_current_var]"
 	}
 }

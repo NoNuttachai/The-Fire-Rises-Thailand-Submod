@@ -192,6 +192,77 @@ SIA_change_party_cohesion = {
 		max = 100
 	}
 }
+SIA_change_cohesion_frame = {
+	set_variable = { total = SIA_utn_cohesion_var }
+	set_variable = { SIA_prayut_legacy_frame_1 = 0 }
+	set_variable = { SIA_prayut_legacy_frame_2 = 0 }
+	set_variable = { SIA_prayut_legacy_frame_3 = 0 }
+	set_variable = { SIA_prayut_legacy_frame_4 = 0 }
+	set_variable = { SIA_prayut_legacy_frame_5 = 0 }
+
+	add_to_variable = { SIA_prayut_legacy_frame_5 = total }
+	clamp_variable = {
+		var = SIA_prayut_legacy_frame_5
+		min = 0
+		max = 20
+	}
+	subtract_from_variable = { total = SIA_prayut_legacy_frame_5 }
+
+	if = {
+		limit = {
+			check_variable = { SIA_prayut_legacy_frame_5 = 20 }
+			check_variable = { total > 0 }
+		}
+		add_to_variable = { SIA_prayut_legacy_frame_4 = total }
+		clamp_variable = {
+			var = SIA_prayut_legacy_frame_4
+			min = 0
+			max = 20
+		}
+		subtract_from_variable = { total = SIA_prayut_legacy_frame_4 }
+	}
+
+	if = {
+		limit = {
+			check_variable = { SIA_prayut_legacy_frame_4 = 20 }
+			check_variable = { total > 0 }
+		}
+		add_to_variable = { SIA_prayut_legacy_frame_3 = total }
+		clamp_variable = {
+			var = SIA_prayut_legacy_frame_3
+			min = 0
+			max = 20
+		}
+		subtract_from_variable = { total = SIA_prayut_legacy_frame_3 }
+	}
+
+	if = {
+		limit = {
+			check_variable = { SIA_prayut_legacy_frame_3 = 20 }
+			check_variable = { total > 0 }
+		}
+		add_to_variable = { SIA_prayut_legacy_frame_2 = total }
+		clamp_variable = {
+			var = SIA_prayut_legacy_frame_2
+			min = 0
+			max = 20
+		}
+		subtract_from_variable = { total = SIA_prayut_legacy_frame_2 }
+	}
+
+	if = {
+		limit = {
+			check_variable = { SIA_prayut_legacy_frame_2 = 20 }
+			check_variable = { total > 0 }
+		}
+		add_to_variable = { SIA_prayut_legacy_frame_1 = total }
+		clamp_variable = {
+			var = SIA_prayut_legacy_frame_1
+			min = 0
+			max = 20
+		}
+	}
+}
 SIA_party_cohesion_check = {
 	custom_effect_tooltip = SIA_party_cohesion_check_tt
 	if = {
@@ -204,5 +275,233 @@ SIA_party_cohesion_check = {
 	}
 	else = {
 		custom_effect_tooltip = SIA_party_cohesion_check_good
+	}
+}
+SIA_UTN_party_men_change_selection_increase = {
+	add_to_variable = { SIA_appoint_current_var = 1 }
+	if = {
+		limit = { #Upper limit - go back to 0 if reached
+			check_variable = { SIA_appoint_current_var > 5 }
+		}
+		set_variable = { SIA_appoint_current_var = 0 }
+	}
+	
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 0 }
+				check_variable = { SIA_utn_person_2 = 0 }
+				check_variable = { SIA_utn_person_3 = 0 }
+			}
+			check_variable = { SIA_appoint_current_var = 0 }
+		}
+		add_to_variable = { SIA_appoint_current_var = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 1 }
+				check_variable = { SIA_utn_person_2 = 1 }
+				check_variable = { SIA_utn_person_3 = 1 }
+			}
+			check_variable = { SIA_appoint_current_var = 1 }
+		}
+		add_to_variable = { SIA_appoint_current_var = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 2 }
+				check_variable = { SIA_utn_person_2 = 2 }
+				check_variable = { SIA_utn_person_3 = 2 }
+			}
+			check_variable = { SIA_appoint_current_var = 2 }
+		}
+		add_to_variable = { SIA_appoint_current_var = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 3 }
+				check_variable = { SIA_utn_person_2 = 3 }
+				check_variable = { SIA_utn_person_3 = 3 }
+			}
+			check_variable = { SIA_appoint_current_var = 3 }
+		}
+		add_to_variable = { SIA_appoint_current_var = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 4 }
+				check_variable = { SIA_utn_person_2 = 4 }
+				check_variable = { SIA_utn_person_3 = 4 }
+			}
+			check_variable = { SIA_appoint_current_var = 4 }
+		}
+		add_to_variable = { SIA_appoint_current_var = 1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 5 }
+				check_variable = { SIA_utn_person_2 = 5 }
+				check_variable = { SIA_utn_person_3 = 5 }
+			}
+			check_variable = { SIA_appoint_current_var = 5 }
+		}
+		add_to_variable = { SIA_appoint_current_var = 1 }
+	}
+	if = {
+		limit = { #Upper limit - go back to 0 if reached
+			check_variable = { SIA_appoint_current_var > 5 }
+		}
+		set_variable = { SIA_appoint_current_var = 0 }
+	}
+}
+SIA_UTN_party_men_change_selection_decrease = {
+	add_to_variable = { SIA_appoint_current_var = -1 }
+	if = {
+		limit = { #Upper limit - go back to 0 if reached
+			check_variable = { SIA_appoint_current_var < 0 }
+		}
+		set_variable = { SIA_appoint_current_var = 5 }
+	}
+	
+	## NOTE, ORDER IS DESCENDING
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 5 }
+				check_variable = { SIA_utn_person_2 = 5 }
+				check_variable = { SIA_utn_person_3 = 5 }
+			}
+			check_variable = { SIA_appoint_current_var = 5 }
+		}
+		add_to_variable = { SIA_appoint_current_var = -1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 4 }
+				check_variable = { SIA_utn_person_2 = 4 }
+				check_variable = { SIA_utn_person_3 = 4 }
+			}
+			check_variable = { SIA_appoint_current_var = 4 }
+		}
+		add_to_variable = { SIA_appoint_current_var = -1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 3 }
+				check_variable = { SIA_utn_person_2 = 3 }
+				check_variable = { SIA_utn_person_3 = 3 }
+			}
+			check_variable = { SIA_appoint_current_var = 3 }
+		}
+		add_to_variable = { SIA_appoint_current_var = -1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 2 }
+				check_variable = { SIA_utn_person_2 = 2 }
+				check_variable = { SIA_utn_person_3 = 2 }
+			}
+			check_variable = { SIA_appoint_current_var = 2 }
+		}
+		add_to_variable = { SIA_appoint_current_var = -1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 1 }
+				check_variable = { SIA_utn_person_2 = 1 }
+				check_variable = { SIA_utn_person_3 = 1 }
+			}
+			check_variable = { SIA_appoint_current_var = 1 }
+		}
+		add_to_variable = { SIA_appoint_current_var = -1 }
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 0 }
+				check_variable = { SIA_utn_person_2 = 0 }
+				check_variable = { SIA_utn_person_3 = 0 }
+			}
+			check_variable = { SIA_appoint_current_var = 0 }
+		}
+		add_to_variable = { SIA_appoint_current_var = -1 }
+	}
+	
+	
+	
+	
+	if = {
+		limit = { #Upper limit - go back to 0 if reached
+			check_variable = { SIA_appoint_current_var < 0 }
+		}
+		set_variable = { SIA_appoint_current_var = 5 }
+	}
+}
+SIA_UTN_party_men_implement_effects = {
+	remove_ideas = {
+		SIA_party_men_pirapan
+	    SIA_party_men_suchart
+	    SIA_party_men_akanat
+	    SIA_party_men_trinuch
+	    SIA_party_men_prawit
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 0 }
+				check_variable = { SIA_utn_person_2 = 0 }
+				check_variable = { SIA_utn_person_3 = 0 }
+			}
+		}
+		add_ideas = SIA_party_men_pirapan
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 1 }
+				check_variable = { SIA_utn_person_2 = 1 }
+				check_variable = { SIA_utn_person_3 = 1 }
+			}
+		}
+		add_ideas = SIA_party_men_suchart
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 2 }
+				check_variable = { SIA_utn_person_2 = 2 }
+				check_variable = { SIA_utn_person_3 = 2 }
+			}
+		}
+		add_ideas = SIA_party_men_akanat
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 3 }
+				check_variable = { SIA_utn_person_2 = 3 }
+				check_variable = { SIA_utn_person_3 = 3 }
+			}
+		}
+		add_ideas = SIA_party_men_trinuch
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { SIA_utn_person_1 = 4 }
+				check_variable = { SIA_utn_person_2 = 4 }
+				check_variable = { SIA_utn_person_3 = 4 }
+			}
+		}
+		add_ideas = SIA_party_men_prawit
 	}
 }

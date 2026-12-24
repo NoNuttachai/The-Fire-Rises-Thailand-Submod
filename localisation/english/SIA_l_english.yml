@@ -807,7 +807,7 @@
  SIA_strong_parliamentary_opposition: "Strong Parliamentary Opposition"
  SIA_lack_of_the_political_legitimacy_desc: "[SIA_lack_of_pol_leg_dynamic_desc]"
  SIA_lack_of_the_political_legitimacy_desc_text: "\n\n\n\n\n£GFX_SIA_prayut_coa_cat\n\n\n\n\n\nThe political legitimacy of Prayut Chan-o-cha has been repeatedly questioned by the opposition and those opposed to his regime due to the unelected Senate, which plays a decisive role in selecting the Prime Minister and influencing governance, creating perceptions that it benefits certain political groups rather than the public interest. The Election Commission also faced criticism over alleged bias, lack of transparency, and electoral manipulation favoring particular parties.\n\nThe slim majority in the House of Representatives further weakens the government's stability, forcing it to engage in behind-the-scenes bargaining with smaller parties or independents to maintain its majority, while public confidence in the legitimacy of the political system continues to deteriorate.\n\nThis dependency on undemocratic mechanisms, along with the influence of appointed institutions, reinforces to many of those who oppose Prayut Chan-o-cha: the view that political power in Thailand is disconnected from genuine democracy."
- SIA_strong_parliamentary_opposition_desc: "\n\n\n\n\n£GFX_SIA_banner_ptp_and_mfp_cooperation\n\n\n\n\n\nThe political legitimacy of Prayut Chan-o-cha has been repeatedly questioned by the opposition and those opposed to his regime due to the unelected Senate, which plays a decisive role in selecting the Prime Minister and influencing governance, creating perceptions that it benefits certain political groups rather than the public interest. The Election Commission also faced criticism over alleged bias, lack of transparency, and electoral manipulation favoring particular parties.\n\nOur slim majority warrants us to make only the slightest mistakes. The party of £GFX_phua_thai §RThaksin§! and the £GFX_orange_party_2 §Oleftists§! have always been a §Rthorn in our side§!, and now with the recent protests ongoing, has elevated themselves into criticizing everything we do!"
+ SIA_strong_parliamentary_opposition_desc: "\n\n\n\n\n£GFX_SIA_banner_ptp_and_mfp_cooperation\n\n\n\n\n\nOur slim majority in the House of Representatives makes the government's stability fragile. Prayut Chan-o-cha's administration is under pressure from an opposition that seems more interested in political theater than in offering workable solutions, and from leftist street protests that are poised to destroy national unity, even targeting our revered monarchy. All of this is happening at a difficult moment, when our government must deal with the pandemic and the oil crisis affecting our country"
  SIA_an_army_with_a_country_1: "An Army with a Country"
  SIA_an_army_with_a_country_1_desc: "\n\n\n\n\n£GFX_SIA_army_with_nation_cat\n\n\n\n\n\nDubbed the "fence of the nation," the Royal Thai Armed Forces have exerted immense influence over Thailand's political landscape since the abolition of the absolute monarchy in 1932.\n\nHaving staged over a dozen successful coups, regularly drafted new constitutions, and produced numerous military leaders, such as Phraya Phahon, Plaek Phibunsongkhram, Thanom Kittikachorn, Suchinda Kraprayoon, and, more recently, Prayut Chan-o-cha, who have assumed the prime ministership, the military has entrenched itself at the core of governance and state power. By portraying itself as the guardian of national sovereignty and traditional institutions, the armed forces have maintained a central role in Thai politics and government.\n\nToday, the Royal Thai Armed Forces remain among the most powerful forces in Southeast Asia, cementing Thailand's status as a key regional power."
  SIA_constitution_60: "The Constitution of Thailand (2017)"
@@ -1400,14 +1400,27 @@
  thai_events.106.b: "This is a matter of urgency! Split up work to do both"
  thai_events_106_tt_b: "§gThe ministers will §Gautomatically§! finish §C2 focuses§! at a time every §Y70 days§!, we are able to change our policies in the §YTwin Crisis§! decision category§!"
  
- thai_events.107.t: "China Issues A Warning Over Taiwan Involvement"
- thai_events.107.d: "Something"
- thai_events.107.a: "I'm so sorry"
- thai_events.107.b: "Tell Winnie the Pooh they can't boss us around"
+ thai_events.107.t: "China Issues A Warning Over Thai Volunteers"
+ thai_events.107.d: "Though the government has remained neutral on the matter of the People's Republic of China's invasion of Taiwan (Republic of China) and its allies, thousands of Thai volunteers from both the armed forces at home and Thailand citizens in Taiwan have reportedly enlisted in Taiwan's newly established "General Tuan Shi-wen Brigade" to support the island's defense. The volunteers, consisting of former military personnel and civilian recruits, have expressed solidarity with Taiwan and pledged to defend its sovereignty against aggression.\n\nThe government has faced mounting diplomatic pressure by the People's Republic of China over this issue but the government that the volunteers are acting independently and isn't an official military deployment"
+ thai_events.107.a: "Tell them to step down, we do not want to provoke the dragon"
+ thai_events.107.b: "We have no involvement over this"
+ 
+ thai_events.108.t: "The UN Requests Aid In Florida"
+ thai_events.108.d: "The collapse of the United States has lead to intense chaos all over the globe, and especially in North America. With control breaking down, the United Nations have intervened in Miami to establish a peacekeeping force and has established a foothold in Florida. But with local gangs and factions still active, they have requested the international world to send aid in order to achieve the peackeeping mission in Florida."
+ thai_events.108.a: "We shall answer the call to duty"
+ thai_events_108_tt: "§L§YUpdate§! Conflict to Global Affairs: §Y2nd American Civil War§! will now have §CUN - Florida Peacekeeping§! as a switchable button§!"
+ 
+ thai_events.109.t: "The United States of America Has Collapsed"
+ thai_events.109.d: "Something"
+ thai_events.109.a: "Let's keep tab on Uncle Sam for now..."
  
  thai_events.110.t: "Lisa releases “LALISA”"
  thai_events.110.d: "Lalisa "Lisa" Manobal the Thai K-pop star signed with the South Korean talent agency "YG entertainment" best known for her work in the girl group Blackpink has released her debut single album titled Lalisa.\n\nThe music video garnered 73.6 million views on YouTube within its first 24 hours, setting a record for the most views in a single day by a female music artist, and reached number two on the Billboard Global 200 chart. It also features Thai cultural elements reflecting Lisa's heritage, with Lisa wearing a golden Thai chada (traditional headpiece or crown) and traditional Thai attire while performing on a replica of Phanom Rung Stone Castle.\n\nAs one of Thailand's most successful music artists on the global stage, Lisa's song and music video quickly captured national attention.\nPrime Minister [SIAGetCurrentPMName] also issued a statement commending Lisa for her global success and for incorporating Thai heritage into her work. He praised her for introducing Thai culture to an international audience and strengthening Thailand's soft power."
  thai_events.110.a: "Lalisa, love me, hey!"
+ 
+ thai_events.111.t: "Call from the big Yahu"
+ thai_events.111.d: "send men pls"
+ thai_events.111.a: "Tel Aviv Impressed"
  
  thai_events.165.t: "Sek Loso Sentenced to Prison Time"
  thai_events.165.d: "Following lower court rulings in 2018 and 2020, the Supreme Court sentenced famous rock star Sek Loso to two years, 12 months, and 20 days in prison without suspension, concluding a nearly eight-year legal battle. Sek is convicted of illegal firearm possession, obstructing and threatening officials on duty, and drug abuse. The Supreme Court slightly reduced his sentence while rejecting his final appeal and claims of diminished responsibility.\n\nThe sentence stemmed from a December 2017 incident in which Sek fired a gun into the air multiple times at a temple following a concert celebrating the 250th anniversary of King Taksin the Great in Nakhon Si Thammarat, prompting police to issue an arrest warrant. When officers arrived at his Bangkok residence, Sek barricaded himself inside and went live on Facebook, brandishing a loaded gun and threatening to shoot if they broke down the door. Between broadcasts, he bizarrely posted a message pleading with Prime Minister Prayut Chan-o-cha to send soldiers to protect him from what he described as "harassing police". His actions prompted the deployment of a police commando unit to subdue him. He subsequently tested positive for meth in his system."
@@ -2391,7 +2404,7 @@
  SIA_no_conflicts_selected_desc: "\n\n\n\n\n£GFX_SIA_ministry_of_foreign_affairs_banner\n\n\n\n\n\n\n\nThailand is not known to be active in meddling with global conflicts, but when called, we shouldn't ignore an opportunity to save a government in need."
  no_conflict_icon_tt: "§LThe world is quiet, or perhaps we have §Rfeigned ignorance§!. For now, our soldiers will be stationed at their barracks knowing they will not be sent to fight in foreign land.§!"
  
- SIA_saudi_civil_war: "Saudi Civil War"
+ SIA_saudi_civil_war: "§GSaudi Civil War§!"
  SIA_saudi_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_1\n\n\n\n\n\n\n\nOur government has decided to become involved in the Saudi Arabian Civil War, following the major powers of the world, a move that would mark one of Thailand's most significant overseas military commitments in decades.\n\n§YWe are supporting§!: [GetSiaSaudiFaction]"
  SIA_saudi_civil_war_support_sau: "§G[SAU.GetNameDef]§! @SAU"
  SIA_saudi_civil_war_support_roc: "§G[ROC.GetNameDef]§! @ROC"
@@ -2406,14 +2419,14 @@
  SIA_saudi_civil_war_intensify_volunteers: "§YARABIA§!: Intensify Volunteers"
  SIA_saudi_civil_war_oil_tt: "§GIn exchange for aid, we will be provided oil§!"
  
- SIA_arab_israeli_war: "Arab-Israeli War"
+ SIA_arab_israeli_war: "§GArab§!§W-§!§CIsraeli§! §RWar§!"
  SIA_arab_israeli_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_2\n\n\n\n\n\n\n\nBig Yahu is in trouble now!"
  
  
- SIA_2nd_american_civil_war: "2nd American Civil War"
+ SIA_2nd_american_civil_war: "§B2nd§! §WAmerican Civil§! §RWar§!"
  SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3_1\n\n\n\n\n\n\n\ncrap, no more macdonalds"
  
- SIA_2nd_american_civil_war_un_florida: "UN - Florida Peacekeeping"
+ SIA_2nd_american_civil_war_un_florida: "§CUN - Florida Peacekeeping§!"
  SIA_2nd_american_civil_war_florida_un_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3\n\n\n\n\n\n\n\nWe are gonna drain the swamp"
  SIA_2nd_american_civil_war_switch_tt: "Click to switch the theatre of the 2ACW"
  
@@ -2517,18 +2530,9 @@
  SIA_modernize_rotc_program: "Modernize ROTC Program"
  SIA_public_perception_decisions: "                         §YPUBLIC PERCEPTION DECISIONS§!             "
  
- SIA_utn_party_mech: "£GFX_united_thai_nation UTN Party Machine"
- SIA_utn_party_mech_desc: "\n\n\n\n\n[SIA_UTN_PARTY_MECH_BANNER][SIA_UTN_PARTY_MECH_BANNER2027]\n\n" #------------------------------------------\n§YFaction Influences§!\n\n§gHardliners§!\n§YInfluence§! Effect\n\n§BConservatives§!\n§YInfluence§! Effect\n   Stability: 0120414993\n  £GFX_palang_pracharath §BPPRP§!:\n   Pol power gain: 140141\n\n§OLoyalists§!\n§YInfluence§! Effect
- SIA_utn_banner_prayut: "\n\n\n\n\n\n\n\n\nWith its victory in the §Y2023 Elections§!, the £GFX_united_thai_nation §PUTN§! has ascended into becoming the leader in deciding the future of Thailand. §YRiding on the coattails of General Prayut Chan-O-Cha's popularity§!, the party aims to establish itself as a §Gformidable§! party in the political space of thailand.\n\nFor it to be achieved however, Prayut needs to prove that change will come if they just give him some time. His legacy will be cemented if his plans are successful, with Pirapan benefitting and the party remaining united even after his time.\n\nFor now, the party remains §Gunited§! in following §BPrayut's§! lead and will unconditionally support any of his §Yagenda§!."
- SIA_utn_banner_prayutvssuchart: "£GFX_SIA_utn_party_mech_pirapanvssuchart\n\n\n\n\n\n\n\nWith Prayut's term over, the worse has come for the £GFX_united_thai_nation §PUTN§! as the party remains divided on who to support for the future.\n\nOn the left side is §YPirapan Salirathavibhaga§!, the natural successor of Prayut with experience as Deputy PM to his belt. With his Technocratic vision, he aims to continue and expand the renewable program initiated by Prayut.\n\nOn the other side is §YSuchart Chomklin§!, the strongman of Chonburi and a dealmaker who has solidified his control over the eastern provinces of Thailand. He is known to be good at handling internal party affairs and able to whip the party into shape.\n\nWith a §Gvictory§! over @CAM §PCambodia§! to his name, will §YPirapan§! stop his §Ochallenger§! or will his party §Rthrow him down under§! for the next general elections?\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
- SIA_utn_banner_pirapan: "£GFX_SIA_utn_party_mech_pirapan\n\n\n\n\n\n\n\nFresh from §YGeneral Prayut's§! stepping down as §YPrime Minister§! in 2025, the £GFX_united_thai_nation §PUTN§! has followed the will of §YPrayut§! and has chosen §BPirapan Salirathavibhaga§! as the next Prime Minister.\n\nNow, §BPirapan§! must §Gearn the trust§! and §Gsupport§! from within the party if he ever wants to win the §Ynext elections§!"
- SIA_utn_banner_suchart: "£GFX_SIA_utn_party_mech_suchart\n\n\n\n\n\n\n\nIt wasn't §RPirapan§! who came out on top but instead it was §BSuchart Chomklin§!. After dealing with internal opposition, Suchart now leads the £GFX_united_thai_nation §PUTN§! as the §Y2027 Elections§! draws near."
- SIA_utn_banner_suchart_stalemate: "£GFX_SIA_utn_party_mech_suchart2\n\n\n\n\n\n\n\nIn times of crisis, there is always a §Gsaviour§!\n\n§BSuchart Chomklin§! is that saviour after §BPirapan's§! fall from grace after his §Rhumiliating performance in Cambodia§!\n\n§BSuchart§! will now lead the way and guide the £GFX_united_thai_nation §PUTN§! forward and will not repeat the same mistakes as his predecessor"
- SIA_utn_banner_trinuch_compromise: "£GFX_SIA_utn_party_mech_trinuchcompromise\n\n\n\n\n\n\n\n§YTrinuch Thienthong§!? From the £GFX_palang_pracharath §BPPRP§!?\n\nWith a §Rdeadlock§! in the convention and §YSuchart Chomklin§! threatening a walkout, Pirapan had no other choice but to §Ocompromise§! and handed the keys to the PPRP.\n\nWith an uneasy peace settling in the UTN, she will have to lead the party to victory for the §Y2027 General Elections§!"
+ SIA_utn_not_the_same_as_before: "£GFX_united_thai_nation Not The Same As Before"
+ SIA_utn_not_the_same_as_before_desc: "\n\n\n\n\n£GFX_SIA_party_mech_2027\n\n\n\n\n\n\n\nThe £GFX_united_thai_nation §YUnited Thai Nation Party§! is the blah blah blah.\n\nThe Party needs to work together so they can show that they are indeed\n\n§RNot§! The §PSame§! As §RBefore§!.\n" 
  
- #2027
- SIA_utn_banner_2027: "£GFX_SIA_party_mech_2027\n\n\n\n\n\n\n\nThe United Thai Nation Party is the blah blah blah.\n\nDespite the departure of their renowned figure, Prayut Chan-o-cha, they have managed to blah blah.\n\nThe Party consists of several factions inside it and the party must remain in consensus or risk infighting among themselves.\n\n\n\n\n\n\n\n\n"
- SIA_utn_cohesion_text: "£GFX_united_thai_nation §PUTN§! §YParty Cohesion§!: [?SIA_utn_cohesion_var|2]"
  
  SIA_honor_the_generals_legacy: "Honor The General's Legacy"
  SIA_suchart_gathers_influence: "Suchart Gathers Influence"
@@ -2548,15 +2552,62 @@
  SIA_attract_foreign_workers: "Attract Foreign Workers"
  SIA_bhumjaithai_agenda: "£GFX_bhumjaithai §1BJT§!: Expand Welfare Programs"
  SIA_pprp_agenda: "£GFX_palang_pracharath §BPPRP§!: Strengthen Conservative Traditions"
- SIA_prayut_title: "Leader"
- SIA_pirapan_title: "Co-Leader"
+ SIA_leader_title: "Leader"
+ SIA_pirapan_title: "Pirapan"
  SIA_prayut_legacy_bottom_text: "£GFX_united_thai_nation §LPrayut's Legacy§!:\n§Y[?SIA_prayut_legacy_var]%§!"
  SIA_change_prayut_legacy_tt: "£GFX_united_thai_nation §LPrayut's Legacy§! will change by [?change_temp|-+2]"
- SIA_UTN_logo_outline_tt: "§LPrayut's Legacy§! is viewed with [SIA_utn_prayut_legacy_viewed]"
+ SIA_UTN_logo_outline_tt: "[SIA_UTN_LOGO_TT]"
+ SIA_UTN_logo_outline_cohesion_tt: ""
+ SIA_UTN_logo_outline_prayut_legacy_tt: "§LPrayut's Legacy§! is viewed with [SIA_utn_prayut_legacy_viewed]"
  SIA_prayut_legacy_view_1: "§RScrutiny§!"
  SIA_prayut_legacy_view_2: "§OApathy§!"
  SIA_prayut_legacy_view_3: "§GAdmiration§!"
  SIA_prayut_legacy_view_4: "§CReverence§!"
+ SIA_utn_cohesion_text: "£GFX_united_thai_nation §PUTN§! §YParty Cohesion§!: [?SIA_utn_cohesion_var|2]"
+ SIA_decision_text: "[SIA_UTN_fake_dec_text]"
+ SIA_decision_text_regular: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!"
+ SIA_decision_text_cooldown: "§RON COOLDOWN§!"
+ SIA_button_implement_tt: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!\n\n§YEffects when selected:§!\n§gEffects of appointing §C[SIA_UTN_appoint_dynamic]§! to §YSlot [?SIA_UTN_men_selected]§!:\n[SIA_UTN_appoint_effect_tt]\n\nThere will be a cooldown of §R60 days§! before we can appoint another person§!"
+ SIA_party_men_appoint_0: "Pirapan Salirathavibhaga"
+ SIA_party_men_appoint_1: "Suchart Chomklin"
+ SIA_party_men_appoint_2: "Akanat Promphan"
+ SIA_party_men_appoint_3: "Trinuch Thienthong"
+ SIA_party_men_appoint_4: "Prawit Wongsuwan"
+ SIA_party_men_appoint_5: "Donald John Trump"
+ SIA_slot_1_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_1_title]"
+ SIA_slot_2_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_2_title]"
+ SIA_slot_3_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_3_title]"
+ SIA_party_man_name_-1: "Vacant"
+ SIA_party_man_name_0: "Pirapan"
+ SIA_party_man_name_1: "Suchart"
+ SIA_party_man_name_2: "Akanat"
+ SIA_party_man_name_3: "Trinuch"
+ SIA_party_man_name_4: "Prawit"
+ SIA_party_man_name_5: "Trump"
+ SIA_utn_fake_dec_timer_days_text: "§Y[?SIA_utn_partys_men_cooldown] days§!"
+ SIA_UTN_partys_men_slot_1_frame_tt: "§YSlot 1§!:\n[SIA_UTN_frame_1_tt]"
+ SIA_UTN_partys_men_slot_2_frame_tt: "§YSlot 2§!:\n[SIA_UTN_frame_2_tt]"
+ SIA_UTN_partys_men_slot_3_frame_tt: "§YSlot 3§!:\n[SIA_UTN_frame_3_tt]"
+ SIA_partys_men_text: "§3All The Party's Men§!"
+ 
+ SIA_party_man_tt_-1: "Vacant"
+ SIA_party_man_tt_0: "§CPirapan Salirathavibhaga§! - Renewable Energy Advocate\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.03§!\n§Y$energy_farm$§! Construction Speed§!: §G7.50%§!\nMonthly §YParty Cohesion§!: §G0.30%§!"
+ SIA_party_man_tt_1: "§CSuchart Chomklin§! - Chonburi Kingpin\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.06§!\n$MODIFIER_STABILITY_FACTOR$: §G5%§!\nMonthly §LPrayut's Legacy§!: §G0.06%§!\n§YTemporary Fuel Growth§! will change by §G0.12§! in §LEast§!§!"
+ SIA_party_man_tt_2: "§CAkanat Promphan§! - Party Organizer\n\n§YEffects:§!\n§gMonthly §YParty Cohesion§!: §G0.13§!\nMonthly Acceptance of §LNew Normal§!: §G0.14§!\n£boost_popularity_texticon Daily Authoritarian Democratic Support: §G0.03§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: §G5%§!§!"
+ SIA_party_man_tt_3: "§CTrinuch Thienthong§! - Labor Supervisor\n\n§YEffects:§!\n§g$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.07§!\n$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY$: §G3.50%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G4.50%§!\n§YTemporary Fuel Growth§! will change by §G0.14§! in all §YAreas§!§!"
+ SIA_party_man_tt_4: "§CPrawit Wongsuwan§! - Old Guard\n\n§YEffects:§!§g\nMonthly §YParty Cohesion§!: §G0.28§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G0.04§!\nMonthly §PConservative Fervor§!: §G0.45§!\n$battalion_upkeep_factor$: §R+7.5%§!§!"
+ 
+ SIA_party_man_button_tt_0: "§CPirapan Salirathavibhaga§! - Renewable Energy Advocate\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.03§!\n§Y$energy_farm$§! Construction Speed§!: §G7.50%§!\nMonthly §YParty Cohesion§!: §G0.30%§!"
+ SIA_party_man_button_tt_1: "§CSuchart Chomklin§! - Chonburi Kingpin\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.06§!\n$MODIFIER_STABILITY_FACTOR$: §G5%§!\nMonthly §LPrayut's Legacy§!: §G0.06%§!\n§YTemporary Fuel Growth§! will change by §G0.12§! in §LEast§!§!"
+ SIA_party_man_button_tt_2: "§CAkanat Promphan§! - Party Organizer\n\n§YEffects:§!\n§gMonthly §YParty Cohesion§!: §G0.13§!\nMonthly Acceptance of §LNew Normal§!: §G0.14§!\n£boost_popularity_texticon Daily Authoritarian Democratic Support: §G0.03§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: §G5%§!§!"
+ SIA_party_man_button_tt_3: "§CTrinuch Thienthong§! - Labor Supervisor\n\n§YEffects:§!\n§g$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.07§!\n$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY$: §G3.50%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G4.50%§!\n§YTemporary Fuel Growth§! will change by §G0.14§! in all §YAreas§!§!"
+ SIA_party_man_button_tt_4: "§CPrawit Wongsuwan§! - Old Guard\n\n§YEffects:§!§g\nMonthly §YParty Cohesion§!: §G0.28§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G0.04§!\nMonthly §PConservative Fervor§!: §G0.45§!\n$battalion_upkeep_factor$: §R+7.5%§!§!"
+ 
+ 
+ 
+ 
+ 
+ 
  
  SIA_tug_of_war_top_text: "§gTug Of War§!"
  SIA_tug_of_war_pirapan_text: "§YPirapan Salirathavibhaga§!"

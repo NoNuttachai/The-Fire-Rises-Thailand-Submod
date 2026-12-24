@@ -1,4 +1,4 @@
-SIA_utn_party_mech = {
+SIA_utn_not_the_same_as_before = {
 	SIA_tug_of_war_start = {
 		visible = {
 			is_debug = yes
@@ -30,77 +30,22 @@ SIA_utn_party_mech = {
 			SIA_utn_tug_of_war_change_influence = yes
 		}
 	}
-	SIA_load_prayut = {
+	SIA_set_stuff_up = {
 		visible = {
 			is_debug = yes
 		}
 		complete_effect = {
-			hidden_effect = {
-				add_ideas = SIA_prayut_chan_o_cha_utn_hog
-			}
+			set_variable = { SIA_new_normal_var = 32 }
+			set_variable = { SIA_conservative_fervor_var = 42 }
+			set_variable = { SIA_utn_cohesion_var = 84 }
+			set_variable = { SIA_prayut_legacy_var = 42 }
+			set_variable = { SIA_utn_person_1 = -1 }
+			set_variable = { SIA_utn_person_2 = -1 }
+			set_variable = { SIA_utn_person_3 = -1 }
+			SIA_UTN_party_men_implement_effects = yes
 		}
 	}
-	SIA_load_party_fighting = {
-		visible = {
-			is_debug = yes
-		}
-		complete_effect = {
-			hidden_effect = {
-				add_ideas = SIA_pirapan_salirathavibhaga_hog
-				set_country_flag = SIA_utn_party_mech_dispute
-				SIA_utn_start_tug_of_war = yes
-			}
-		}
-	}
-	SIA_load_pirapan = {
-		visible = {
-			is_debug = yes
-		}
-		complete_effect = {
-			hidden_effect = {
-				add_ideas = SIA_pirapan_salirathavibhaga_hog
-				clr_country_flag = SIA_utn_party_mech_dispute
-				clr_country_flag = SIA_utn_won_2027
-			}
-		}
-	}
-	SIA_load_pirapan_victory = {
-		visible = {
-			is_debug = yes
-		}
-		complete_effect = {
-			hidden_effect = {
-				add_ideas = SIA_pirapan_salirathavibhaga_hog
-				clr_country_flag = SIA_utn_party_mech_dispute
-				set_country_flag = SIA_utn_won_2027
-			}
-		}
-	}
-	SIA_load_suchart = {
-		visible = {
-			is_debug = yes
-		}
-		complete_effect = {
-			hidden_effect = {
-				add_ideas = SIA_suchart_chomklin_hog
-				clr_country_flag = SIA_utn_party_mech_dispute
-				clr_country_flag = SIA_utn_won_2027
-				clr_country_flag = SIA_cambodia_war_stalemate
-			}
-		}
-	}
-	SIA_load_suchart_stalemate = {
-		visible = {
-			is_debug = yes
-		}
-		complete_effect = {
-			hidden_effect = {
-				add_ideas = SIA_suchart_chomklin_hog
-				set_country_flag = SIA_cambodia_war_stalemate
-			}
-		}
-	}
-	SIA_load_2026_2027 = {
+	SIA_load_utn_2 = {
 		visible = {
 			is_debug = yes
 		}

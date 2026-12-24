@@ -1,6 +1,6 @@
 SIA_debug_prayut_terminal = {
 	icon = GFX_decision_cat_SIA_parliament
-	priority = 15
+	priority = 50
 	picture = GFX_decision_cat_SIA_prayut_terminal_picture
 	allowed = {
 		original_tag = SIA
@@ -140,17 +140,17 @@ SIA_global_affairs_cat = {
 	scripted_gui = SIA_global_affairs_gui
 	visible_when_empty = yes
 }
-SIA_utn_party_mech = {
+SIA_utn_not_the_same_as_before = {
 	icon = GFX_decision_cat_SIA_parliament
 	priority = 15
 	allowed = {
 		original_tag = SIA
 	}
 	visible = {
-		has_country_flag = SIA_utn_party_mech_on
+		#has_country_flag = SIA_utn_party_mech_on
 	}
 	visible_when_empty = yes
-	scripted_gui = SIA_utn_party_mech_scripted_gui
+	scripted_gui = SIA_utn_not_the_same_as_before_scripted_gui
 }
 SIA_forpol_category = {
 	icon = GFX_decision_cat_SIA_parliament
