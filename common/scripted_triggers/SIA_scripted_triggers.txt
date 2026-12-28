@@ -95,3 +95,11 @@ SIA_cambodia_tensions_lock = {
 		tooltip = SIA_cambodia_tensions_lock
 	}
 }
+
+SIA_BJT_house_tab = {
+	check_variable = { SIA_fadetoblue_tab = 1 }
+}
+
+SIA_BJT_senate_tab = {
+	check_variable = { SIA_fadetoblue_tab = 2 }
+}
