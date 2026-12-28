@@ -208,7 +208,7 @@
  CAM_council_republic_DEF: "People’s Council Republic of Kampuchea"
  CAM_council_republic_ADJ: "Kampuchean"
  
- CAM_clf: "Labor Front"
+ CAM_clf: "Khmer Labor Front"
  CAM_clf_DEF: "Cambodian Labor Front"
  CAM_clf_ADJ: "Cambodian"
  
@@ -223,6 +223,10 @@
  CAM_pdrk2: "Democratic Kampuchea"
  CAM_pdrk2_DEF: "People’s Democratic Republic of Kampuchea"
  CAM_pdrk2_ADJ: "Kampuchean"
+ 
+ SIA_CAM_Anarchy: ""
+ SIA_CAM_Anarchy_DEF: ""
+ SIA_CAM_Anarchy_ADJ: ""
  
  #Party
  CAM_CLP: "Cambodian Labor Party"

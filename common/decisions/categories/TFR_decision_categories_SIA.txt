@@ -205,3 +205,17 @@ SIA_government_coalition_formation = {
 	}
 	visible_when_empty = yes
 }
+
+SIA_bjt_fadetoblue = {
+	icon = GFX_decision_cat_SIA_parliament
+
+	priority = 7
+	allowed = {
+		original_tag = SIA
+	}
+	visible = {
+		has_country_flag = BJT_fadetoblue_enabled
+	}
+	scripted_gui = SIA_fadetoblue_gui
+	visible_when_empty = yes
+}

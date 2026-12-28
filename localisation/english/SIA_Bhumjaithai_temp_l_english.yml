@@ -145,6 +145,10 @@
  SIA_BJT_forge_our_own_path: "Forging Our Own Road"
  SIA_BJT_forge_our_own_path_desc: "Leave PDTO"
  
+ #Scripted gui
+ Newin_name: "Newin Chidchob"
+ Anutin_name: "Anutin Charnvirakul"
+ 
  #inlay window
  BJT_role: "Fade to Blue"
  BJT_focus_apply: "Apply"
@@ -190,3 +194,7 @@
  #stability_factor: "5%"
  #conservative_drift: "0.01"
  #authoritarian_democrat_drift: "0.01"
+ 
+ #decision_ category
+ SIA_bjt_fadetoblue: "Fade to Blue"
+ SIA_bjt_fadetoblue_desc: "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"

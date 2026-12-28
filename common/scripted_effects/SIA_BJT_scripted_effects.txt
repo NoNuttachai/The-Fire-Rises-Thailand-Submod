@@ -19,6 +19,7 @@ set_up_fadetoblue = {
 			   set_variable = { SIA_fadetoblue_business_value_factor_var = 0.05 }
 			   set_variable = { SIA_fadetoblue_stability_factor_var = 5 }
 			   set_variable = { SIA_fadetoblue_conservative_drift_var = 0.01 }
+			   set_variable = { SIA_fadetoblue_tab = 1 }
 			   
 			   #test
 			   set_variable = { BJT_resistance_meter = 1 }

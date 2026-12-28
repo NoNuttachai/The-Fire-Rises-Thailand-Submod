@@ -3,11 +3,45 @@ guiTypes = {
 		name = "SIA_Fade_to_Blue_mechanics_container"
 		clipping = no
 		
-		#iconType = {
-			#name = "Newin_Advisor"
-			#position = { x = 6 y = -422 }
-			#spriteType = "GFX_SIA_BJT_Newin_texticon"
-		#}
+		iconType = {
+			name = "Newin_Advisor"
+			position = { x = 375 y = -410 }
+			spriteType = "GFX_SIA_BJT_Newin_texticon"
+			scale = 0.7
+		}
+        instantTextboxType = {
+			name = "newin_title_gui"
+			position = { x = 355 y = -250 }
+			maxWidth = 167
+			maxHeight = 43
+			format = center
+			font = "VCR02_12"
+			text = "Newin_name"
+		}
+		iconType = {
+			name = "Anutin_Advisor"
+			position = { x = 15 y = -410 }
+			scale = 0.7
+		}
+        instantTextboxType = {
+			name = "anutin_title_gui"
+			position = { x = -5 y = -250 }
+			maxWidth = 167
+			maxHeight = 43
+			format = center
+			font = "VCR02_10"
+			text = "Anutin_name"
+		}
+		iconType = {
+			name = "monkolit_circle"
+			position = { x = 15 y = -410 }
+			spriteType = "GFX_SIA_BJT_blue_Mongkol"
+		}
+		iconType = {
+			name = "nantana_circle"
+			position = { x = 375 y = -410 }
+			spriteType = "GFX_SIA_BJT_independent_nantana"
+		}
 	}
 	containerWindowType = {
 		name = "sia_role_ui_window"

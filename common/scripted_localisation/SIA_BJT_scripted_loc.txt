@@ -154,3 +154,23 @@
 			localization_key = "SIA_fadetoblue_resistance_withoutpt"
 		}
 	}
+	defined_text = {
+		name = Anutin_scriptedloc
+		text = { 
+			trigger = {
+				has_country_flag = BJT_silent_coup
+			}
+			localization_key = GFX_SIA_BJT_Anutin_Silentcoup
+		}
+		text = { 
+			trigger = {
+				has_country_flag = BJT_postvote_noconfidence
+			}
+			localization_key = GFX_SIA_BJT_Anutin_Postvote
+		}
+		text = { 
+			trigger = {
+			}
+			localization_key = GFX_SIA_BJT_Anutin_default
+		}
+	}

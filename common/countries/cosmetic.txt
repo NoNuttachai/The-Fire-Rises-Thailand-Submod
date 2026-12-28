@@ -7,8 +7,8 @@ CAM_republic = {
 }
 
 CAM_knlf = {
-	color = rgb { 0 0 153 }
-	color_ui = rgb { 0 0 153 }
+	color = rgb { 0 0 211 }
+	color_ui = rgb { 0 0 211 }
 }
 
 CAM_state_kampuchea = {
@@ -23,8 +23,8 @@ CAM_council_republic = {
 }
 
 CAM_clf = {
-	color = rgb { 147 0 0 }
-	color_ui = rgb { 147 0 0 }
+	color = rgb { 181 0 0 }
+	color_ui = rgb { 181 0 0 }
 }
 
 CAM_usk = {
@@ -50,6 +50,11 @@ CAM_occupied_default = {
 CAM_thai_occupation_government = {
 	color = rgb { 161 178 151 }
 	color_ui = rgb { 161 178 151 }
+}
+
+SIA_CAM_Anarchy = {
+	color = rgb { 10 10 10 }
+	color_ui = rgb { 10 10 10 }
 }
 
 

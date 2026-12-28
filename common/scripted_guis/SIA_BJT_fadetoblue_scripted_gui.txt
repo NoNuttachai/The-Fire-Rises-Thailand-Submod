@@ -1,0 +1,31 @@
+
+scripted_gui = {
+	SIA_fadetoblue_gui = {
+		context_type = decision_category
+		window_name = "SIA_Fade_to_Blue_mechanics_container"
+
+		ai_enabled = {
+			always = no
+		}
+
+		visible = {
+			original_tag = SIA
+		}
+		triggers = {
+		    Newin_Advisor_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
+		    Anutin_Advisor_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
+		    monkolit_circle_visible = { check_variable = { SIA_fadetoblue_tab = 2 } }
+		    nantana_circle_visible = { check_variable = { SIA_fadetoblue_tab = 2 } }
+			newin_title_gui_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
+			anutin_title_gui_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
+			
+		}
+		effects = {
+		}
+		properties = {
+			Anutin_Advisor = {
+				image = "[Anutin_scriptedloc]"
+			}
+		}
+	}
+}

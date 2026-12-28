@@ -1,10 +1,167 @@
 spriteTypes = {
-
+    #House
 	spriteType = {
 		name = "GFX_SIA_BJT_Newin_texticon"
-		texturefile = "gfx/interface/SIA/BJT/Newin_Chidchob_Advisor.png"
+		texturefile = "gfx/interface/SIA/BJT/House/Newin_Chidchob_Advisor.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_SIA_BJT_Anutin_default"
+		texturefile = "gfx/interface/SIA/BJT/House/Anutin_advisor_1.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_Anutin_Postvote"
+		texturefile = "gfx/interface/SIA/BJT/House/Anutin_advisor_2.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_Anutin_Silentcoup"
+		texturefile = "gfx/interface/SIA/BJT/House/Anutin_advisor_3.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_central_akanat"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/center_akanat.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_central_ekniti"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/center_ekniti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_central_sihasak"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/center_sihasak.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_central_sabida"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/central_sabida.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_south_suphon"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/south_suphon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_south_phiphat"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/south_phiphat.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_west_varawut"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/west_varawut.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_issan_siripong"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/northeast_siripong.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_east_suchart"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/east_suchart.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_north_santi"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/north_santi.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_akanat"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/akanat_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_ekniti"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/ekniti_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_sabida"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/sabida_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_santi"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/santi_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_sihasak"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/sihasak_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_siripong"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/Siripong_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_suchart"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/suchart_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_suphon_phiphat"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/suphonphiphat_ti.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_texticon_varawut"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/varawut_ti.png"
+		legacy_lazy_load = no
+	}
+	#silent coup 
+	spriteType = {
+		name = "GFX_SIA_BJT_silent_coup_text"
+		texturefile = "gfx/interface/SIA/BJT/House/Silent_coup.png"
+		legacy_lazy_load = no
+	}
+	#Senate
+	spriteType = {
+		name = "GFX_SIA_BJT_blue_Mongkol"
+		texturefile = "gfx/interface/SIA/BJT/Senate/Monkolit_circle.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_independent_nantana"
+		texturefile = "gfx/interface/SIA/BJT/Senate/Nantana_circle.png"
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_1"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_constitution_court.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_2"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_nhrc.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_3"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_nacc.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_4"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_sac.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_5"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_nec.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_6"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_ombudsman.png"
+		legacy_lazy_load = no
+	}
+	
+	#Inlay Focus
 	corneredTileSpriteType = {
 		name = "GFX_TFR_tiles_dialog"
 		size= { x=96 y=96 }
@@ -15,30 +172,32 @@ spriteTypes = {
 	}	
 	spriteType = {
 		name = "GFX_SIA_BJT_Newin_role_banner"
-		texturefile = "gfx/interface/SIA/BJT/Newin_role.png"
+		texturefile = "gfx/interface/SIA/BJT/Inlay_window/Newin_role.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_Anutin_role_banner"
-		texturefile = "gfx/interface/SIA/BJT/Anutin_role.png"
+		texturefile = "gfx/interface/SIA/BJT/Inlay_window/Anutin_role.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_left_arrow"
-		texturefile = "gfx/interface/SIA/BJT/arrow_left.png"
+		texturefile = "gfx/interface/SIA/BJT/Inlay_window/arrow_left.png"
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_right_arrow"
-		texturefile = "gfx/interface/SIA/BJT/arrow_right.png"
+		texturefile = "gfx/interface/SIA/BJT/Inlay_window/arrow_right.png"
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_newin_name"
-		texturefile = "gfx/interface/SIA/BJT/Newin_name.png"
+		texturefile = "gfx/interface/SIA/BJT/Inlay_window/Newin_name.png"
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_anutin_name"
-		texturefile = "gfx/interface/SIA/BJT/Anutin_name.png"
+		texturefile = "gfx/interface/SIA/BJT/Inlay_window/Anutin_name.png"
 	}
+	
+	#Dynamic Modifier
 	spriteType = {
 		name = "GFX_SIA_BJT_dynamod_banner"
 		texturefile = "gfx/texticons/banners/ideas/SIA_BJT_dynamod.png"
