@@ -4,6 +4,7 @@ SIA_utn_not_the_same_as_before = {
 			is_debug = yes
 		}
 		complete_effect = {
+			set_country_flag = SIA_utn_party_mech_dispute
 			set_variable = { SIA_suchart_influence_constant = 100 }
 			set_variable = { SIA_pirapan_influ = 50 }
 			set_variable = { SIA_suchart_influ = 50 }

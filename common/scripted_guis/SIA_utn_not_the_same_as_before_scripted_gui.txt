@@ -107,10 +107,19 @@ scripted_gui = {
 			
 			#Party Men
 			SIA_button_implement_visible = {
-				check_variable = { SIA_utn_partys_men_cooldown = 0 }
+				OR = {
+					check_variable = { SIA_utn_partys_men_cooldown = 0 }
+					check_variable = { SIA_utn_cohesion_var = 15 }
+				}
 			}
 			SIA_button_implement_disabled_visible = {
-				check_variable = { SIA_utn_partys_men_cooldown > 0 }
+				OR = {
+					check_variable = { SIA_utn_partys_men_cooldown > 0 }
+					NOT = {
+						check_variable = { SIA_utn_cohesion_var = 15 }
+						check_variable = { SIA_utn_cohesion_var > 15 }
+					}
+				}
 			}
 			SIA_utn_fake_dec_visible = {
 				check_variable = { SIA_utn_partys_men_cooldown = 0 }
@@ -164,7 +173,7 @@ scripted_gui = {
 			SIA_UTN_top_button_2_visible = {
 				has_country_flag = SIA_utn_party_mech_dispute
 			}
-			SIA_UTN_top_button_2_name_visible = {
+			SIA_UTN_top_button_2_logo_visible = {
 				has_country_flag = SIA_utn_party_mech_dispute
 			}
 			
@@ -230,6 +239,8 @@ scripted_gui = {
 					set_variable = { SIA_utn_person_3 = SIA_appoint_current_var }
 				}
 				set_variable = { SIA_utn_partys_men_cooldown = 60 }
+				set_temp_variable = { change_temp = -15 }
+				SIA_change_party_cohesion = yes
 				SIA_UTN_party_men_change_selection_increase = yes
 				SIA_UTN_party_men_implement_effects = yes
 			}

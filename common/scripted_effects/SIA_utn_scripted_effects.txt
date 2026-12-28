@@ -1,3 +1,184 @@
+
+SIA_UTN_party_men_implement_effects = {
+	SIA = {
+		#Delete Party Leader EFFECTS
+		if = {
+			limit = {
+				NOT = {
+					has_idea = SIA_prayut_chan_o_cha_advisor
+					has_idea = SIA_prayut_chan_o_cha_utn_hog
+				}
+				check_variable = { SIA_utn_leader_effect = 1 } #this checks if the effects were implemented so it doesnt reduce it to negatives
+			}
+			set_variable = { SIA_utn_leader_effect = 0 }
+			set_temp_variable = { change_temp = -2.5 }
+			SIA_change_party_cohesion_monthly = yes
+			
+			set_temp_variable = { change_temp = -0.35 }
+			SIA_change_prayut_legacy_monthly = yes
+		}
+		# PARTY LEADER EFFECTS
+		if = {
+			limit = {
+				OR = {
+					has_idea = SIA_prayut_chan_o_cha_advisor
+					has_idea = SIA_prayut_chan_o_cha_utn_hog
+				}
+				NOT = { check_variable = { SIA_utn_leader_effect = 1 } }
+			}
+			set_variable = { SIA_utn_leader_effect = 1 }
+			set_temp_variable = { change_temp = 2.5 }
+			SIA_change_party_cohesion_monthly = yes
+			
+			set_temp_variable = { change_temp = 0.35 }
+			SIA_change_prayut_legacy_monthly = yes
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		# REMOVE ALL EFFECTS
+		if = {
+			limit = {
+				has_idea = SIA_party_men_pirapan
+			}
+			set_temp_variable = { change_temp = -0.30 }
+			SIA_change_party_cohesion_monthly = yes
+		}
+		if = {
+			limit = {
+				has_idea = SIA_party_men_suchart
+			}
+			4 = {
+				set_temp_variable = { change_temp = -0.12 }
+				SIA_change_fuel_monthly_base_amount = yes
+			}
+			set_temp_variable = { change_temp = -0.06 }
+			SIA_change_prayut_legacy_monthly = yes
+		}
+		if = {
+			limit = {
+				has_idea = SIA_party_men_akanat
+			}
+			set_temp_variable = { change_temp = -0.13 }
+			SIA_change_party_cohesion_monthly = yes
+		}
+		if = {
+			limit = {
+				has_idea = SIA_party_men_trinuch
+			}
+			set_temp_variable = { change_temp = -0.14 }
+			for_each_loop = { 
+				array = SIA_map_var 
+				value = v 
+				
+				var:v = {
+					
+					SIA_change_fuel_monthly_base_amount = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_idea = SIA_party_men_prawit
+			}
+			
+		}
+		remove_ideas = {
+			SIA_party_men_pirapan
+			SIA_party_men_suchart
+			SIA_party_men_akanat
+			SIA_party_men_trinuch
+			SIA_party_men_prawit
+		}
+		
+		# ADD ALL EFFECTS
+		if = {
+			limit = {
+				OR = {
+					check_variable = { SIA_utn_person_1 = 0 }
+					check_variable = { SIA_utn_person_2 = 0 }
+					check_variable = { SIA_utn_person_3 = 0 }
+				}
+			}
+			add_ideas = SIA_party_men_pirapan
+			set_temp_variable = { change_temp = 0.30 }
+			SIA_change_party_cohesion_monthly = yes
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = { SIA_utn_person_1 = 1 }
+					check_variable = { SIA_utn_person_2 = 1 }
+					check_variable = { SIA_utn_person_3 = 1 }
+				}
+			}
+			add_ideas = SIA_party_men_suchart
+			4 = {
+				set_temp_variable = { change_temp = 0.12 }
+				SIA_change_fuel_monthly_base_amount = yes
+			}
+			set_temp_variable = { change_temp = 0.06 }
+			SIA_change_prayut_legacy_monthly = yes
+			
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = { SIA_utn_person_1 = 2 }
+					check_variable = { SIA_utn_person_2 = 2 }
+					check_variable = { SIA_utn_person_3 = 2 }
+				}
+			}
+			add_ideas = SIA_party_men_akanat
+			set_temp_variable = { change_temp = 0.13 }
+			SIA_change_party_cohesion_monthly = yes
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = { SIA_utn_person_1 = 3 }
+					check_variable = { SIA_utn_person_2 = 3 }
+					check_variable = { SIA_utn_person_3 = 3 }
+				}
+			}
+			add_ideas = SIA_party_men_trinuch
+			set_temp_variable = { change_temp = 0.14 }
+			for_each_loop = { 
+				array = SIA_map_var 
+				value = v 
+				
+				var:v = {
+					
+					SIA_change_fuel_monthly_base_amount = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					check_variable = { SIA_utn_person_1 = 4 }
+					check_variable = { SIA_utn_person_2 = 4 }
+					check_variable = { SIA_utn_person_3 = 4 }
+				}
+			}
+			add_ideas = SIA_party_men_prawit
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
 ## LEGACY MECHANIC
 SIA_change_prayut_legacy = {
 	add_to_variable = { SIA_prayut_legacy_var = change_temp }
@@ -5,6 +186,44 @@ SIA_change_prayut_legacy = {
 	custom_effect_tooltip = SIA_change_prayut_legacy_tt
 	clamp_variable = {
 		var = SIA_prayut_legacy_var
+		min = 0
+		max = 100
+	}
+}
+SIA_change_prayut_legacy_monthly = {
+	add_to_variable = { SIA_prayut_legacy_monthly_var = change_temp }
+	SIA_change_legacy_frame = yes
+	custom_effect_tooltip = SIA_change_prayut_legacy_monthly_tt
+	clamp_variable = {
+		var = SIA_prayut_legacy_monthly_var
+		min = -100
+		max = 100
+	}
+}
+SIA_change_party_cohesion_monthly = {
+	add_to_variable = { SIA_utn_cohesion_monthly_var = change_temp }
+	SIA_change_cohesion_frame = yes
+	custom_effect_tooltip = SIA_change_party_cohesion_monthly_tt
+	clamp_variable = {
+		var = SIA_utn_cohesion_monthly_var
+		min = -100
+		max = 100
+	}
+}
+SIA_prayut_legacy_monthly_tick = {
+	add_to_variable = { SIA_prayut_legacy_var = SIA_prayut_legacy_monthly_var }
+	SIA_change_legacy_frame = yes
+	clamp_variable = {
+		var = SIA_prayut_legacy_var
+		min = 0
+		max = 100
+	}
+}
+SIA_party_cohesion_monthly_tick = {
+	add_to_variable = { SIA_utn_cohesion_var = SIA_utn_cohesion_monthly_var }
+	SIA_change_cohesion_frame = yes
+	clamp_variable = {
+		var = SIA_utn_cohesion_var
 		min = 0
 		max = 100
 	}
@@ -444,64 +663,5 @@ SIA_UTN_party_men_change_selection_decrease = {
 			check_variable = { SIA_appoint_current_var < 0 }
 		}
 		set_variable = { SIA_appoint_current_var = 5 }
-	}
-}
-SIA_UTN_party_men_implement_effects = {
-	remove_ideas = {
-		SIA_party_men_pirapan
-	    SIA_party_men_suchart
-	    SIA_party_men_akanat
-	    SIA_party_men_trinuch
-	    SIA_party_men_prawit
-	}
-	if = {
-		limit = {
-			OR = {
-				check_variable = { SIA_utn_person_1 = 0 }
-				check_variable = { SIA_utn_person_2 = 0 }
-				check_variable = { SIA_utn_person_3 = 0 }
-			}
-		}
-		add_ideas = SIA_party_men_pirapan
-	}
-	if = {
-		limit = {
-			OR = {
-				check_variable = { SIA_utn_person_1 = 1 }
-				check_variable = { SIA_utn_person_2 = 1 }
-				check_variable = { SIA_utn_person_3 = 1 }
-			}
-		}
-		add_ideas = SIA_party_men_suchart
-	}
-	if = {
-		limit = {
-			OR = {
-				check_variable = { SIA_utn_person_1 = 2 }
-				check_variable = { SIA_utn_person_2 = 2 }
-				check_variable = { SIA_utn_person_3 = 2 }
-			}
-		}
-		add_ideas = SIA_party_men_akanat
-	}
-	if = {
-		limit = {
-			OR = {
-				check_variable = { SIA_utn_person_1 = 3 }
-				check_variable = { SIA_utn_person_2 = 3 }
-				check_variable = { SIA_utn_person_3 = 3 }
-			}
-		}
-		add_ideas = SIA_party_men_trinuch
-	}
-	if = {
-		limit = {
-			OR = {
-				check_variable = { SIA_utn_person_1 = 4 }
-				check_variable = { SIA_utn_person_2 = 4 }
-				check_variable = { SIA_utn_person_3 = 4 }
-			}
-		}
-		add_ideas = SIA_party_men_prawit
 	}
 }

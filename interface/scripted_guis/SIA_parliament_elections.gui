@@ -51,7 +51,7 @@ guiTypes = {
 		}
 		containerWindowType = {
 			name = "SIA_parliament_gui_bar_container"
-			position = { x = 25 y = 180 }
+			position = { x = 25 y = 250 }
 
 			iconType = {
 				name = "SIA_parliament_elections_bar_undecided"

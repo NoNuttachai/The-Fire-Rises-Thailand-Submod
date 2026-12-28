@@ -1418,7 +1418,7 @@ focus_tree = {
 		id = SIA_energy_security_secured
 		icon = GFX_goal_SIA_Foreign_Oil_Deal
 		x = 0 y = 1
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SIA_asean_petroleum_agreement_focus }
 		prerequisite = { focus = SIA_expand_domestic_refining_capacity focus = SIA_invest_in_clean_energy }
 		relative_position_id = SIA_asean_petroleum_agreement_focus

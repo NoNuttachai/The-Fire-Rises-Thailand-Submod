@@ -13,7 +13,7 @@
  SIA_tlp: "TLP"
  SIA_tlp_long: "£GFX_thai_liberal_party Thai Liberal Party"
  SIA_dp: "DP/BJT/CTPP"
- SIA_dp_long: "£GFX_democrat Democrat Party/£GFX_bhumjaithai Bhumjaithai Party/£GFX_chartthaipattana Chart Thai Pattana Party"
+ SIA_dp_long: "£GFX_democrat Democrat Party/[SIABJTLOGODYNAMIC] Bhumjaithai Party/£GFX_chartthaipattana Chart Thai Pattana Party"
  SIA_palang_pracharath_party_alt: "Palang Pracharath"
  SIA_palang_pracharath_party_alt_long: "£GFX_palang_pracharath Palang Pracharath Party"
  SIA_utn: "UTN"
@@ -34,7 +34,10 @@
  SIA_kt_long: "£GFX_kla_tham Kla Tham Party"
 
  SIA_bjt: "BJT"
- SIA_bjt_long: "£GFX_bhumjaithai Bhumjaithai"
+ SIA_bjt_long: "[SIABJTLOGODYNAMIC] Bhumjaithai"
+ 
+ SIA_bjt_texticon: "£GFX_bhumjaithai"
+ SIA_bjt_2_texticon: "£GFX_bhumjaithai_2"
  
  SIA_mfp: "MFP"
  SIA_mfp_long: "£GFX_orange_party_2 Move Forward Party"
@@ -56,7 +59,7 @@
  right_populist_agrarianism: "Right-Populist Agrarianism"
  
  SIA_classical_liberalism_desc: "£GFX_democrat §CDP§! - §YClassical Liberalism§!\n\n\n\n\n£GFX_SIA_dpbanner\n\n\n\n\n\n§YClassical Liberalism§! is a political ideology that advocates civil liberties under the rule of law with an emphasis on economic freedom. It developed in the early 19th century, building on ideas from the previous century as a response to urbanization and the Industrial Revolution. Classical Libertarians closely follow Adam Smith, and the beliefs of utlitarianism, natural law, social contract and natural rights."
- SIA_right_populism_desc: "£GFX_bhumjaithai §1BJT§! - §YTransactional Conservatism§!\n\n\n\n\n£GFX_SIA_bjt_banner\n\n\n\n\n\n§YTransactional Conservatism§! is an ideology that combines conservative values with a more pragmatic lens on politics. It emphasizes loyalty to the monarchy and results over ideological argument. It is often contrasted with the more polarizing sect of conservatism embodied by United Thai Nation and Palang Pracharath, which defined itself largely through confrontation with the red shirts and the Progressive Movement.\n\n§YThe Bhumjaithai Party§! favors welfare programs, support for small businesses, and a regulated approach to medical cannabis, while appealing to nationalist sentiment since the Cambodia Crisis. It is seen as the next generation of conservatism in an ever-changing landscape, playing angel as a patron to those who cooperate and devil to those who do not, meanwhile its influence over the institutions continues to grow as people argue about the past while the present is §Bfading to blue.§!"
+ SIA_right_populism_desc: "[SIABJTLOGODYNAMIC] §1BJT§! - §YTransactional Conservatism§!\n\n\n\n\n£GFX_SIA_bjt_banner\n\n\n\n\n\n§YTransactional Conservatism§! is an ideology that combines conservative values with a more pragmatic lens on politics. It emphasizes loyalty to the monarchy and results over ideological argument. It is often contrasted with the more polarizing sect of conservatism embodied by United Thai Nation and Palang Pracharath, which defined itself largely through confrontation with the red shirts and the Progressive Movement.\n\n§YThe Bhumjaithai Party§! favors welfare programs, support for small businesses, and a regulated approach to medical cannabis, while appealing to nationalist sentiment since the Cambodia Crisis. It is seen as the next generation of conservatism in an ever-changing landscape, playing angel as a patron to those who cooperate and devil to those who do not, meanwhile its influence over the institutions continues to grow as people argue about the past while the present is §Bfading to blue.§!"
  SIA_progressivism_desc: "£GFX_orange_party_2 §OMFP§! - §YProgressivism§!\n\n\n\n\n£GFX_SIA_mfp_banner\n\n\n\n\n\n§YProgressivism§! is a center-left to left-wing political and social ideology that the §YMove Forward Party§! follows that advocates for social progress. It aims to promote continuous social reform, expand civil liberties, strengthen democracy, protect minority rights, and dismantle oppressive or repressive systems. It supports greater government intervention, higher taxes on corporations and individuals, and expanded public welfare programs. It favors a mixed economy through policies such as welfare capitalism, further workers rights, and strong trade unions."
  thai_liberal_populism_desc: "£GFX_phua_thai §RPheu Thai§! - §YLiberal Populism§!\n\n\n\n\n£GFX_SIA_thai_liberal_populism\n\n\n\n\n\n§YLiberal Populism§! is the ideology of the §YPheu Thai Party§!, originating from §YThaksin Shinawatra's§! political movement in the early 2000s. It combines populist social welfare policies with a market-oriented economy. It seeks to promote economic growth by incorporating socially populist policies, including expanding healthcare coverage and raising the minimum wage, alongside pro-business and economically liberal policies, such as corporate tax cuts aimed at boosting innovation, investment, and business growth. It also seeks to maintain working-class and rural support through a populist framework."
  SIA_national_conservativism_auth_desc: "£GFX_palang_pracharath §BPPRP§! - §YNational Conservatism§!\n\n\n\n\n£GFX_SIA_national_conservatism\n\n\n\n\n\n§YNational Conservatism§! in Thailand is a right-wing ideology deeply rooted in the defense of Thailand's core institutions: the monarchy, the Theravada Buddhist faith, and the nation itself. It prioritizes nationalism and political stability while also maintaining a strong military force, viewing these principles as essential to safeguarding traditional values and preserving social order."
@@ -1422,6 +1425,11 @@
  thai_events.111.d: "send men pls"
  thai_events.111.a: "Tel Aviv Impressed"
  
+ thai_events.112.t: "Peacekeeping Operation Successful"
+ thai_events.112.d: "With the something, something"
+ thai_events.112.a: "Welcome them home"
+ thai_events_112_tt: "§Y2§! Veteran §CUN Peacekeeping Force§! will arrive in §YPattaya§!"
+ 
  thai_events.165.t: "Sek Loso Sentenced to Prison Time"
  thai_events.165.d: "Following lower court rulings in 2018 and 2020, the Supreme Court sentenced famous rock star Sek Loso to two years, 12 months, and 20 days in prison without suspension, concluding a nearly eight-year legal battle. Sek is convicted of illegal firearm possession, obstructing and threatening officials on duty, and drug abuse. The Supreme Court slightly reduced his sentence while rejecting his final appeal and claims of diminished responsibility.\n\nThe sentence stemmed from a December 2017 incident in which Sek fired a gun into the air multiple times at a temple following a concert celebrating the 250th anniversary of King Taksin the Great in Nakhon Si Thammarat, prompting police to issue an arrest warrant. When officers arrived at his Bangkok residence, Sek barricaded himself inside and went live on Facebook, brandishing a loaded gun and threatening to shoot if they broke down the door. Between broadcasts, he bizarrely posted a message pleading with Prime Minister Prayut Chan-o-cha to send soldiers to protect him from what he described as "harassing police". His actions prompted the deployment of a police commando unit to subdue him. He subsequently tested positive for meth in his system."
  thai_events.165.a: "Jai Sang Ma"
@@ -1506,7 +1514,7 @@
  thai_elections.12.t: "Bhumjaithai Goes with Anutin"
  thai_elections.12.d: "The Bhumjaithai Party has announced that its party leader, Anutin Charnvirakul, has been chosen as the party's prime ministerial candidate for the upcoming election. Anutin held a press conference to outline the party's policies:\n\nFirst, he promised to revive the co-payment scheme, colorfully framing it as "repaying a 2,400 baht debt" owed to every eligible citizen.\n\nSecond, he pledged to encourage private-sector investment in partnership with the state to develop elderly care centers on state-owned land, accompanied by a double tax-deduction incentive on employment costs for hiring elderly workers, up to a maximum of 30,000 baht.\n\nThird, he proposed recruiting 100,000 volunteer soldiers for a four-year term of service with a monthly salary of 12,000 baht. He also proposed establishing a comprehensive, multidimensional defensive perimeter and immediately canceling MOU 44..."
  thai_elections.12.a: "Vote No.7"
- thai_elections_12_tt: "§1Anutin Charnvirakul§! will be the §YPrime Minister§! candidate for the £GFX_bhumjaithai §1Bhumjaithai Party§! in this §Ygeneral elections§!"
+ thai_elections_12_tt: "§1Anutin Charnvirakul§! will be the §YPrime Minister§! candidate for the [SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! in this §Ygeneral elections§!"
  
  thai_elections.13.t: "Prayut Appears with a crowd"
  thai_elections.13.d: "something something give us more time, come on it's prayut the incumbent"
@@ -1892,6 +1900,11 @@
  SIA_sweden_saab_organization: "Saab AB"
  SIA_defencetechnologyinstitute_organisation: "Defense Technology Institute"
  SIA_marsun_organisation: "Marsun"
+ SIA_israel_aerospace_industries_organization: "Israel Aerospace Industries"
+ SIA_elbit_systems_organization: "Elbit Systems"
+ SIA_israel_weapon_industries_department: "Israel Weapon Industries"
+ 
+ 
 
 #Balance of Power
  SIA_power_balance: "Political Standing of Prayut"
@@ -1937,7 +1950,7 @@
  SIA_parliament_speaker_party_mfp: "£GFX_orange_party_2 §OMove Forward Party§!"
  SIA_parliament_speaker_party_prachachat: "£GFX_prachachat §YPrachachat Party§!"
  SIA_parliament_speaker_party_dp: "£GFX_democrat §CDemocrat Party§!"
- SIA_parliament_speaker_party_bjt: "£GFX_bhumjaithai §1Bhumjaithai Party§!"
+ SIA_parliament_speaker_party_bjt: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§!"
  SIA_parliament_speaker_party_utn: "£GFX_united_thai_nation §PUnited Thai Nation Party§!"
  SIA_parliament_speaker_party_kt: "£GFX_kla_tham §GKla Tham§!"
  
@@ -1950,7 +1963,7 @@
  # Party full name lines (for single-column layout)
  SIA_parliament_pprp_full: "£GFX_palang_pracharath §BPalang Pracharath Party§! [SIA_check_coalition_leader] \n§Y[?SIA_pprp_seats_var|0]§! Seats"
  SIA_parliament_dp_full: "£GFX_democrat §CDemocrat Party§! [SIA_check_coalition_leader] \n§Y[?SIA_dp_seats_var|0]§! Seats"
- SIA_parliament_bjt_full: "£GFX_bhumjaithai §1Bhumjaithai Party§! [SIA_check_coalition_leader] \n§Y[?SIA_bjt_seats_var|0]§! Seats"
+ SIA_parliament_bjt_full: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! [SIA_check_coalition_leader] \n§Y[?SIA_bjt_seats_var|0]§! Seats"
  SIA_parliament_ctpp_full: "£GFX_chartthaipattana §sChart Thai Pattana Party§! [SIA_check_coalition_leader] \n§Y[?SIA_ctpp_seats_var|0]§! Seats"
  SIA_parliament_ptp_full: "£GFX_phua_thai §RPheu Thai Party§! [SIA_check_coalition_leader] \n§Y[?SIA_ptp_seats_var|0]§! Seats"
  SIA_parliament_ffp_full: "£GFX_orange_party_1 §OFuture Forward Party§! [SIA_check_coalition_leader] \n§Y[?SIA_ffp_seats_var|0]§! Seats"
@@ -1978,7 +1991,7 @@
 
  SIA_parliament_detail_dp_desc: "£GFX_democrat §YDemocrat Party§! (Phak Prachathipat)\n\n\n\n\n\n£GFX_SIA_intro_DP\n\n\n\n\n\n\n\n§YParty Leader:§! Jurin Laksanawisit\n\n§YThe Democrat Party§! is Thailand's oldest active political party, founded in 1946. §YIt has long positioned itself as a defender of conservatism, constitutional monarchism, and liberal democratic values.§! Historically, the party has drawn much of its electoral support from southern Thailand and Bangkok. Several of Thailand's prime ministers have emerged from the party, including §YKhuang Aphaiwong, Seni Pramoj, Chuan Leekpai,§! and §YAbhisit Vejjajiva.§! \n\nDespite its historical prominence, the party's influence has declined significantly in recent elections, especially in Bangkok, where its support base has rapidly eroded.\n\nIn the 2019 general election, the party won 53 seats in parliament and later joined the Palang Pracharath-led coalition government.\nThe decision proved controversial and cost the party support among many of its more liberal and anti-junta supporters."
 
- SIA_parliament_detail_bjt_desc: "£GFX_bhumjaithai §YBhumjaithai Party§! (Phak Phumchai Thai)\n\n\n\n\n\n£GFX_SIA_intro_BJT\n\n\n\n\n\n\n\n§YParty Leader:§! Anutin Charnvirakul\n\n§YThe Bhumjaithai Party§! is a Thai political party founded in 2008. Under the leadership of §YAnutin Charnvirakul§!, the party has carved out a niche focusing on §Ypragmatic populism, rural development, and public health reform§!.\n\nNotably, Bhumjaithai became the first party in Thailand to champion §Gthe legalization of cannabis for medical and economic purposes.§! The party joined the government coalition after the 2019 election, securing key cabinet positions including the Ministry of Public Health."
+ SIA_parliament_detail_bjt_desc: "[SIABJTLOGODYNAMIC] §YBhumjaithai Party§! (Phak Phumchai Thai)\n\n\n\n\n\n£GFX_SIA_intro_BJT\n\n\n\n\n\n\n\n§YParty Leader:§! Anutin Charnvirakul\n\n§YThe Bhumjaithai Party§! is a Thai political party founded in 2008. Under the leadership of §YAnutin Charnvirakul§!, the party has carved out a niche focusing on §Ypragmatic populism, rural development, and public health reform§!.\n\nNotably, Bhumjaithai became the first party in Thailand to champion §Gthe legalization of cannabis for medical and economic purposes.§! The party joined the government coalition after the 2019 election, securing key cabinet positions including the Ministry of Public Health."
 
  SIA_parliament_detail_tlp_desc: "£GFX_thai_liberal_party §YThai Liberal Party§! (Phak Seri Ruam Thai)\n\n\n\n\n\n£GFX_SIA_intro_TLP\n\n\n\n\n\n\n\n§YParty Leader:§! Sereepisuth Temeeyaves\n\n§YThe Thai Liberal Party§! is a minor Thai political party led by former national police chief §YSereepisuth Temeeyaves§!. The party positions itself as a §Yliberal, reformist party§! advocating for police reform, anti-corruption measures, and civil liberties.\n\nIn the 2019 election, the party won 10 seats and aligned with the opposition bloc."
  
@@ -2008,7 +2021,7 @@
  SIA_change_ffp_seats: "£GFX_orange_party_1 §OFuture Forward Party§! §YSeat§! Change: [?seats|=+0]"
  SIA_change_mfp_seats: "£GFX_orange_party_2 §OMove Forward Party§! §YSeat§! Change: [?seats|=+0]"
  SIA_change_dp_seats: "£GFX_democrat §CDemocrat Party§! §YSeat§! Change: [?seats|=+0]"
- SIA_change_bjt_seats: "£GFX_bhumjaithai §1Bhumjaithai Party§! §YSeat§! Change: [?seats|=+0]"
+ SIA_change_bjt_seats: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! §YSeat§! Change: [?seats|=+0]"
  SIA_change_tlp_seats: "£GFX_thai_liberal_party §YThai Liberal Party§! §YSeat§! Change: [?seats|=+0]"
  SIA_change_ctpp_seats: "£GFX_chartthaipattana §sChart Thai Pattana Party§! §YSeat§! Change: [?seats|=+0]"
  SIA_change_pcc_seats: "£GFX_prachachat §YPrachachat Party§! §YSeat§! Change: [?seats|=+0]"
@@ -2026,14 +2039,14 @@
  # ELECTION GUI SCRIPTED local
  SIA_election_party_line: "[SIA_election_scrp_loc]"
  SIA_election_status: "[SIA_election_tooltip]" 
- SIA_election_status_2023: "£GFX_palang_pracharath §BPalang Pracharath Party§! | §L[?SIA:1.party_votes|2]%§! - §W[?SIA:1.party_seats_elections]§! §YSeats§!\n£GFX_phua_thai §RPheu Thai Party§! | §L[?SIA:2.party_votes|2]%§! - §W[?SIA:2.party_seats_elections]§! §YSeats§!\n£GFX_orange_party_2 §OMove Forward Party§! | §L[?SIA:3.party_votes|2]%§! - §W[?SIA:3.party_seats_elections]§! §YSeats§!\n£GFX_democrat §CDemocrat Party§! | §L[?SIA:4.party_votes|2]%§! - §W[?SIA:4.party_seats_elections]§! §YSeats§!\n£GFX_bhumjaithai §1Bhumjaithai Party§! | §L[?SIA:6.party_votes|2]%§! - §W[?SIA:6.party_seats_elections]§! §YSeats§!\n£GFX_united_thai_nation §PUnited Thai Nation Party§! | §L[?SIA:11.party_votes|2]%§! - §W[?SIA:11.party_seats_elections]§! §YSeats§!\n§LMinor Parties | §L[?SIA:9.party_votes|2]%§! - §W[?SIA:9.party_seats_elections]§! §YSeats§!\n" 
- SIA_election_status_2027: "£GFX_palang_pracharath §BPalang Pracharath Party§! | §L[?SIA:1.party_votes|2]%§! - §W[?SIA:1.party_seats_elections]§! §YSeats§!\n£GFX_phua_thai §RPheu Thai Party§! | §L[?SIA:2.party_votes|2]%§! - §W[?SIA:2.party_seats_elections]§! §YSeats§!\n£GFX_orange_party_3 §OPeople's Party§! | §L[?SIA:3.party_votes|2]%§! - §W[?SIA:3.party_seats_elections]§! §YSeats§!\n£GFX_democrat §CDemocrat Party§! | §L[?SIA:4.party_votes|2]%§! - §W[?SIA:4.party_seats_elections]§! §YSeats§!\n£GFX_bhumjaithai §1Bhumjaithai Party§! | §L[?SIA:6.party_votes|2]%§! - §W[?SIA:6.party_seats_elections]§! §YSeats§!\n£GFX_united_thai_nation §PUnited Thai Nation Party§! | §L[?SIA:11.party_votes|2]%§! - §W[?SIA:11.party_seats_elections]§! §YSeats§!\n£GFX_kla_tham §GKla Tham Party§! | §L[?SIA:12.party_votes|2]%§! - §W[?SIA:12.party_seats_elections]§! §YSeats§!\n§LMinor Parties | §L[?SIA:9.party_votes|2]%§! - §W[?SIA:9.party_seats_elections]§! §YSeats§!\n" 
+ SIA_election_status_2023: "£GFX_palang_pracharath §BPalang Pracharath Party§! | §L[?SIA:1.party_votes|2]%§! - §W[?SIA:1.party_seats_elections]§! §YSeats§!\n£GFX_phua_thai §RPheu Thai Party§! | §L[?SIA:2.party_votes|2]%§! - §W[?SIA:2.party_seats_elections]§! §YSeats§!\n£GFX_orange_party_2 §OMove Forward Party§! | §L[?SIA:3.party_votes|2]%§! - §W[?SIA:3.party_seats_elections]§! §YSeats§!\n£GFX_democrat §CDemocrat Party§! | §L[?SIA:4.party_votes|2]%§! - §W[?SIA:4.party_seats_elections]§! §YSeats§!\n[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! | §L[?SIA:6.party_votes|2]%§! - §W[?SIA:6.party_seats_elections]§! §YSeats§!\n£GFX_united_thai_nation §PUnited Thai Nation Party§! | §L[?SIA:11.party_votes|2]%§! - §W[?SIA:11.party_seats_elections]§! §YSeats§!\n§LMinor Parties | §L[?SIA:9.party_votes|2]%§! - §W[?SIA:9.party_seats_elections]§! §YSeats§!\n" 
+ SIA_election_status_2027: "£GFX_palang_pracharath §BPalang Pracharath Party§! | §L[?SIA:1.party_votes|2]%§! - §W[?SIA:1.party_seats_elections]§! §YSeats§!\n£GFX_phua_thai §RPheu Thai Party§! | §L[?SIA:2.party_votes|2]%§! - §W[?SIA:2.party_seats_elections]§! §YSeats§!\n£GFX_orange_party_3 §OPeople's Party§! | §L[?SIA:3.party_votes|2]%§! - §W[?SIA:3.party_seats_elections]§! §YSeats§!\n£GFX_democrat §CDemocrat Party§! | §L[?SIA:4.party_votes|2]%§! - §W[?SIA:4.party_seats_elections]§! §YSeats§!\n[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! | §L[?SIA:6.party_votes|2]%§! - §W[?SIA:6.party_seats_elections]§! §YSeats§!\n£GFX_united_thai_nation §PUnited Thai Nation Party§! | §L[?SIA:11.party_votes|2]%§! - §W[?SIA:11.party_seats_elections]§! §YSeats§!\n£GFX_kla_tham §GKla Tham Party§! | §L[?SIA:12.party_votes|2]%§! - §W[?SIA:12.party_seats_elections]§! §YSeats§!\n§LMinor Parties | §L[?SIA:9.party_votes|2]%§! - §W[?SIA:9.party_seats_elections]§! §YSeats§!\n" 
  
  SIA_change_1_votes: "£GFX_palang_pracharath §BPalang Pracharath Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_2_votes: "£GFX_phua_thai §RPheu Thai Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_3_votes: "£GFX_orange_party_2 §OMove Forward Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_4_votes: "£GFX_democrat §CDemocrat Party§! §LVote§! Change: [?vote_change|=+2]"
- SIA_change_6_votes: "£GFX_bhumjaithai §1Bhumjaithai Party§! §LVote§! Change: [?vote_change|=+2]"
+ SIA_change_6_votes: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_9_votes: "§LMinor Parties§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_11_votes: "£GFX_united_thai_nation §PUnited Thai Nation Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_12_votes: "£GFX_kla_tham §GKla Tham Party§! §LVote§! Change: [?vote_change|=+2]"
@@ -2046,7 +2059,7 @@
  SIA_election_results_2: "£GFX_phua_thai §RPheu Thai Party§! is projected to §Gwin§!"
  SIA_election_results_3: "£GFX_orange_party_2 §OMove Forward Party§! is projected to §Gwin§!"
  SIA_election_results_4: "£GFX_democrat §CDemocrat Party§! is projected to §Gwin§!"
- SIA_election_results_6: "£GFX_bhumjaithai §1Bhumjaithai Party§! is projected to §Gwin§!"
+ SIA_election_results_6: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! is projected to §Gwin§!"
  SIA_election_results_11: "£GFX_united_thai_nation §PUnited Thai Nation Party§! is projected to §Gwin§!"
  SIA_election_results_undecided: "§gElection season is still too early§!"
  
@@ -2066,7 +2079,7 @@
  SIA_parliament_elections_projected_winner_3: "£GFX_orange_party_2 Pita Limjaroenrat"
  SIA_parliament_elections_projected_winner_3.1: "Natthaphong Ruengpanyawut"
  SIA_parliament_elections_projected_winner_4: "£GFX_democrat WHO?!?!?!"
- SIA_parliament_elections_projected_winner_6: "£GFX_bhumjaithai Anutin Charnvirakul"
+ SIA_parliament_elections_projected_winner_6: "[SIABJTLOGODYNAMIC] Anutin Charnvirakul"
  SIA_parliament_elections_projected_winner_9: "If you're seeing this, something has gone wrong"
  SIA_parliament_elections_projected_winner_11: "£GFX_united_thai_nation Prayut Chan-o-cha"
  SIA_parliament_elections_projected_winner_11.1: "£GFX_united_thai_nation Pirapan Salirathavibhaga"
@@ -2106,14 +2119,14 @@
  SIA_ptp_campaigning: "£GFX_phua_thai §RPTP§! Campaigns"
  SIA_mfp_campaigning: "£GFX_orange_party_2 §OMFP§! Campaigns"
  SIA_dp_campaigning: "£GFX_democrat §CDP§! Campaigns"
- SIA_bjt_campaigning: "£GFX_bhumjaithai §1Bhumjaithai§! Campaigns"
+ SIA_bjt_campaigning: "[SIABJTLOGODYNAMIC] §1Bhumjaithai§! Campaigns"
  SIA_utn_campaigning: "£GFX_united_thai_nation §PUTN§! Campaigns"
  SIA_minor_campaigning: "§gMinor Parties§! Campaign"
  SIA_sabotage_pprp_campaign: "£GFX_palang_pracharath §BPPRP§!: §RSabotage§! Campaign"
  SIA_sabotage_ptp_campaign: "£GFX_phua_thai §RPTP§!: §RSabotage§! Campaign"
  SIA_sabotage_mfp_campaign: "£GFX_orange_party_2 §OMFP§!: §RSabotage§! Campaign"
  SIA_sabotage_dp_campaign: "£GFX_democrat §CDP§!: §RSabotage§! Campaign"
- SIA_sabotage_bjt_campaign: "£GFX_bhumjaithai §1Bhumjaithai§!: §RSabotage§! Campaign"
+ SIA_sabotage_bjt_campaign: "[SIABJTLOGODYNAMIC] §1Bhumjaithai§!: §RSabotage§! Campaign"
  SIA_sabotage_minor_campaign: "§gMinor Parties§!: §RSabotage§! Campaign"
  SIA_sabotage_utn_campaign: "£GFX_united_thai_nation §PUTN§!: §RSabotage§! Campaign"
  
@@ -2397,6 +2410,7 @@
  SIA_saudi_civil_war_initials: "§GSCW§!"
  SIA_arab_israeli_war_initials: "§GA§!-§CI§! §RW§!"
  SIA_2nd_american_civil_war_initials: "§B2§!AC§RW§!"
+ SIA_cambodia_stabilization_initials: "§BCAM§!"
  SIA_add_global_affairs_entry_tt: "§L§GAdded§! Conflict to Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
  SIA_remove_global_affairs_entry_tt: "§L§RRemove§! Conflict from Global Affairs§!: §Y[GetGlobalAffairEntryAddTitle]§!"
  
@@ -2427,9 +2441,11 @@
  SIA_2nd_american_civil_war_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3_1\n\n\n\n\n\n\n\ncrap, no more macdonalds"
  
  SIA_2nd_american_civil_war_un_florida: "§CUN - Florida Peacekeeping§!"
- SIA_2nd_american_civil_war_florida_un_desc: "\n\n\n\n\n£GFX_SIA_global_affairs_banner_3\n\n\n\n\n\n\n\nWe are gonna drain the swamp"
+ SIA_2nd_american_civil_war_florida_un_desc: "The §CUnited Nations§! has swiftly landed in §YMiami§! to establish a zone of stability for incoming humanitarian aid.\n\nHowever, with gangs and warlords roaming the place, they have requested upon the international world, which we are a part of, to aid in this mission.\n\nTime is of the essence. For if we are too late to act, then the entire operation will §Rfail§!"
  SIA_2nd_american_civil_war_switch_tt: "Click to switch the theatre of the 2ACW"
  
+ SIA_cambodia_stabilization: "§BCambodia§! §YStabilization§!"
+ SIA_cambodia_stabilization_desc: "Anti-Thailand haters: 64%\n\nReconstruction: 65%"
  
 
  
@@ -2533,7 +2549,6 @@
  SIA_utn_not_the_same_as_before: "£GFX_united_thai_nation Not The Same As Before"
  SIA_utn_not_the_same_as_before_desc: "\n\n\n\n\n£GFX_SIA_party_mech_2027\n\n\n\n\n\n\n\nThe £GFX_united_thai_nation §YUnited Thai Nation Party§! is the blah blah blah.\n\nThe Party needs to work together so they can show that they are indeed\n\n§RNot§! The §PSame§! As §RBefore§!.\n" 
  
- 
  SIA_honor_the_generals_legacy: "Honor The General's Legacy"
  SIA_suchart_gathers_influence: "Suchart Gathers Influence"
  SIA_pirapan_gathers_influence: "Pirapan Gathers Influence"
@@ -2550,97 +2565,8 @@
  SIA_enforce_party_unity: "Enforce Party Unity"
  SIA_champion_conservative_values: "Champion Conservative Values"
  SIA_attract_foreign_workers: "Attract Foreign Workers"
- SIA_bhumjaithai_agenda: "£GFX_bhumjaithai §1BJT§!: Expand Welfare Programs"
+ SIA_bhumjaithai_agenda: "[SIABJTLOGODYNAMIC] §1BJT§!: Expand Welfare Programs"
  SIA_pprp_agenda: "£GFX_palang_pracharath §BPPRP§!: Strengthen Conservative Traditions"
- SIA_leader_title: "Leader"
- SIA_pirapan_title: "Pirapan"
- SIA_prayut_legacy_bottom_text: "£GFX_united_thai_nation §LPrayut's Legacy§!:\n§Y[?SIA_prayut_legacy_var]%§!"
- SIA_change_prayut_legacy_tt: "£GFX_united_thai_nation §LPrayut's Legacy§! will change by [?change_temp|-+2]"
- SIA_UTN_logo_outline_tt: "[SIA_UTN_LOGO_TT]"
- SIA_UTN_logo_outline_cohesion_tt: ""
- SIA_UTN_logo_outline_prayut_legacy_tt: "§LPrayut's Legacy§! is viewed with [SIA_utn_prayut_legacy_viewed]"
- SIA_prayut_legacy_view_1: "§RScrutiny§!"
- SIA_prayut_legacy_view_2: "§OApathy§!"
- SIA_prayut_legacy_view_3: "§GAdmiration§!"
- SIA_prayut_legacy_view_4: "§CReverence§!"
- SIA_utn_cohesion_text: "£GFX_united_thai_nation §PUTN§! §YParty Cohesion§!: [?SIA_utn_cohesion_var|2]"
- SIA_decision_text: "[SIA_UTN_fake_dec_text]"
- SIA_decision_text_regular: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!"
- SIA_decision_text_cooldown: "§RON COOLDOWN§!"
- SIA_button_implement_tt: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!\n\n§YEffects when selected:§!\n§gEffects of appointing §C[SIA_UTN_appoint_dynamic]§! to §YSlot [?SIA_UTN_men_selected]§!:\n[SIA_UTN_appoint_effect_tt]\n\nThere will be a cooldown of §R60 days§! before we can appoint another person§!"
- SIA_party_men_appoint_0: "Pirapan Salirathavibhaga"
- SIA_party_men_appoint_1: "Suchart Chomklin"
- SIA_party_men_appoint_2: "Akanat Promphan"
- SIA_party_men_appoint_3: "Trinuch Thienthong"
- SIA_party_men_appoint_4: "Prawit Wongsuwan"
- SIA_party_men_appoint_5: "Donald John Trump"
- SIA_slot_1_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_1_title]"
- SIA_slot_2_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_2_title]"
- SIA_slot_3_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_3_title]"
- SIA_party_man_name_-1: "Vacant"
- SIA_party_man_name_0: "Pirapan"
- SIA_party_man_name_1: "Suchart"
- SIA_party_man_name_2: "Akanat"
- SIA_party_man_name_3: "Trinuch"
- SIA_party_man_name_4: "Prawit"
- SIA_party_man_name_5: "Trump"
- SIA_utn_fake_dec_timer_days_text: "§Y[?SIA_utn_partys_men_cooldown] days§!"
- SIA_UTN_partys_men_slot_1_frame_tt: "§YSlot 1§!:\n[SIA_UTN_frame_1_tt]"
- SIA_UTN_partys_men_slot_2_frame_tt: "§YSlot 2§!:\n[SIA_UTN_frame_2_tt]"
- SIA_UTN_partys_men_slot_3_frame_tt: "§YSlot 3§!:\n[SIA_UTN_frame_3_tt]"
- SIA_partys_men_text: "§3All The Party's Men§!"
- 
- SIA_party_man_tt_-1: "Vacant"
- SIA_party_man_tt_0: "§CPirapan Salirathavibhaga§! - Renewable Energy Advocate\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.03§!\n§Y$energy_farm$§! Construction Speed§!: §G7.50%§!\nMonthly §YParty Cohesion§!: §G0.30%§!"
- SIA_party_man_tt_1: "§CSuchart Chomklin§! - Chonburi Kingpin\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.06§!\n$MODIFIER_STABILITY_FACTOR$: §G5%§!\nMonthly §LPrayut's Legacy§!: §G0.06%§!\n§YTemporary Fuel Growth§! will change by §G0.12§! in §LEast§!§!"
- SIA_party_man_tt_2: "§CAkanat Promphan§! - Party Organizer\n\n§YEffects:§!\n§gMonthly §YParty Cohesion§!: §G0.13§!\nMonthly Acceptance of §LNew Normal§!: §G0.14§!\n£boost_popularity_texticon Daily Authoritarian Democratic Support: §G0.03§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: §G5%§!§!"
- SIA_party_man_tt_3: "§CTrinuch Thienthong§! - Labor Supervisor\n\n§YEffects:§!\n§g$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.07§!\n$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY$: §G3.50%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G4.50%§!\n§YTemporary Fuel Growth§! will change by §G0.14§! in all §YAreas§!§!"
- SIA_party_man_tt_4: "§CPrawit Wongsuwan§! - Old Guard\n\n§YEffects:§!§g\nMonthly §YParty Cohesion§!: §G0.28§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G0.04§!\nMonthly §PConservative Fervor§!: §G0.45§!\n$battalion_upkeep_factor$: §R+7.5%§!§!"
- 
- SIA_party_man_button_tt_0: "§CPirapan Salirathavibhaga§! - Renewable Energy Advocate\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.03§!\n§Y$energy_farm$§! Construction Speed§!: §G7.50%§!\nMonthly §YParty Cohesion§!: §G0.30%§!"
- SIA_party_man_button_tt_1: "§CSuchart Chomklin§! - Chonburi Kingpin\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.06§!\n$MODIFIER_STABILITY_FACTOR$: §G5%§!\nMonthly §LPrayut's Legacy§!: §G0.06%§!\n§YTemporary Fuel Growth§! will change by §G0.12§! in §LEast§!§!"
- SIA_party_man_button_tt_2: "§CAkanat Promphan§! - Party Organizer\n\n§YEffects:§!\n§gMonthly §YParty Cohesion§!: §G0.13§!\nMonthly Acceptance of §LNew Normal§!: §G0.14§!\n£boost_popularity_texticon Daily Authoritarian Democratic Support: §G0.03§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: §G5%§!§!"
- SIA_party_man_button_tt_3: "§CTrinuch Thienthong§! - Labor Supervisor\n\n§YEffects:§!\n§g$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.07§!\n$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY$: §G3.50%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G4.50%§!\n§YTemporary Fuel Growth§! will change by §G0.14§! in all §YAreas§!§!"
- SIA_party_man_button_tt_4: "§CPrawit Wongsuwan§! - Old Guard\n\n§YEffects:§!§g\nMonthly §YParty Cohesion§!: §G0.28§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G0.04§!\nMonthly §PConservative Fervor§!: §G0.45§!\n$battalion_upkeep_factor$: §R+7.5%§!§!"
- 
- 
- 
- 
- 
- 
- 
- SIA_tug_of_war_top_text: "§gTug Of War§!"
- SIA_tug_of_war_pirapan_text: "§YPirapan Salirathavibhaga§!"
- SIA_tug_of_war_suchart_text: "§YSuchart Chomklin§!"
- SIA_tug_of_war_status_text: "The §YStatus§! of the §gTug Of War§! is currently:"
- SIA_tug_of_war_status_grab: "[SIA_utn_tug_of_war_winning]"
- SIA_tug_of_war_status_tt_grab: "[SIA_utn_tug_of_war_winning_tt]"
- SIA_tug_of_war_status_pirapan: "§BPirapan Winning§!"
- SIA_tug_of_war_status_pirapan_tt: "If this continues, §BPirapan§! will §Gwin§! and he will be the §Ycandidate§! for the upcoming elections"
- SIA_tug_of_war_status_tie: "§RStalemate§!"
- SIA_tug_of_war_status_tie_tt: "§RNot having a clear winner will give us a major disadvantage in the upcoming elections.\n\nOr worse, a party fracture if a third party hasn't joined us.§!"
- SIA_tug_of_war_status_suchart: "§PSuchart Winning§!"
- SIA_tug_of_war_status_suchart_tt: "If this continues, §PSuchart§! will §Gwin§! and he will be the §Ycandidate§! for the upcoming elections"
- SIA_tug_of_war_pirapan_booster: "When §YPrayut§! steps down, §BPirapan§! will gain a §Gbetter§! §Ystarting advantage§! in the §gTug Of War§!"
- SIA_tug_of_war_suchart_booster: "When §YPrayut§! steps down, §PSuchart§! will gain a §Gbetter§! §Ystarting advantage§! in the §gTug Of War§!"
- SIA_tug_of_war_start_tt: "With the §YCambodian War§! now over and General Prayut §Rstepping down§!, an §Rinternal party conflict§! has started between §BPirapan§! and §PSuchart§!\n §g-The Tug of War Mechanic will activate in the £GFX_united_thai_nation §PUTN Party Machine§! as the two individuals fight for influence over the party.§!"
- SIA_pirapan_boost_tt: "§BPirapan§! has taken the §Cinitiative§! §Y[?SIA_pirapan_booster]§! times, giving him an additional §Y[?boost_temp]%§! influence in the §Ytug of war§!"
- SIA_suchart_boost_tt: "§PSuchart§! has taken the §Cinitiative§! §Y[?SIA_suchart_booster]§! times, giving him an additional §Y[?boost_temp]%§! influence in the §Ytug of war§!"
- SIA_tug_of_war_legacy_booster_1: " §g-Additionally, with §YPrayut§! viewed with §CReverence§!, §BPirapan§! has gained an additional §Y15% influence§! at the start§!"
- SIA_tug_of_war_legacy_booster_2: " §g-Additionally, with §YPrayut§! viewed with §GAdmiration§!, §BPirapan§! has gained an additional §Y15% influence§! at the start§!"
- SIA_tug_of_war_variable_breakdown: "§B[?SIA_pirapan_influ]§!-§P[?SIA_suchart_influ]§!"
- SIA_tug_of_war_pirapan_increase: "§BPirapan's§! §YInfluence§! will change by [?influ_change|-+]"
- SIA_tug_of_war_suchart_increase: "§PSuchart's§! §YInfluence§! will change by [?influ_change|-+]"
- 
- SIA_once_again_the_utn_tt: "§LThe brief §Rpower struggle§! in the party has exposed the party's disagreements among each other.\n\n§YThe Party Mechanic§! will transform to monitor the £GFX_united_thai_nation §PUTN's§! §YParty Cohesion§! and must be well maintained in order to avoid §Rpenalties§!.§!"
- SIA_change_utn_cohesion_tt: "£GFX_united_thai_nation §YParty Cohesion§! will change by [?change_temp|-+2]"
- SIA_party_cohesion_check_tt: "§YThis policy has some pushback among our party§!"
- SIA_party_cohesion_check_bad: "§OWarning§!: §gCurrent §YCohesion§! is §Rbelow 50%§!, this will lead to inefficient implementation and will §Rcost§! us the following§!:\n§L§"
- SIA_party_cohesion_check_good: "§g£GFX_united_thai_nation §PThe Party§! is currently in §Cagreement§!, avoiding us from any maluses§!\n§g§"
- SIA_utn_cohesion_prayut_legacy_tt: "   -£GFX_united_thai_nation §LPrayut's Legacy§! is viewed with [SIA_utn_prayut_legacy_viewed], giving us the following effect:"
- SIA_cohesion_color_break_tt: "§!-------------------------------------------"
- SIA_utn_side_japan: "§gHas chosen @JAP §WJapan§! as the contract partner§!"
- SIA_utn_side_china: "§gHas chosen @PRC §RChina§! as the contract partner§!"
  
  SIA_forpol_category: "Friends And Foes"
  SIA_forpol_int_text: "§WCountry Interaction§!"
@@ -2761,12 +2687,6 @@
  SIA_phi_sabotage_eadi_influence: "@PHI §YPhilippines§!: §RSabotage§! §READI§! Influence"
  SIA_mal_sabotage_eadi_influence: "@MAL §YMalaysia§!: §RSabotage§! §READI§! Influence"
  
- 
- 
- 
- 
- 
- 
  SIA_negotiate_with_saudi_arabia: "Negotiate With [SIA_saudi_faction_alive]"
  SIA_negotiate_with_saudi_arabia_1: "[SAU.GetNameWithFlag]"
  SIA_negotiate_with_saudi_arabia_2: "[ROC.GetNameWithFlag]"
@@ -2833,12 +2753,6 @@
  SIA_march_to_victory: "March To Victory"
  SIA_operations_decisions: "                          §RWARTIME§! §COPERATIONS§!             "
  
- 
- 
- 
- 
- 
- 
  SIA_government_coalition_formation: "Coalition Negotiations"
  SIA_government_coalition_formation_desc: "[SIACoalitionFormationBanner]With the Thai general election now over, no single party secured a clear parliamentary majority due to the large number of parties competing in the election.\n\nConsequently, the winning party must negotiate with other parties to form a governing coalition capable of commanding a majority in the House of Representatives.\n\nThese coalition talks typically involve bargaining over cabinet positions, policy priorities, and the terms of cooperation needed to establish a stable government.\n\n[SIACoalitionFormationScenario]\n\nProjected Government Coalition Seats: [?SIA_projected_gov_seats]/500"
  SIACoalitionFormationBanner_2_1: "\n\n\n\n\n£GFX_SIA_coalition_forming_srettha\n\n\n\n\n\n\n\n"
@@ -2853,16 +2767,16 @@
  SIA_coalition_attitude_5: "§YPolitical sway has been exhausted§!" #STOP COALITIONING 
  
  #Scenarios
- SIA_scenario_1_formation: "£GFX_palang_pracharath §BPalang Pracharath Party§!: [SIA_coalition_negotiation_status_1]\n£GFX_orange_party_2 §OMove Forward Party§!: [SIA_coalition_negotiation_status_3]\n£GFX_democrat §CDemocrat Party§!: [SIA_coalition_negotiation_status_4]\n£GFX_bhumjaithai §1Bhumjaithai Party§!: [SIA_coalition_negotiation_status_6]\n£GFX_united_thai_nation §PUnited Thai Nation Party§!: [SIA_coalition_negotiation_status_11]\n§LMinor Parties§!: [SIA_coalition_negotiation_status_9] - [?SIA_minor_parties_coalitioned]/[?SIA_minor_parties_seats_var]\n" #2023 Elections Pheu Thai
- SIA_scenario_2_formation: "£GFX_palang_pracharath §BPalang Pracharath Party§!: [SIA_coalition_negotiation_status_1]\n£GFX_phua_thai §RPheu Thai Party§!: [SIA_coalition_negotiation_status_2]\n£GFX_orange_party_2 §OMove Forward Party§!: [SIA_coalition_negotiation_status_3]\n£GFX_democrat §CDemocrat Party§!: [SIA_coalition_negotiation_status_4]\n£GFX_bhumjaithai §1Bhumjaithai Party§!: [SIA_coalition_negotiation_status_6]\n§LMinor Parties§!: [SIA_coalition_negotiation_status_9] - [?SIA_minor_parties_coalitioned]/[?SIA_minor_parties_seats_var]\n" #2023 Elections UTN
- SIA_scenario_3_formation: "£GFX_palang_pracharath §BPalang Pracharath Party§!: [SIA_coalition_negotiation_status_1]\n£GFX_phua_thai §RPheu Thai Party§!: [SIA_coalition_negotiation_status_2]\n£GFX_orange_party_2 §OMove Forward Party§!: [SIA_coalition_negotiation_status_3]\n£GFX_democrat §CDemocrat Party§!: [SIA_coalition_negotiation_status_4]\n£GFX_bhumjaithai §1Bhumjaithai Party§!: [SIA_coalition_negotiation_status_6]\n£GFX_kla_tham §GKla Tham Party§!: [SIA_coalition_negotiation_status_12]\n§LMinor Parties§!: [SIA_coalition_negotiation_status_9] - [?SIA_minor_parties_coalitioned]/[?SIA_minor_parties_seats_var]\n" #2027 Elections UTN
+ SIA_scenario_1_formation: "£GFX_palang_pracharath §BPalang Pracharath Party§!: [SIA_coalition_negotiation_status_1]\n£GFX_orange_party_2 §OMove Forward Party§!: [SIA_coalition_negotiation_status_3]\n£GFX_democrat §CDemocrat Party§!: [SIA_coalition_negotiation_status_4]\n[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§!: [SIA_coalition_negotiation_status_6]\n£GFX_united_thai_nation §PUnited Thai Nation Party§!: [SIA_coalition_negotiation_status_11]\n§LMinor Parties§!: [SIA_coalition_negotiation_status_9] - [?SIA_minor_parties_coalitioned]/[?SIA_minor_parties_seats_var]\n" #2023 Elections Pheu Thai
+ SIA_scenario_2_formation: "£GFX_palang_pracharath §BPalang Pracharath Party§!: [SIA_coalition_negotiation_status_1]\n£GFX_phua_thai §RPheu Thai Party§!: [SIA_coalition_negotiation_status_2]\n£GFX_orange_party_2 §OMove Forward Party§!: [SIA_coalition_negotiation_status_3]\n£GFX_democrat §CDemocrat Party§!: [SIA_coalition_negotiation_status_4]\n[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§!: [SIA_coalition_negotiation_status_6]\n§LMinor Parties§!: [SIA_coalition_negotiation_status_9] - [?SIA_minor_parties_coalitioned]/[?SIA_minor_parties_seats_var]\n" #2023 Elections UTN
+ SIA_scenario_3_formation: "£GFX_palang_pracharath §BPalang Pracharath Party§!: [SIA_coalition_negotiation_status_1]\n£GFX_phua_thai §RPheu Thai Party§!: [SIA_coalition_negotiation_status_2]\n£GFX_orange_party_2 §OMove Forward Party§!: [SIA_coalition_negotiation_status_3]\n£GFX_democrat §CDemocrat Party§!: [SIA_coalition_negotiation_status_4]\n[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§!: [SIA_coalition_negotiation_status_6]\n£GFX_kla_tham §GKla Tham Party§!: [SIA_coalition_negotiation_status_12]\n§LMinor Parties§!: [SIA_coalition_negotiation_status_9] - [?SIA_minor_parties_coalitioned]/[?SIA_minor_parties_seats_var]\n" #2027 Elections UTN
  
  
  SIA_change_1_votes: "£GFX_palang_pracharath §BPalang Pracharath Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_2_votes: "£GFX_phua_thai §RPheu Thai Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_3_votes: "£GFX_orange_party_2 §OMove Forward Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_4_votes: "£GFX_democrat §CDemocrat Party§! §LVote§! Change: [?vote_change|=+2]"
- SIA_change_6_votes: "£GFX_bhumjaithai §1Bhumjaithai Party§! §LVote§! Change: [?vote_change|=+2]"
+ SIA_change_6_votes: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_9_votes: "§LMinor Parties§! §LVote§! Change: [?vote_change|=+2]"
  SIA_change_11_votes: "£GFX_united_thai_nation §PUnited Thai Nation Party§! §LVote§! Change: [?vote_change|=+2]"
 
@@ -2916,7 +2830,7 @@
  SIA_ide_independent: "£GFX_FRA_centrist_texticon §LIndependent§!"
  SIA_ide_neoliberal: "£GFX_chartpattana §BNeo§!§Rliberal§!"
  SIA_ide_ptp: "£GFX_phua_thai §RPTP§!"
- SIA_ide_bhumjaithai: "£GFX_bhumjaithai §1BJT§!"
+ SIA_ide_bhumjaithai: "[SIABJTLOGODYNAMIC] §1BJT§!"
  SIA_ide_dp: "£GFX_democrat §CDP§!"
  SIA_ide_mfp: "£GFX_orange_party_2 §OMFP§!"
  SIA_ide_kt: "£GFX_kla_tham §GKT§!"
@@ -2944,7 +2858,7 @@
  SIA_utn_path_tt: "£GFX_united_thai_nation §PUnited Thai Nation Party§!\n§RThe Government won during the Anti-Government Demonstrations§!\n---------------\n\n\n\n\n£GFX_UTN_victorious\n\n\n\n\n\n§gDone that, still doing, and will continue to do.\nTrust in General Prayut to lead Thailand forward.§!"
  SIA_mfp_path_tt: "£GFX_orange_party_2 §OMove Forward Party§!\n§RThe Protestors won during the Anti-Government Demonstrations§!\n---------------\n\n\n\n\n£GFX_mfp_path\n\n\n\n\n\n§gFeaturing even more failures to form government majority.§!"
  SIA_ptp_path_tt: "£GFX_phua_thai §RPheu Thai Party§!\n---------------\n\n\n\n\n£GFX_ptp_path\n\n\n\n\n\n§gThis is an otl reference§!"
- SIA_bhum_path_tt: "£GFX_bhumjaithai §1Bhumjaithai Party§!\n§RThe UTN has collapsed // Pheu Thai stalemated the Cambodian War§!\n---------------\n\n\n\n\n£GFX_bhum_path\n\n\n\n\n\n§gDread it, run from it, Anutin is destined.§!"
+ SIA_bhum_path_tt: "[SIABJTLOGODYNAMIC] §1Bhumjaithai Party§!\n§RThe UTN has collapsed // Pheu Thai stalemated the Cambodian War§!\n---------------\n\n\n\n\n£GFX_bhum_path\n\n\n\n\n\n§gDread it, run from it, Anutin is destined.§!"
 
  #Economic gui 
  SIA_economy_help_tt: "[SIA_economy_help_tt_dyn]"
@@ -3040,7 +2954,7 @@
  area_party_alignment_3: "£GFX_orange_party_2"
  area_party_alignment_3.1: "£GFX_orange_party_3"
  area_party_alignment_4: "£GFX_democrat"
- area_party_alignment_5: "£GFX_bhumjaithai"
+ area_party_alignment_5: "[SIABJTLOGODYNAMIC]"
  area_party_alignment_6: "£GFX_kla_tham"
  area_party_alignment_7: "£GFX_united_thai_nation"
  area_party_alignment_8: "§gMINOR§!"
@@ -3097,7 +3011,111 @@
  #Modifiers
  SIA_fuel_value_temporary_modifier: "Fuel Temporary Growth"
  
+ ## UTN MECHANICS ##
  
+ SIA_leader_title: "Leader"
+ SIA_pirapan_title: "Pirapan"
+ SIA_UTN_leader_portrait_frame_tt: "[SIA_UTN_leader_portrait_tt]"
+ SIA_UTN_leader_prayut: "§LPrayut Chan-O-Cha§! | §YBig Tu§!\n------------\nMonthly §LPrayut's Legacy§!: §G0.35%§!\nMonthly §YParty Cohesion§!: §G2.5%§!"
+ SIA_UTN_leader_pirapan: ""
+ SIA_UTN_leader_suchart: ""
+ SIA_UTN_leader_akanat: ""
+ SIA_UTN_leader_trinuch: ""
+ 
+ 
+ 
+ 
+ 
+ SIA_prayut_legacy_bottom_text: "£GFX_united_thai_nation §LPrayut's Legacy§!:\n§Y[?SIA_prayut_legacy_var]%§!"
+ SIA_change_prayut_legacy_tt: "£GFX_united_thai_nation §LPrayut's Legacy§! will change by [?change_temp|-+2]"
+ SIA_change_prayut_legacy_monthly_tt: "£GFX_united_thai_nation §YMonthly§! §LPrayut's Legacy§! will change by [?change_temp|-+2]"
+ SIA_change_party_cohesion_monthly_tt: "£GFX_united_thai_nation §YMonthly§! §YParty Cohesion§! will change by [?change_temp|-+2]"
+ SIA_UTN_logo_outline_tt: "[SIA_UTN_LOGO_TT]"
+ SIA_UTN_logo_outline_cohesion_tt: "§YParty Cohesion:§! [?SIA_utn_cohesion_var|2]\n--------------\nMonthly Change: [?SIA_utn_cohesion_monthly_var|-+2]"
+ SIA_UTN_logo_outline_prayut_legacy_tt: "§LPrayut's Legacy§! is viewed with [SIA_utn_prayut_legacy_viewed]\n--------------\nMonthly Change: [?SIA_prayut_legacy_monthly_var|-+2]"
+ SIA_prayut_legacy_view_1: "§RScrutiny§!"
+ SIA_prayut_legacy_view_2: "§OApathy§!"
+ SIA_prayut_legacy_view_3: "§GAdmiration§!"
+ SIA_prayut_legacy_view_4: "§CReverence§!"
+ SIA_utn_cohesion_text: "£GFX_united_thai_nation §PUTN§! §YParty Cohesion§!: [?SIA_utn_cohesion_var|2]"
+ SIA_decision_text: "[SIA_UTN_fake_dec_text]"
+ SIA_decision_text_regular: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!"
+ SIA_decision_text_cooldown: "§RON COOLDOWN§!"
+ SIA_button_implement_tt: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!\n\n§YPrerequisites:§!\n£GFX_trigger_yes §YBoth must be true§!:\n  §g-We have at least §L15%§! £GFX_united_thai_nation §YParty Cohesion§!\n  -Is not on §RCooldown§!§!\n\n§YEffects when selected:§!\nThis will take up §L15%§! £GFX_united_thai_nation §YParty Cohesion§!\n\n§gEffects of appointing §C[SIA_UTN_appoint_dynamic]§! to §YSlot [?SIA_UTN_men_selected]§!:\n[SIA_UTN_appoint_effect_tt]\n\nThere will be a cooldown of §R60 days§! before we can appoint another person§!"
+ SIA_button_implement_no_tt: "§gSelected: Slot [?SIA_UTN_men_selected]§! | §YAppoint: [SIA_UTN_appoint_dynamic]§!\n\n§YPrerequisites:§!\n£GFX_trigger_no §YBoth must be true§!:\n  §g-We have at least §L15%§! £GFX_united_thai_nation §YParty Cohesion§!\n  -Is not on §RCooldown§!§!\n\n§YEffects when selected:§!\nThis will take up §L15%§! £GFX_united_thai_nation §YParty Cohesion§!\n\n§gEffects of appointing §C[SIA_UTN_appoint_dynamic]§! to §YSlot [?SIA_UTN_men_selected]§!:\n[SIA_UTN_appoint_effect_tt]\n\nThere will be a cooldown of §R60 days§! before we can appoint another person§!"
+ SIA_party_men_appoint_0: "Pirapan Salirathavibhaga"
+ SIA_party_men_appoint_1: "Suchart Chomklin"
+ SIA_party_men_appoint_2: "Akanat Promphan"
+ SIA_party_men_appoint_3: "Trinuch Thienthong"
+ SIA_party_men_appoint_4: "Prawit Wongsuwan"
+ SIA_party_men_appoint_5: "Donald John Trump"
+ SIA_slot_1_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_1_title]"
+ SIA_slot_2_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_2_title]"
+ SIA_slot_3_title_text: "[SIA_UTN_ALL_THE_PARTYS_MEN_3_title]"
+ SIA_party_man_name_-1: "Vacant"
+ SIA_party_man_name_0: "Pirapan"
+ SIA_party_man_name_1: "Suchart"
+ SIA_party_man_name_2: "Akanat"
+ SIA_party_man_name_3: "Trinuch"
+ SIA_party_man_name_4: "Prawit"
+ SIA_party_man_name_5: "Trump"
+ SIA_utn_fake_dec_timer_days_text: "§Y[?SIA_utn_partys_men_cooldown] days§!"
+ SIA_UTN_partys_men_slot_1_frame_tt: "§YSlot 1§!:\n[SIA_UTN_frame_1_tt]"
+ SIA_UTN_partys_men_slot_2_frame_tt: "§YSlot 2§!:\n[SIA_UTN_frame_2_tt]"
+ SIA_UTN_partys_men_slot_3_frame_tt: "§YSlot 3§!:\n[SIA_UTN_frame_3_tt]"
+ SIA_partys_men_text: "§3All The Party's Men§!"
+ SIA_partys_men_text_tt: "§gHere shows the triumvirate of people who have been appointed by the leader to work diligently for the party. Some are good, some are bad. So appoint them depending on the situation.§!"
+ 
+ SIA_party_man_tt_-1: "Vacant"
+ SIA_party_man_tt_0: "§CPirapan Salirathavibhaga§! - Renewable Energy Advocate\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.03§!\n§Y$energy_farm$§! Construction Speed§!: §G7.50%§!\nMonthly §YParty Cohesion§!: §G0.30%§!"
+ SIA_party_man_tt_1: "§CSuchart Chomklin§! - Chonburi Kingpin\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.06§!\n$MODIFIER_STABILITY_FACTOR$: §G5%§!\nMonthly §LPrayut's Legacy§!: §G0.06%§!\n§YMonthly Fuel Growth§! will change by §G0.12§! in §LEast§!§!"
+ SIA_party_man_tt_2: "§CAkanat Promphan§! - Party Organizer\n\n§YEffects:§!\n§gMonthly §YParty Cohesion§!: §G0.13§!\nMonthly Acceptance of §LNew Normal§!: §G0.14§!\n£boost_popularity_texticon Daily Authoritarian Democratic Support: §G0.03§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: §G5%§!§!"
+ SIA_party_man_tt_3: "§CTrinuch Thienthong§! - Labor Supervisor\n\n§YEffects:§!\n§g$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.07§!\n$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY$: §G3.50%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G4.50%§!\n§YMonthly Fuel Growth§! will change by §G0.14§! in all §YAreas§!§!"
+ SIA_party_man_tt_4: "§CPrawit Wongsuwan§! - Old Guard\n\n§YEffects:§!§g\nMonthly §YParty Cohesion§!: §G0.28§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G0.04§!\nMonthly §PConservative Fervor§!: §G0.45§!\n$battalion_upkeep_factor$: §R+7.5%§!§!"
+ 
+ SIA_party_man_button_tt_0: "§CPirapan Salirathavibhaga§! - Renewable Energy Advocate\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.03§!\n§Y$energy_farm$§! Construction Speed§!: §G7.50%§!\nMonthly §YParty Cohesion§!: §G0.30%§!"
+ SIA_party_man_button_tt_1: "§CSuchart Chomklin§! - Chonburi Kingpin\n\n§YEffects:§!\n§gStarting Tug of War Influence: §O+5%§!\n$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.06§!\n$MODIFIER_STABILITY_FACTOR$: §G5%§!\nMonthly §LPrayut's Legacy§!: §G0.06%§!\n§YYMonthly Fuel Growth§! will change by §G0.12§! in §LEast§!§!"
+ SIA_party_man_button_tt_2: "§CAkanat Promphan§! - Party Organizer\n\n§YEffects:§!\n§gMonthly §YParty Cohesion§!: §G0.13§!\nMonthly Acceptance of §LNew Normal§!: §G0.14§!\n£boost_popularity_texticon Daily Authoritarian Democratic Support: §G0.03§!\n$MODIFIER_POLITICAL_POWER_FACTOR$: §G5%§!§!"
+ SIA_party_man_button_tt_3: "§CTrinuch Thienthong§! - Labor Supervisor\n\n§YEffects:§!\n§g$MODIFIER_POLITICAL_POWER_GAIN$: §R-0.07§!\n$MODIFIER_PRODUCTION_FACTORY_MAX_EFFICIENCY$: §G3.50%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G4.50%§!\n§YMonthly Fuel Growth§! will change by §G0.14§! in all §YAreas§!§!"
+ SIA_party_man_button_tt_4: "§CPrawit Wongsuwan§! - Old Guard\n\n§YEffects:§!§g\nMonthly §YParty Cohesion§!: §G0.28§!\n$MODIFIER_COMMAND_POWER_GAIN$: §G0.04§!\nMonthly §PConservative Fervor§!: §G0.45§!\n$battalion_upkeep_factor$: §R+7.5%§!§!"
+ 
+ 
+ SIA_new_normal_bar_fill_tt: "§7New Normal§! Progression: §Y[?SIA_new_normal_var|2]%§!"
+ SIA_new_normal_bar_fill_tt_delayed: "§YThresholds:§!§L\n100%\n60%\n30%\n15%§!\n-------------------------\n§gThe £GFX_orange_party_2 §OLeftists§! and the £GFX_phua_thai £GFX_democrat §ROppos§!§Cition§! stands united against our administration:\ninsertmodifiers\n\n\nWe have barely any achievements under our belt:\ninsertmodifiers§!"
+ SIA_conservative_fervor_bar_fill_tt: "§5Conservative§! Fervor: §Y[?SIA_conservative_fervor_var|2]%§1"
+ 
+ SIA_tug_of_war_top_text: "§gTug Of War§!"
+ SIA_tug_of_war_pirapan_text: "§YPirapan Salirathavibhaga§!"
+ SIA_tug_of_war_suchart_text: "§YSuchart Chomklin§!"
+ SIA_tug_of_war_status_text: "The §YStatus§! of the §gTug Of War§! is currently:"
+ SIA_tug_of_war_status_grab: "[SIA_utn_tug_of_war_winning]"
+ SIA_tug_of_war_status_tt_grab: "[SIA_utn_tug_of_war_winning_tt]"
+ SIA_tug_of_war_status_pirapan: "§BPirapan Winning§!"
+ SIA_tug_of_war_status_pirapan_tt: "If this continues, §BPirapan§! will §Gwin§! and he will be the §Ycandidate§! for the upcoming elections"
+ SIA_tug_of_war_status_tie: "§RStalemate§!"
+ SIA_tug_of_war_status_tie_tt: "§RNot having a clear winner will give us a major disadvantage in the upcoming elections.\n\nOr worse, a party fracture if a third party hasn't joined us.§!"
+ SIA_tug_of_war_status_suchart: "§PSuchart Winning§!"
+ SIA_tug_of_war_status_suchart_tt: "If this continues, §PSuchart§! will §Gwin§! and he will be the §Ycandidate§! for the upcoming elections"
+ SIA_tug_of_war_pirapan_booster: "When §YPrayut§! steps down, §BPirapan§! will gain a §Gbetter§! §Ystarting advantage§! in the §gTug Of War§!"
+ SIA_tug_of_war_suchart_booster: "When §YPrayut§! steps down, §PSuchart§! will gain a §Gbetter§! §Ystarting advantage§! in the §gTug Of War§!"
+ SIA_tug_of_war_start_tt: "With the §YCambodian War§! now over and General Prayut §Rstepping down§!, an §Rinternal party conflict§! has started between §BPirapan§! and §PSuchart§!\n §g-The Tug of War Mechanic will activate in the £GFX_united_thai_nation §PUTN Party Machine§! as the two individuals fight for influence over the party.§!"
+ SIA_pirapan_boost_tt: "§BPirapan§! has taken the §Cinitiative§! §Y[?SIA_pirapan_booster]§! times, giving him an additional §Y[?boost_temp]%§! influence in the §Ytug of war§!"
+ SIA_suchart_boost_tt: "§PSuchart§! has taken the §Cinitiative§! §Y[?SIA_suchart_booster]§! times, giving him an additional §Y[?boost_temp]%§! influence in the §Ytug of war§!"
+ SIA_tug_of_war_legacy_booster_1: " §g-Additionally, with §YPrayut§! viewed with §CReverence§!, §BPirapan§! has gained an additional §Y15% influence§! at the start§!"
+ SIA_tug_of_war_legacy_booster_2: " §g-Additionally, with §YPrayut§! viewed with §GAdmiration§!, §BPirapan§! has gained an additional §Y15% influence§! at the start§!"
+ SIA_tug_of_war_variable_breakdown: "§B[?SIA_pirapan_influ]§!-§P[?SIA_suchart_influ]§!"
+ SIA_tug_of_war_pirapan_increase: "§BPirapan's§! §YInfluence§! will change by [?influ_change|-+]"
+ SIA_tug_of_war_suchart_increase: "§PSuchart's§! §YInfluence§! will change by [?influ_change|-+]"
+ 
+ SIA_once_again_the_utn_tt: "§LThe brief §Rpower struggle§! in the party has exposed the party's disagreements among each other.\n\n§YThe Party Mechanic§! will transform to monitor the £GFX_united_thai_nation §PUTN's§! §YParty Cohesion§! and must be well maintained in order to avoid §Rpenalties§!.§!"
+ SIA_change_utn_cohesion_tt: "£GFX_united_thai_nation §YParty Cohesion§! will change by [?change_temp|-+2]"
+ SIA_party_cohesion_check_tt: "§YThis policy has some pushback among our party§!"
+ SIA_party_cohesion_check_bad: "§OWarning§!: §gCurrent §YCohesion§! is §Rbelow 50%§!, this will lead to inefficient implementation and will §Rcost§! us the following§!:\n§L§"
+ SIA_party_cohesion_check_good: "§g£GFX_united_thai_nation §PThe Party§! is currently in §Cagreement§!, avoiding us from any maluses§!\n§g§"
+ SIA_utn_cohesion_prayut_legacy_tt: "   -£GFX_united_thai_nation §LPrayut's Legacy§! is viewed with [SIA_utn_prayut_legacy_viewed], giving us the following effect:"
+ SIA_cohesion_color_break_tt: "§!-------------------------------------------"
+ SIA_utn_side_japan: "§gHas chosen @JAP §WJapan§! as the contract partner§!"
+ SIA_utn_side_china: "§gHas chosen @PRC §RChina§! as the contract partner§!"
  
  #Cosmetic
  CAM_thai_occupied_1: "RTARF Administration of Cambodia"

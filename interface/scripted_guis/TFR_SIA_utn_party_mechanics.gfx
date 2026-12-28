@@ -191,6 +191,16 @@ spriteTypes = {
 		texturefile = "gfx/interface/SIA/UTN/utn_agenda_1.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_SIA_top2_icon"
+		texturefile = "gfx/interface/SIA/UTN/top2_icon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_top3_icon"
+		texturefile = "gfx/interface/SIA/UTN/top3_icon.png"
+		legacy_lazy_load = no
+	}
 	progressbartype = {
 		name = "GFX_SIA_UTN_bar_fervor"
 		texturefile1 = "gfx/interface/SIA/UTN/bar_fervor.png"

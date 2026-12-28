@@ -19,6 +19,12 @@ defined_text = {
 		localization_key = SIA_2nd_american_civil_war
 	}
 	text = {
+		trigger = {
+			check_variable = { entry = 4 } #Cambodia Stabilization
+		}
+		localization_key = SIA_cambodia_stabilization
+	}
+	text = {
 		
 	}
 }
@@ -41,6 +47,12 @@ defined_text = {
 			check_variable = { SIA_involved_conflict = 3 } #2acw
 		}
 		localization_key = SIA_2nd_american_civil_war
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 4 } #Cambodia Stabilization
+		}
+		localization_key = SIA_cambodia_stabilization
 	}
 	text = {
 		
@@ -76,6 +88,12 @@ defined_text = {
 		localization_key = SIA_2nd_american_civil_war
 	}
 	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 4 } #Cambodia Stabilization
+		}
+		localization_key = SIA_cambodia_stabilization
+	}
+	text = {
 		localization_key = SIA_no_conflicts_selected
 	}
 }
@@ -98,6 +116,12 @@ defined_text = {
 			check_variable = { SIA_involved_conflict = 3 } #2acw
 		}
 		localization_key = SIA_2nd_american_civil_war_initials
+	}
+	text = {
+		trigger = {
+			check_variable = { SIA_involved_conflict = 4 } #Cambodia Stabilization
+		}
+		localization_key = SIA_cambodia_stabilization_initials
 	}
 	text = {
 		
@@ -144,6 +168,155 @@ defined_text = {
 		localization_key = SIA_2nd_american_civil_war_desc
 	}
 	text = {
+		trigger = {
+			check_variable = { SIA_selected_conflict = 4 } #Cambodia Stabilization
+		}
+		localization_key = SIA_cambodia_stabilization_desc
+	}
+	text = {
 		localization_key = SIA_no_conflicts_selected_desc
+	}
+}
+
+
+#FLORIDA
+defined_text = {
+	name = Dyn_Icon_Florida_366
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 366
+			}
+		}
+		localization_key = "SIA_florida_blue_366"
+	}
+	text = {
+		localization_key = "SIA_florida_red_366"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_935
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 935
+			}
+		}
+		localization_key = "SIA_florida_blue_935"
+	}
+	text = {
+		localization_key = "SIA_florida_red_935"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_936
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 936
+			}
+		}
+		localization_key = "SIA_florida_blue_936"
+	}
+	text = {
+		localization_key = "SIA_florida_red_936"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_937
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 937
+			}
+		}
+		localization_key = "SIA_florida_blue_937"
+	}
+	text = {
+		localization_key = "SIA_florida_red_937"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_938
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 938
+			}
+		}
+		localization_key = "SIA_florida_blue_938"
+	}
+	text = {
+		localization_key = "SIA_florida_red_938"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_939
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 939
+			}
+		}
+		localization_key = "SIA_florida_blue_939"
+	}
+	text = {
+		localization_key = "SIA_florida_red_939"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_940
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 940
+			}
+		}
+		localization_key = "SIA_florida_blue_940"
+	}
+	text = {
+		localization_key = "SIA_florida_red_940"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_1060
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 1060
+			}
+		}
+		localization_key = "SIA_florida_blue_1060"
+	}
+	text = {
+		localization_key = "SIA_florida_red_1060"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_1092
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 1092
+			}
+		}
+		localization_key = "SIA_florida_blue_1092"
+	}
+	text = {
+		localization_key = "SIA_florida_red_1092"
+	}
+}
+defined_text = {
+	name = Dyn_Icon_Florida_1113
+	text = {
+		trigger = {
+			LRA = {
+				controls_state = 1113
+			}
+		}
+		localization_key = "SIA_florida_blue_1113"
+	}
+	text = {
+		localization_key = "SIA_florida_red_1113"
 	}
 }

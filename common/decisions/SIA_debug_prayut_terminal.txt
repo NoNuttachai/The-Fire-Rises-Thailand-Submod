@@ -213,7 +213,7 @@ SIA_debug_prayut_terminal = {
 			has_country_flag = show_pm_list
 		}
 		complete_effect = {
-			add_ideas = SIA_prayut_chan-o-cha_advisor
+			add_ideas = SIA_prayut_chan_o_cha_advisor
 			SIA_change_ideology_pprp = yes
 		}
 	}

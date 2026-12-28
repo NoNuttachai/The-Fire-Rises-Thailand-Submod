@@ -296,6 +296,13 @@ on_actions = {
 				}
 				SIA_update_approval_monthly = yes
 			}
+			if = {
+				limit = {
+					has_country_flag = SIA_utn_party_mech_on
+				}
+				SIA_prayut_legacy_monthly_tick = yes
+				SIA_party_cohesion_monthly_tick = yes
+			}
 		}
 	}
 	on_declare_war = {

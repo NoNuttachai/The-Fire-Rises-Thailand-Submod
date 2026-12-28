@@ -43,4 +43,12 @@ spriteTypes = {
 		name = "GFX_decision_SIA_category_protest"
 		textureFile = "gfx/interface/decisions/SIA_category_protest.png"
 	}
+	spriteType = {
+		name = "GFX_decision_SIA_category_coalition"
+		textureFile = "gfx/interface/decisions/SIA_category_coalition.png"
+	}
+	spriteType = {
+		name = "GFX_decision_SIA_category_elections"
+		textureFile = "gfx/interface/decisions/SIA_category_elections.png"
+	}
 }

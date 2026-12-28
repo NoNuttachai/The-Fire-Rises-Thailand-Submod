@@ -24,10 +24,22 @@ guiTypes = {
 				position = { x = 180 y = 0 }
 				spriteType = "GFX_SIA_box_outline"
 			}
+			iconType = {
+				name = "SIA_UTN_top_button_2_logo"
+				position = { x = 181 y = 0 }
+				spriteType = "GFX_SIA_top2_icon"
+				alwaystransparent = yes
+			}
 			buttonType = {
 				name = "SIA_UTN_top_button_3" #Party Mech
 				position = { x = 346 y = 0 }
 				spriteType = "GFX_SIA_box_outline"
+			}
+			iconType = {
+				name = "SIA_UTN_top_button_3_logo"
+				position = { x = 347 y = 0 }
+				spriteType = "GFX_SIA_top3_icon"
+				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "SIA_UTN_top_button_1_name"
@@ -37,23 +49,6 @@ guiTypes = {
 				text = "Legacy And Cohesion"
 				format = center
 			}
-			instantTextBoxType = {
-				name = "SIA_UTN_top_button_2_name"
-				position = { x = 185 y = 15 }
-				font = "VCR02_14"
-				maxwidth = 130
-				text = "Piraplants vs Sumbies"
-				format = center
-			}
-			instantTextBoxType = {
-				name = "SIA_UTN_top_button_3_name"
-				position = { x = 360 y = 15 }
-				font = "VCR02_14"
-				maxwidth = 130
-				text = "Party Overview"
-				format = center
-			}
-			
 		}
 		containerWindowType = {
 			name = "SIA_utn_mech_1_container"
@@ -106,6 +101,7 @@ guiTypes = {
 				position = { x = 15 y = -2 }
 				spriteType = "GFX_SIA_utn_portrait_frame"
 				scale = 0.6
+				pdx_tooltip = SIA_UTN_leader_portrait_frame_tt
 			}
 			
 			instantTextBoxType = {
@@ -152,11 +148,13 @@ guiTypes = {
 			}
 			instantTextBoxType = {
 				name = "SIA_partys_men_text"
-				position = { x = 130 y = 230 }
+				position = { x = 170 y = 230 }
 				font = "VCR02_16"
-				maxwidth = 250
+				maxwidth = 170
+				maxheight = 20
 				text = SIA_partys_men_text
 				format = center
+				pdx_tooltip = SIA_partys_men_text_tt
 			}
 			
 			iconType = {
@@ -245,7 +243,7 @@ guiTypes = {
 				name = "SIA_utn_fake_dec_disabled" 
 				position = { x = 0 y = 0 }
 				spriteType = "GFX_SIA_utn_fake_decision_bg_disabled"
-				pdx_tooltip = SIA_button_implement_tt
+				pdx_tooltip = SIA_button_implement_no_tt
 			}
 			iconType = {
 				name = "SIA_utn_fake_dec_icon" 
@@ -288,6 +286,7 @@ guiTypes = {
 				name = "SIA_button_implement_disabled"
 				position = { x = 473 y = 9 }
 				spriteType = "GFX_SIA_utn_fake_decision_button_disabled"
+				pdx_tooltip = SIA_button_implement_no_tt
 			}
 			instantTextBoxType = {
 				name = "SIA_decision_text"
@@ -405,11 +404,14 @@ guiTypes = {
 				name = "SIA_new_normal_bar_fill"
 				position = { x = 27 y = 82 }
 				spriteType = "GFX_SIA_UTN_bar_newnormal"
+				pdx_tooltip = SIA_new_normal_bar_fill_tt
+				pdx_tooltip_delayed = SIA_new_normal_bar_fill_tt_delayed
 			}
 			iconType = {
 				name = "SIA_conservative_fervor_bar_fill"
 				position = { x = 100 y = 82 }
 				spriteType = "GFX_SIA_UTN_bar_fervor"
+				pdx_tooltip = SIA_conservative_fervor_bar_fill_tt
 			}
 			iconType = {
 				name = "SIA_party_agenda_outline"

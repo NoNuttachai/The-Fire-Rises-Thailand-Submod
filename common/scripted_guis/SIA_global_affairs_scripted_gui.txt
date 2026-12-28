@@ -25,8 +25,92 @@ scripted_gui = {
 				check_variable = { SIA_selected_conflict = 3 }
 				has_country_flag = SIA_un_florida_intervene
 			}
+			SIA_selected_conflict_special_format_desc_visible = {
+				OR = {
+					AND = {
+						check_variable = { SIA_selected_conflict = 3 }
+						check_variable = { SIA_global_affairs_2acw = 0 }
+					}
+					check_variable = { SIA_selected_conflict = 4 }
+				}
+			}
+			SIA_selected_conflict_desc_visible = { 
+				NOT = {
+					AND = {
+						check_variable = { SIA_selected_conflict = 3 }
+						check_variable = { SIA_global_affairs_2acw = 0 }
+					}
+					check_variable = { SIA_selected_conflict = 4 }
+				}
+			}
 			
-			
+			SIA_cambodia_map_visible = {
+				check_variable = { SIA_selected_conflict = 4 }
+			}
+			#FLORIDA MAP GUI
+			mission_accomplished_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+				LRA = {
+					controls_state = 935
+					controls_state = 936
+					controls_state = 937
+					controls_state = 938
+					controls_state = 939
+					controls_state = 940
+					controls_state = 1060
+					controls_state = 1092
+					controls_state = 1113
+					controls_state = 366
+				}
+			}
+			failure_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+				LRA = {
+					exists = no
+				}
+			}
+			2acw_florida_366_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_935_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_936_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_937_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_938_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_939_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_940_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_1060_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_1092_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
+			2acw_florida_1113_visible = {
+				check_variable = { SIA_selected_conflict = 3 }
+				check_variable = { SIA_global_affairs_2acw = 0 }
+			}
 		}
 
 		effects = {
@@ -51,6 +135,36 @@ scripted_gui = {
 			}
 			conflict_bg = {
 				image = "[GetGlobalAffairConflictIconBG]"
+			}
+			2acw_florida_366 = {
+				image = "[Dyn_Icon_Florida_366]"
+			}
+			2acw_florida_935 = {
+				image = "[Dyn_Icon_Florida_935]"
+			}
+			2acw_florida_936 = {
+				image = "[Dyn_Icon_Florida_936]"
+			}
+			2acw_florida_937 = {
+				image = "[Dyn_Icon_Florida_937]"
+			}
+			2acw_florida_938 = {
+				image = "[Dyn_Icon_Florida_938]"
+			}
+			2acw_florida_939 = {
+				image = "[Dyn_Icon_Florida_939]"
+			}
+			2acw_florida_940 = {
+				image = "[Dyn_Icon_Florida_940]"
+			}
+			2acw_florida_1060 = {
+				image = "[Dyn_Icon_Florida_1060]"
+			}
+			2acw_florida_1092 = {
+				image = "[Dyn_Icon_Florida_1092]"
+			}
+			2acw_florida_1113 = {
+				image = "[Dyn_Icon_Florida_1113]"
 			}
 		}
 	}

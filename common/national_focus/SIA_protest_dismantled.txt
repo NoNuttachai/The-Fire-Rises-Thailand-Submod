@@ -46,7 +46,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 			has_global_flag = USA_american_civil_war_global
@@ -134,7 +134,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -172,7 +172,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -210,7 +210,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -254,7 +254,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -285,7 +285,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -313,7 +313,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -345,7 +345,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -394,7 +394,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -422,7 +422,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -455,7 +455,7 @@ focus_tree = {
 		}
 		available = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -495,7 +495,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -517,7 +517,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -541,7 +541,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -569,7 +569,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -590,7 +590,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -640,7 +640,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -671,7 +671,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -703,7 +703,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -781,7 +781,7 @@ focus_tree = {
 		}
 		available = {
 			has_country_flag = SIA_prayut_cant_do_this
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -812,7 +812,7 @@ focus_tree = {
 		}
 		available = {
 			has_country_flag = SIA_prayut_cant_do_this
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 		}
 		available_if_capitulated = yes
 		
@@ -844,7 +844,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			has_idea = SIA_prayut_chan_o_cha_advisor
 			has_country_flag = SIA_prayut_split
 		}
 		available_if_capitulated = yes

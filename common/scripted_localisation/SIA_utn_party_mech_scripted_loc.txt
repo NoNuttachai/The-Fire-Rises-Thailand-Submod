@@ -89,6 +89,36 @@ defined_text = {
 	}
 }
 defined_text = {
+	name = SIA_UTN_leader_portrait_tt
+	text = { 
+		trigger = {
+			has_idea = SIA_pirapan_salirathavibhaga_hog
+		}
+		localization_key = SIA_UTN_leader_suchart
+	}
+	text = { 
+		trigger = {
+			has_idea = SIA_suchart_chomklin_hog
+		}
+		localization_key = SIA_UTN_leader_pirapan
+	}
+	text = { 
+		trigger = {
+			has_idea = SIA_trinuch_thienthong_hog
+		}
+		localization_key = SIA_UTN_leader_trinuch
+	}
+	text = { 
+		trigger = {
+			has_idea = SIA_akanat_promphan_hog
+		}
+		localization_key = SIA_UTN_leader_akanat
+	}
+	text = { 
+		localization_key = SIA_UTN_leader_prayut
+	}
+}
+defined_text = {
 	name = SIA_UTN_LOGO_TT
 	text = { 
 		trigger = {

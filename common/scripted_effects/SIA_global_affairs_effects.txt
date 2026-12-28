@@ -19,6 +19,13 @@ SIA_add_global_affairs_entry = {
 		add_to_array = { SIA_involved_conflict_array = 3 } #2ACW
 		
 	}
+	else_if = {
+		limit = {
+			check_variable = { entry = 4 }
+		}
+		add_to_array = { SIA_involved_conflict_array = 4 } #2ACW
+		
+	}
 	custom_effect_tooltip = SIA_add_global_affairs_entry_tt
 }
 SIA_remove_global_affairs_entry = {
@@ -40,6 +47,13 @@ SIA_remove_global_affairs_entry = {
 			check_variable = { entry = 3 }
 		}
 		remove_from_array = { SIA_involved_conflict_array = 3 } #2ACW
+		
+	}
+	else_if = {
+		limit = {
+			check_variable = { entry = 4 }
+		}
+		remove_from_array = { SIA_involved_conflict_array = 4 } #2ACW
 		
 	}
 	if = {

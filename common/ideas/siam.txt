@@ -1436,7 +1436,7 @@ ideas = {
 			}
 		}
 		SIA_economic_engine_1 = {
-			picture = GER_victory_in_arabia
+			picture = SIA_stagnating_economy
 			traits = {
 				ZZZ_blank_idea_trait
 			}
@@ -1461,7 +1461,7 @@ ideas = {
 			}
 		}
 		SIA_economic_engine_2 = {
-			picture = GER_victory_in_arabia
+			picture = SIA_stagnating_economy
 			traits = {
 				ZZZ_blank_idea_trait
 			}
@@ -1486,7 +1486,7 @@ ideas = {
 			}
 		}
 		SIA_economic_engine_3 = {
-			picture = GER_victory_in_arabia
+			picture = SIA_stagnating_economy
 			traits = {
 				ZZZ_blank_idea_trait
 			}
@@ -1686,7 +1686,7 @@ ideas = {
 			cancel = {
 				NOT = {
 					OR = {
-						has_idea = SIA_prayut_chan-o-cha_advisor
+						has_idea = SIA_prayut_chan_o_cha_advisor
 						has_idea = SIA_prawit_wongsuwan_hog 
 					}
 				}		 
@@ -2837,7 +2837,7 @@ ideas = {
 		}
 	}
 	head_minister = {
-		SIA_prayut_chan-o-cha_advisor = {
+		SIA_prayut_chan_o_cha_advisor = {
 			name = SIA_prayut_chan-o-cha_char
 			picture = SIA_prayut_chan_o_cha
 			allowed = {
@@ -2847,7 +2847,7 @@ ideas = {
 				head_minister_trigger = yes
 			}
 			visible = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 			}
 			traits = {
 				SIA_ide_pprp

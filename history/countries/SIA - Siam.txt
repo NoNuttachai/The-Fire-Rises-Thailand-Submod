@@ -87,7 +87,7 @@ add_ideas = {
 	SIA_lack_of_the_political_legitimacy
 	SIA_economic_engine_3
 	# Ministers
-	SIA_prayut_chan-o-cha_advisor
+	SIA_prayut_chan_o_cha_advisor
 	SIA_don_pramudwinai_advisor
 	SIA_uttama_saowanayon_advisor
 	SIA_anupong_paochinda_advisor

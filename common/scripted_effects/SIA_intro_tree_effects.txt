@@ -419,17 +419,19 @@ SIA_select_minister_auto_focus = {
 							has_completed_focus = SIA_increase_gulf_of_thailand_extraction
 						}
 					}
+					AND = {
+						NOT = {
+							has_completed_focus = SIA_expand_domestic_refining_capacity
+						}
+						NOT = {
+							has_completed_focus = SIA_invest_in_clean_energy
+						}
+					}
 					NOT = {
 						has_completed_focus = SIA_deal_with_the_oil_crisis
 					}
 					NOT = {
-						has_completed_focus = SIA_expand_domestic_refining_capacity
-					}
-					NOT = {
 						has_completed_focus = SIA_asean_petroleum_agreement_focus
-					}
-					NOT = {
-						has_completed_focus = SIA_invest_in_clean_energy
 					}
 					
 					NOT = {

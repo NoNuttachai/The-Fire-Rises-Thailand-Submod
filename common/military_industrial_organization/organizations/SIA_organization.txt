@@ -52,6 +52,20 @@ SIA_sweden_saab_organization = {
 		}
 	}
 }
+SIA_israel_aerospace_industries_organization = {
+	include = generic_multi_role_aircraft_organization
+	icon = GFX_idea_SIA_iai
+	allowed = {
+		tag = SIA
+	}
+}
+SIA_elbit_systems_organization = {
+	include = generic_multi_role_aircraft_organization
+	icon = GFX_idea_SIA_israel_elbit_systems
+	allowed = {
+		tag = SIA
+	}
+}
 #Tanks MIOs
 SIA_chaiseri_organisation = {
 	include = generic_tank_refurbishment_plant_organization
@@ -71,6 +85,13 @@ SIA_thairung_organisation = {
 SIA_thai_army_ordnance_department = {
 	include = generic_infantry_equipment_organization
 	icon = GFX_idea_SIA_ordnance_department
+	allowed = {
+		tag = SIA
+	}
+}
+SIA_israel_weapon_industries_department = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_SIA_iwi
 	allowed = {
 		tag = SIA
 	}

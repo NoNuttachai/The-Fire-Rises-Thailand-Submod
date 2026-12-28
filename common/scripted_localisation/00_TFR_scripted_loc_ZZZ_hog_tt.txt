@@ -1084,7 +1084,10 @@ defined_text = {
 	text = {
 		trigger = {
 			tag = SIA
-			has_idea = SIA_prayut_chan-o-cha_advisor
+			OR = {
+				has_idea = SIA_prayut_chan_o_cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_utn_hog
+			}
 			NOT = { has_completed_focus = SIA_prayut_triumphant }
 		}
 		localization_key = SIA_hog_prayut_chan
@@ -1093,7 +1096,7 @@ defined_text = {
 		trigger = {
 			tag = SIA
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 			has_completed_focus = SIA_prayut_triumphant
@@ -1104,7 +1107,10 @@ defined_text = {
 	text = {
 		trigger = {
 			tag = SIA
-			has_idea = SIA_prayut_chan_o_cha_utn_hog
+			OR = {
+				has_idea = SIA_prayut_chan_o_cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_utn_hog
+			}
 			has_focus_tree = SIA_2023_utn_focus_tree
 		}
 		localization_key = SIA_hog_prayut_chan_2023

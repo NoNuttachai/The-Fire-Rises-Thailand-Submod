@@ -68,6 +68,15 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		instantTextBoxType = {
+			name = "SIA_selected_conflict_special_format_desc"
+			position = { x = 280 y = 160 }
+			font = "VCR02_12"
+			maxwidth = 210
+			text = SIA_selected_conflict_desc_text
+			format = left
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
 			name = "SIA_selected_conflict_desc"
 			position = { x = 15 y = 145 }
 			font = "VCR02_12"
@@ -77,12 +86,98 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 		
-		
 		buttonType = {
 			name = "2acw_shuffle_button"
 			quadTextureSprite = "GFX_SIA_shuffle_button_2acw"
 			position = { x = 30 y = 115 }
 			pdx_tooltip = SIA_2nd_american_civil_war_switch_tt
+		}
+		
+		containerWindowType = {
+			name = "SIA_cambodia_map_container"
+			iconType = {
+				name = "SIA_cambodia_map"
+				quadTextureSprite = "SIA_cambodia_proxy_map"
+				position = { x = 15 y = 150 }
+				alwaystransparent = yes
+				scale = 0.8
+			}
+		}
+		
+		containerWindowType = {
+			name = "SIA_florida_map_container"
+			iconType = {
+				name = "2acw_florida_366"
+				
+				position = { x = 170 y = 294 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_935"
+				
+				position = { x = 15 y = 173 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_936"
+				
+				position = { x = 57 y = 175 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_937"
+				
+				position = { x = 138 y = 184 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_938"
+				
+				position = { x = 133 y = 211 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_939"
+				
+				position = { x = 177 y = 217 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_940"
+				
+				position = { x = 152 y = 272 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_1060"
+				
+				position = { x = 187 y = 280 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_1092"
+				
+				position = { x = 150 y = 350 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "2acw_florida_1113"
+				
+				position = { x = 155 y = 275 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "mission_accomplished"
+				quadTextureSprite = "SIA_florida_mission_accomplished"
+				position = { x = 10 y = 270 }
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "failure"
+				quadTextureSprite = "SIA_florida_failure"
+				position = { x = 25 y = 260 }
+				alwaystransparent = yes
+			}
 		}
 		
 	}

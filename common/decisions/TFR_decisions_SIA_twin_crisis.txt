@@ -34,6 +34,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			NOT = { check_variable = { SIA_auto_style = 0 } }
 			has_completed_focus = SIA_the_two_ministers
+			has_country_flag = SIA_auto_minister_focus_on
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -50,6 +51,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			NOT = { check_variable = { SIA_auto_style = 1 } }
 			has_completed_focus = SIA_the_two_ministers
+			has_country_flag = SIA_auto_minister_focus_on
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -66,6 +68,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			NOT = { check_variable = { SIA_tc_prio = 1 } }
 			has_completed_focus = SIA_the_two_ministers
+			has_country_flag = SIA_auto_minister_focus_on
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -82,6 +85,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			NOT = { check_variable = { SIA_tc_prio = 2 } }
 			has_completed_focus = SIA_the_two_ministers
+			has_country_flag = SIA_auto_minister_focus_on
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -98,6 +102,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			NOT = { check_variable = { SIA_tc_prio = 0 } }
 			has_completed_focus = SIA_the_two_ministers
+			has_country_flag = SIA_auto_minister_focus_on
 		}
 		ai_will_do = { factor = 1 }
 		
@@ -113,6 +118,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			has_completed_focus = SIA_the_two_ministers
+			has_country_flag = SIA_auto_minister_focus_on
 		}
 		cost = 30
 		ai_will_do = { factor = 1 }
@@ -311,6 +317,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_oil_diplomacy
 			has_completed_focus = SIA_thailand_petrol_diplomacy
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 		targets = {
 			SOV
@@ -348,6 +355,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_oil_diplomacy
 			has_completed_focus = SIA_opportunities_in_africa
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 		targets = {
 			ALG
@@ -428,6 +436,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			check_variable = { SIA_african_oil_deal = 1 }
 			has_completed_focus = SIA_opportunities_in_africa
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 		targets = {
 			ALG
@@ -482,8 +491,10 @@ SIA_twin_crisis_cat = {
 		icon = GFX_decision_generic_oil
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
-			has_country_flag = SIA_oil_diplomacy country_exists = US
+			has_country_flag = SIA_oil_diplomacy 
+			country_exists = US
 			has_completed_focus = SIA_thailand_petrol_diplomacy
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 		targets = {
 			USA
@@ -523,7 +534,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_oil_diplomacy 
 			country_exists = KAZ
-			has_completed_focus = SIA_thailand_petrol_diplomacy
+			has_completed_focus = SIA_thailand_petrol_diplomacyhas_country_flag = SIA_oil_crisis_ongoing
 		}
 		targets = {
 			KAZ
@@ -565,7 +576,7 @@ SIA_twin_crisis_cat = {
 		}
 		visible = {
 			has_country_flag = SIA_saudi_civil_war_no_intervention
-			
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 		targets = {
 			PER
@@ -618,7 +629,7 @@ SIA_twin_crisis_cat = {
 		available = { has_country_flag = SIA_oil_crisis_ongoing }
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
-			
+			has_country_flag = SIA_oil_crisis_ongoing
 			has_completed_focus = SIA_deal_with_the_oil_crisis
 		}
 
@@ -662,6 +673,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
 			has_completed_focus = SIA_expand_domestic_refining_capacity
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 
 		ai_will_do = { factor = 1 }
@@ -724,6 +736,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
 			has_completed_focus = SIA_expand_domestic_refining_capacity
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 
 		ai_will_do = { factor = 1 }
@@ -783,6 +796,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
 			has_completed_focus = SIA_invest_in_clean_energy
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 
 		ai_will_do = { factor = 1 }
@@ -847,6 +861,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_synthetic_gas_initiative
 			has_completed_focus = SIA_invest_in_clean_energy
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 
 		ai_will_do = { factor = 1 }
@@ -903,6 +918,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_deal_with_the_oil_crisis
 			has_completed_focus = SIA_invest_in_clean_energy
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 
 		ai_will_do = { factor = 1 }
@@ -973,6 +989,7 @@ SIA_twin_crisis_cat = {
 		visible = {
 			has_country_flag = SIA_oil_diplomacy
 			has_completed_focus = SIA_thailand_petrol_diplomacy
+			has_country_flag = SIA_oil_crisis_ongoing
 		}
 		fire_only_once = yes
 		targets = {
@@ -999,7 +1016,10 @@ SIA_twin_crisis_cat = {
 	}
 	SIA_demonstrate_infront_of_the_ministry_of_energy = {
 		available = { has_completed_focus = SIA_organize_fuel_protests }
-		visible = { has_completed_focus = SIA_organize_fuel_protests }
+		visible = { 
+			has_completed_focus = SIA_organize_fuel_protests 
+			has_country_flag = SIA_oil_crisis_ongoing
+		}
 		cost = 20
 		fire_only_once = yes
 		ai_will_do = { factor = 1 }

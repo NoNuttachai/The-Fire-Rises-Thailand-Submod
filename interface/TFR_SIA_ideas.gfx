@@ -66,6 +66,10 @@ spriteTypes = {
 		name = "GFX_idea_SIA_conservative_revolution"
 		textureFile = "gfx/interface/ideas/SIA/SIA_conservative_revolution.png"
 	}
+	spriteType = {
+		name = "GFX_idea_SIA_stagnating_economy"
+		textureFile = "gfx/interface/ideas/SIA/SIA_stagnating_economy.png"
+	}
 	# Advisors
 	spriteType = {
 		name = "GFX_idea_SIA_anupong_paochinda"
@@ -344,7 +348,18 @@ spriteTypes = {
 		name = "GFX_idea_marsun"
 		texturefile = "gfx/interface/mios/MIO_marsun.dds"
 	}
-	
+	spriteType = {
+		name = "GFX_idea_SIA_iwi"
+		texturefile = "gfx/interface/mios/mio_iwi.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SIA_iai"
+		texturefile = "gfx/interface/mios/mio_iai.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SIA_israel_elbit_systems"
+		texturefile = "gfx/interface/mios/MIO_israel_elbit_systems.dds"
+	}
 	#for paths in bookmark
 	spriteType = {
 		name = "GFX_path_utn_icon"

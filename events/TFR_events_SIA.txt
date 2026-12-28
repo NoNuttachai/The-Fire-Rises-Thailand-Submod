@@ -578,7 +578,7 @@ country_event = { #Prayut leaves temporarily
     desc = thai_prayut.1.d
 	picture = GFX_report_prawit_caretaker
 	trigger = {
-		has_idea = SIA_prayut_chan-o-cha_advisor
+		has_idea = SIA_prayut_chan_o_cha_advisor
 		has_completed_focus = SIA_prayut_triumphant
 	}
 	is_triggered_only = yes
@@ -592,7 +592,7 @@ country_event = { #Prayut leaves temporarily
         name = thai_prayut.1.a 
 		complete_national_focus = SIA_prawits_caretaker
 		focus_unlock = yes
-		remove_ideas = SIA_prayut_chan-o-cha_advisor
+		remove_ideas = SIA_prayut_chan_o_cha_advisor
 		add_ideas = SIA_prawit_wongsuwan_hog
 		set_country_flag = SIA_prawit_caretaker
     }
@@ -608,7 +608,7 @@ country_event = { #Prawit Caretaker ends
     option = {
         name = thai_prayut.2.a 
 		remove_ideas = SIA_prawit_wongsuwan_hog
-		add_ideas = SIA_prayut_chan-o-cha_advisor
+		add_ideas = SIA_prayut_chan_o_cha_advisor
 		country_event = { id = thai_prayut.3 days = 10 }
     }
 }
@@ -628,7 +628,7 @@ country_event = { #Prayut splits from the PPRP and joins UTN
 		custom_effect_tooltip = thai_prayut_3_tt
 		complete_national_focus = SIA_no_hard_feelings
 		swap_ideas = {
-			remove_idea = SIA_prayut_chan-o-cha_advisor
+			remove_idea = SIA_prayut_chan_o_cha_advisor
 			add_idea = SIA_prayut_chan_o_cha_utn_hog
 		}
 		set_party_name = {
@@ -1306,7 +1306,7 @@ country_event = { # 2023 Elections start
 		#Prayut Government Performance Check
 		if = {
 			limit = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 			}
 			if = { #Covid Performance
 				limit = { #Isolated
@@ -2676,7 +2676,7 @@ country_event = {
 			id = SIA_power_balance
 			value = -0.05
 		}
-		remove_ideas = SIA_prayut_chan-o-cha_advisor
+		remove_ideas = SIA_prayut_chan_o_cha_advisor
 		if = {
 			limit = {
 				has_idea = SIA_state_of_emergency
@@ -3179,7 +3179,7 @@ country_event = {
 						SIA_songkran_post_covid = 0
 					}
 					OR = {
-						has_idea = SIA_prayut_chan-o-cha_advisor
+						has_idea = SIA_prayut_chan_o_cha_advisor
 						has_idea = SIA_prayut_chan_o_cha_utn_hog
 					}   
 				}
@@ -3307,7 +3307,7 @@ country_event = {
 	fire_only_once = yes
 	is_triggered_only = yes
 	trigger = {
-		has_idea = SIA_prayut_chan-o-cha_advisor
+		has_idea = SIA_prayut_chan_o_cha_advisor
 	}
     option = {
         name = thai_events.62.a
@@ -4043,6 +4043,7 @@ country_event = {
 				ruling_only = yes
 			}
 		}
+		tag = SIA
 	}
 	picture = GFX_report_united_nations_flag
     option = {
@@ -4057,6 +4058,7 @@ country_event = {
     desc = thai_events.109.d
 	trigger = {
 		has_global_flag = USA_american_civil_war_global
+		tag = SIA
 	}
 	fire_only_once = yes
 	picture = GFX_report_lady_liberty
@@ -4093,10 +4095,64 @@ country_event = {
 		ISR = {
 			has_war = yes
 		}
+		tag = SIA
 	}
     option = {
         name = thai_events.111.a
 		set_temp_variable = { entry = 2 }
+		SIA_add_global_affairs_entry = yes
+	}
+}
+country_event = { 
+    id = thai_events.112 #Global Affairs - Florida intervention success
+    title = thai_events.112.t
+    desc = thai_events.112.d
+	is_triggered_only = yes
+	picture = GFX_report_united_nations_flag
+	
+    option = {
+        name = thai_events.112.a
+		army_experience = 25
+		custom_effect_tooltip = thai_events_112_tt
+		hidden_effect = {
+			division_template = {
+				name = "Thai United Nations Peacekeeping Force"
+
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+					marine = { x = 0 y = 3 }
+
+					spaa_brigade = { x = 1 y = 0 }
+					spaa_brigade = { x = 1 y = 1 }
+					light_mechanized = { x = 1 y = 2 }
+					light_mechanized = { x = 1 y = 3 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+			1505 = {
+				create_unit = {
+					division = "name = \"Thai United Nations Peacekeeping Force\" division_template = \"Thai United Nations Peacekeeping Force\" start_experience_factor = 1"
+					owner = SIA
+					count = 2
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+}
+country_event = { 
+    id = thai_events.113 #Global Affairs - Cambodia Stabilization
+    title = thai_events.113.t
+    desc = thai_events.113.d
+	is_triggered_only = yes
+	
+    option = {
+        name = thai_events.113.a
+		set_temp_variable = { entry = 4 }
 		SIA_add_global_affairs_entry = yes
 	}
 }

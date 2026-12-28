@@ -210,12 +210,6 @@ spriteTypes = {
 	}
 	
 	spriteType = {
-		name = "GFX_SIA_utn_party_mech_prayut"
-		texturefile = "gfx/texticons/banners/deccat/SIA_utn_party_mech_prayut.png"
-		legacy_lazy_load = no
-	}
-	
-	spriteType = {
 		name = "GFX_SIA_party_mech_2027"
 		texturefile = "gfx/texticons/banners/deccat/SIA_utn_party_mech_2027.png"
 		legacy_lazy_load = no
@@ -488,6 +482,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_bhumjaithai"
 		texturefile = "gfx/texticons/SIA_BJT_weed.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_bhumjaithai_2"
+		texturefile = "gfx/texticons/SIA_BJT_2.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {

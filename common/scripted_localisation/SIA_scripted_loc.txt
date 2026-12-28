@@ -231,7 +231,7 @@ defined_text = {
 	text = {
 		trigger = {
 			OR = {
-				has_idea = SIA_prayut_chan-o-cha_advisor
+				has_idea = SIA_prayut_chan_o_cha_advisor
 				has_idea = SIA_prayut_chan_o_cha_utn_hog
 			}
 		}
@@ -398,5 +398,18 @@ defined_text = {
 	}
 	text = {
 		localization_key = SIA_tc_focus_nothing_text
+	}
+}
+defined_text = {
+	name = SIABJTLOGODYNAMIC
+	text = {
+		trigger = {
+			#date > 2025.4.22
+			has_country_flag = bjt_logo_new
+		}
+		localization_key = SIA_bjt_2_texticon
+	}
+	text = {
+		localization_key = SIA_bjt_texticon
 	}
 }

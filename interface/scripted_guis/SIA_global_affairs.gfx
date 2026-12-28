@@ -56,6 +56,11 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	spriteType = {
+		name = "SIA_involved_conflict_4"
+		texturefile = "gfx/interface/decisions/USA/category/USA_civil_war.png" 
+		legacy_lazy_load = no
+	}
+	spriteType = {
 		name = "SIA_involved_conflict_bg_1"
 		textureFile = "gfx/interface/SIA/global_affairs/SAU_civil_war.png"
 		legacy_lazy_load = no
@@ -68,6 +73,132 @@ spriteTypes = {
 	spriteType = {
 		name = "SIA_involved_conflict_bg_3"
 		textureFile = "gfx/interface/SIA/global_affairs/USA_civil_war.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_involved_conflict_bg_4"
+		textureFile = "gfx/interface/SIA/global_affairs/USA_civil_war.png"
+		legacy_lazy_load = no
+	}
+	
+	#CAMBODIA MAP
+	spriteType = {
+		name = "SIA_cambodia_proxy_map"
+		textureFile = "gfx/interface/SIA/global_affairs/cambodia_proxy_map.png"
+		legacy_lazy_load = no
+	}
+	# FLORIDA MAP
+	spriteType = {
+		name = "SIA_florida_mission_accomplished"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/mission_accomplished.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_failure"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/failure.png"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "SIA_florida_blue_366"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_366.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_935"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_935.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_936"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_936.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_937"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_937.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_938"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_938.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_939"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_939.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_940"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_940.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_1060"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_1060.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_1092"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_1092.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_blue_1113"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/blue_1113.png"
+		legacy_lazy_load = no
+	}
+	
+	#Red
+	spriteType = {
+		name = "SIA_florida_red_366"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_366.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_935"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_935.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_936"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_936.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_937"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_937.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_938"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_938.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_939"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_939.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_940"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_940.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_1060"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_1060.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_1092"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_1092.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "SIA_florida_red_1113"
+		textureFile = "gfx/interface/SIA/global_affairs/florida/red_1113.png"
 		legacy_lazy_load = no
 	}
 }

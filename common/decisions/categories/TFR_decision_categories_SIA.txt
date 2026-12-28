@@ -69,7 +69,7 @@ SIA_balance_of_power_category = {
 	}
 }
 SIA_parliament_elections = {
-	icon = GFX_decision_cat_SIA_parliament
+	icon = GFX_decision_SIA_category_elections
 
 	priority = 7
 	allowed = {
@@ -112,7 +112,7 @@ SIA_twin_crisis_cat = {
 }
 SIA_global_affairs_cat = {
 	icon = GFX_decision_SIA_category_global_affairs
-	priority = 6
+	priority = 9999
 	allowed = {
 		original_tag = SIA
 		
@@ -147,7 +147,7 @@ SIA_utn_not_the_same_as_before = {
 		original_tag = SIA
 	}
 	visible = {
-		#has_country_flag = SIA_utn_party_mech_on
+		has_country_flag = SIA_utn_party_mech_on
 	}
 	visible_when_empty = yes
 	scripted_gui = SIA_utn_not_the_same_as_before_scripted_gui
@@ -194,7 +194,7 @@ SIA_gaw_category = {
 	visible_when_empty = yes
 }
 SIA_government_coalition_formation = {
-	icon = GFX_decision_cat_SIA_parliament
+	icon = GFX_decision_SIA_category_coalition
 
 	priority = 7
 	allowed = {
