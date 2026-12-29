@@ -1,0 +1,20 @@
+
+SIA_bjt_fadetoblue = {
+	SIA_freebie_to_institution = {
+		icon = generic_crisis
+		
+		allowed = {
+			tag = SIA
+		}
+		available = {
+			
+		}
+		visible = {
+			
+		}
+		complete_effect = {
+		   set_temp_variable = { control_target_temp = 1 }
+		   BJT_add_to_total = yes
+		}
+	}
+}

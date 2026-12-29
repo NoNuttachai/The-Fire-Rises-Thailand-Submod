@@ -71,6 +71,42 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	spriteType = {
+		name = "GFX_SIA_BJT_advisor_1"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/west.png"
+		noOfFrames = 4
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_2"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/north.png"
+		noOfFrames = 4
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_3"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/northeast.png"
+		noOfFrames = 4
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_4"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/center.png"
+		noOfFrames = 4
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_5"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/east.png"
+		noOfFrames = 4
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_advisor_6"
+		texturefile = "gfx/interface/SIA/BJT/House/advisor/south.png"
+		noOfFrames = 4
+		transparencecheck = yes
+	}
+	spriteType = {
 		name = "GFX_SIA_BJT_texticon_akanat"
 		texturefile = "gfx/interface/SIA/BJT/House/advisor/texticon/akanat_ti.png"
 		legacy_lazy_load = no
@@ -152,12 +188,42 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_senate_5"
-		texturefile = "gfx/interface/SIA/BJT/Senate/senate_nec.png"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_ect.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_SIA_BJT_senate_6"
 		texturefile = "gfx/interface/SIA/BJT/Senate/senate_ombudsman.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_transparent_1"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_constitution_court_transparent.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_transparent_2"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_nhrc_transparent.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_transparent_3"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_nacc_transparent.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_transparent_4"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_sac_transparent.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_transparent_5"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_ect_transparent.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SIA_BJT_senate_transparent_6"
+		texturefile = "gfx/interface/SIA/BJT/Senate/senate_ombudsman_transparent.png"
 		legacy_lazy_load = no
 	}
 	

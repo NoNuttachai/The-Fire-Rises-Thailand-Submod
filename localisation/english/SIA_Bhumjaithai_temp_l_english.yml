@@ -149,6 +149,44 @@
  Newin_name: "Newin Chidchob"
  Anutin_name: "Anutin Charnvirakul"
  
+ BJT_icon_tt: "[GetInstitutionName]"
+ BJT_institution_1: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_senate_1\n\n\n\n\n\ntest"
+ BJT_institution_2: "National Human Rights Commission\n\n\n\n\n£GFX_SIA_BJT_senate_2\n\n\n\n\n\ntest"
+ BJT_institution_3: "National Anti-Corruption Commission\n\n\n\n\n£GFX_SIA_BJT_senate_3\n\n\n\n\n\ntest"
+ BJT_institution_4: "State Audit Commission\n\n\n\n\n£GFX_SIA_BJT_senate_4\n\n\n\n\n\ntest"
+ BJT_institution_5: "Office of the Election Commission\n\n\n\n\n£GFX_SIA_BJT_senate_5\n\n\n\n\n\ntest"
+ BJT_institution_6: "Office of the Ombudsman\n\n\n\n\n£GFX_SIA_BJT_senate_6\n\n\n\n\n\ntest"
+ 
+ BJT_institution_keycontrol_tt: "[Getnameandnumber]"
+ BJT_institution_tt_1: "Constitutional Court\n§Y[?BJT_s_control_area_v:control_count]/9§!"
+ BJT_institution_tt_2: "NHRC\n§Y[?BJT_s_control_area_v:control_count]/7§!"
+ BJT_institution_tt_3: "NACC\n§Y[?BJT_s_control_area_v:control_count]/9§!"
+ BJT_institution_tt_4: "SAC\n§Y[?BJT_s_control_area_v:control_count]/7§!"
+ BJT_institution_tt_5: "NEC\n§Y[?BJT_s_control_area_v:control_count]/7§!"
+ BJT_institution_tt_6: "Ombudsman\n§Y[?BJT_s_control_area_v:control_count]/3§!"
+ 
+ leadership_icons_tt: "[getleader_tooltip]"
+ BJT_leadership_tt_1: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_varawut\n\n\n\n\n\ntest"
+ BJT_leadership_tt_2: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_santi\n\n\n\n\n\ntest"
+ BJT_leadership_tt_3: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_siripong\n\n\n\n\n\ntest"
+ BJT_leadership_tt_4: "[Get_central_leader]"
+ BJT_leadership_tt_4A: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_sihasak\n\n\n\n\n\ntest"
+ BJT_leadership_tt_4B: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_ekniti\n\n\n\n\n\ntest"
+ BJT_leadership_tt_4C: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_akanat\n\n\n\n\n\ntest"
+ BJT_leadership_tt_4D: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_sabida\n\n\n\n\n\ntest"
+ BJT_leadership_tt_5: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_suchart\n\n\n\n\n\ntest"
+ BJT_leadership_tt_6: "[Get_south_leader]"
+ BJT_leadership_tt_6A: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_suphon_phiphat\n\n\n\n\n\ntest"
+ BJT_leadership_tt_6B: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_texticon_suphon_phiphat\n\n\n\n\n\ntest"
+ 
+ BJT_house_leadership_text: "[getpercentage_of_leader_control]"
+ BJT_house_leadership_1: "[?BJT_house_leader_view_v:leader_control|0-+%]"
+ BJT_house_leadership_2: "[?BJT_house_leader_view_v:leader_control|0-+%]"
+ BJT_house_leadership_3: "[?BJT_house_leader_view_v:leader_control|0-+%]"
+ BJT_house_leadership_4: "[?BJT_house_leader_view_v:leader_control|0-+%]"
+ BJT_house_leadership_5: "[?BJT_house_leader_view_v:leader_control|0-+%]"
+ BJT_house_leadership_6: "[?BJT_house_leader_view_v:leader_control|0-+%]"
+ 
  #inlay window
  BJT_role: "Fade to Blue"
  BJT_focus_apply: "Apply"
@@ -197,4 +235,7 @@
  
  #decision_ category
  SIA_bjt_fadetoblue: "Fade to Blue"
- SIA_bjt_fadetoblue_desc: "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+ SIA_bjt_fadetoblue_desc: "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+ 
+ #decision
+ SIA_freebie_to_institution: "Freebie pie"

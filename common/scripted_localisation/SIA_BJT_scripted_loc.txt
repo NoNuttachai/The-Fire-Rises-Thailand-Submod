@@ -174,3 +174,77 @@
 			localization_key = GFX_SIA_BJT_Anutin_default
 		}
 	}
+	defined_text = {
+	    name = GetInstitutionName
+		text = {
+			trigger = {
+			}
+			localization_key = BJT_institution_[?BJT_s_control_area_v]
+		}
+	}
+	defined_text = {
+	    name = Getnameandnumber
+		text = {
+		    trigger = {
+			}
+			localization_key = BJT_institution_tt_[?BJT_s_control_area_v]
+		}
+	}
+	defined_text = {
+	    name = getleader_tooltip
+		text = {
+		    trigger = {
+			}
+			localization_key = BJT_leadership_tt_[?BJT_house_leader_view_v]
+		}
+	}
+	defined_text = {
+	    name = getpercentage_of_leader_control
+		text = {
+		    trigger = {
+			}
+			localization_key = BJT_house_leadership_[?BJT_house_leader_view_v]
+		}
+	}
+	defined_text = {
+	    name = Get_central_leader
+		text = {
+		    trigger = {
+			   has_country_flag = sihasak_enabled
+			}
+			localization_key = BJT_leadership_tt_4A
+		}
+		text = {
+		    trigger = {
+			   has_country_flag = ekniti_enabled
+			}
+			localization_key = BJT_leadership_tt_4B
+		}
+		text = {
+		    trigger = {
+			   has_country_flag = akanat_enabled
+			}
+			localization_key = BJT_leadership_tt_4C
+		}
+		text = {
+		    trigger = {
+			   has_country_flag = sabida_enabled
+			}
+			localization_key = BJT_leadership_tt_4D
+		}
+	}
+	defined_text = {
+	    name = Get_south_leader
+		text = {
+		    trigger = {
+			   has_country_flag = phiphat_enabled
+			}
+			localization_key = BJT_leadership_tt_6A
+		}
+		text = {
+		    trigger = {
+			   has_country_flag = suphon_enabled
+			}
+			localization_key = BJT_leadership_tt_6B
+		}
+	}

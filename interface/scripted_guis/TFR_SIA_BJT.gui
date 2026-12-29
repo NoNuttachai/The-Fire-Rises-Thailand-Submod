@@ -2,16 +2,28 @@ guiTypes = {
 	containerWindowType = {
 		name = "SIA_Fade_to_Blue_mechanics_container"
 		clipping = no
-		
+		#House part
+		buttonType = {
+			name = "BJT_focus_left" 
+			position = { x = 55 y = -550 }
+			spriteType = "GFX_SIA_BJT_left_arrow"
+			scale = 0.75
+		}
+		buttonType = {
+			name = "BJT_focus_right" 
+			position = { x = 420 y = -550 }
+			spriteType = "GFX_SIA_BJT_right_arrow"
+			scale = 0.75
+		}
 		iconType = {
 			name = "Newin_Advisor"
-			position = { x = 375 y = -410 }
+			position = { x = 375 y = -500 }
 			spriteType = "GFX_SIA_BJT_Newin_texticon"
 			scale = 0.7
 		}
         instantTextboxType = {
 			name = "newin_title_gui"
-			position = { x = 355 y = -250 }
+			position = { x = 355 y = -340 }
 			maxWidth = 167
 			maxHeight = 43
 			format = center
@@ -20,27 +32,84 @@ guiTypes = {
 		}
 		iconType = {
 			name = "Anutin_Advisor"
-			position = { x = 15 y = -410 }
+			position = { x = 15 y = -500 }
 			scale = 0.7
 		}
         instantTextboxType = {
 			name = "anutin_title_gui"
-			position = { x = -5 y = -250 }
+			position = { x = -5 y = -340 }
 			maxWidth = 167
 			maxHeight = 43
 			format = center
 			font = "VCR02_10"
 			text = "Anutin_name"
 		}
+		gridboxType = {
+		    name = "BJT_house_leaders"
+			position = { x = 0 y = 0 }
+		}
+		#Senator
 		iconType = {
 			name = "monkolit_circle"
-			position = { x = 15 y = -410 }
+			position = { x = 20 y = -480 }
 			spriteType = "GFX_SIA_BJT_blue_Mongkol"
+			scale = 0.75
 		}
 		iconType = {
 			name = "nantana_circle"
-			position = { x = 375 y = -410 }
+			position = { x = 350 y = -480 }
 			spriteType = "GFX_SIA_BJT_independent_nantana"
+			scale = 0.75
+		}
+		gridboxType = {
+		    name = "BJT_institutions"
+			position = { x = 0 y = 0 }
+		}
+	}
+	containerWindowType = {
+		name = "institution_window"
+		clipping = no
+		position = { x = 0 y = 0 }
+		
+		iconType = {
+			name = "BJT_institution_icon"
+			spriteType = "GFX_SIA_BJT_senate_1"
+			pdx_tooltip = BJT_icon_tt
+			clicksound = click_ok
+			oversound = ui_menu_over
+			scale = 0.6
+		}
+        instantTextboxType = {
+			name = "BJT_institution_text"
+			maxWidth = 167
+			maxHeight = 43
+			format = center
+			font = "VCR02_18"
+			text = "BJT_institution_keycontrol_tt"
+			scale = 0.6
+			pdx_tooltip = BJT_icon_tt
+		}
+	}
+	containerWindowType = {
+		name = "leadership_view"
+		clipping = no
+		position = { x = 0 y = 0 }
+		
+		iconType = {
+			name = "BJT_leadership_icons"
+			spriteType = "GFX_SIA_BJT_senate_1"
+			pdx_tooltip = leadership_icons_tt
+			clicksound = click_ok
+			oversound = ui_menu_over
+		}
+        instantTextboxType = {
+			name = "BJT_leadership_text"
+			maxWidth = 30
+			maxHeight = 43
+			format = center
+			font = "VCR02_16"
+			text = "BJT_house_leadership_text"
+			pdx_tooltip = leadership_icons_tt
 		}
 	}
 	containerWindowType = {

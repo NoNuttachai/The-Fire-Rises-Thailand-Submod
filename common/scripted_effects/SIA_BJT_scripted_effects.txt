@@ -31,5 +31,156 @@ set_up_fadetoblue = {
 			   set_variable = { SIA_fadetoblue_opposition_dp_drift_var = 0.05 }
 			   set_variable = { SIA_fadetoblue_drift_defence_factor_var = -0.25 }
 			   set_variable = { SIA_fadetoblue_stability_weekly_factor_var = -0.01 }
+			   setup_institution_control = yes
+			   BJT_house_thing = yes
+			   set_country_flag = sihasak_enabled
+			   set_country_flag = phiphat_enabled 
 			}
+}
+
+setup_institution_control = {
+        #Senate
+        clear_array = BJT_senate_area_control
+		clear_array = BJT_institution_icon_x
+		clear_array = BJT_institution_icon_y
+		clear_array = BJT_institution_text_x
+		clear_array = BJT_institution_text_y
+		
+		add_to_array = { BJT_senate_area_control = 1 }
+		add_to_array = { BJT_institution_icon_x = 30 }
+		add_to_array = { BJT_institution_icon_y = -330 }
+		add_to_array = { BJT_institution_text_x = 35 }
+		add_to_array = { BJT_institution_text_y = -325 }
+		
+		add_to_array = { BJT_senate_area_control = 2 }
+		add_to_array = { BJT_institution_icon_x = 290 }
+		add_to_array = { BJT_institution_icon_y = -330 }
+		add_to_array = { BJT_institution_text_x = 295 }
+		add_to_array = { BJT_institution_text_y = -305 }
+		
+		add_to_array = { BJT_senate_area_control = 3 }
+		add_to_array = { BJT_institution_icon_x = 30 }
+		add_to_array = { BJT_institution_icon_y = -230 }
+		add_to_array = { BJT_institution_text_x = 35 }
+		add_to_array = { BJT_institution_text_y = -205 }
+		
+		add_to_array = { BJT_senate_area_control = 4 }
+		add_to_array = { BJT_institution_icon_x = 290 }
+		add_to_array = { BJT_institution_icon_y = -230 }
+		add_to_array = { BJT_institution_text_x = 295 }
+		add_to_array = { BJT_institution_text_y = -205 }
+		
+		add_to_array = { BJT_senate_area_control = 5 }
+		add_to_array = { BJT_institution_icon_x = 30 }
+		add_to_array = { BJT_institution_icon_y = -130 }
+		add_to_array = { BJT_institution_text_x = 35 }
+		add_to_array = { BJT_institution_text_y = -105 }
+		
+		add_to_array = { BJT_senate_area_control = 6 }
+		add_to_array = { BJT_institution_icon_x = 290 }
+		add_to_array = { BJT_institution_icon_y = -130 }
+		add_to_array = { BJT_institution_text_x = 295 }
+		add_to_array = { BJT_institution_text_y = -105 }
+		
+		#House
+}
+
+BJT_house_thing = {
+        clear_array = BJT_house_leader_control
+        clear_array = BJT_leadership_icons_x
+        clear_array = BJT_leadership_icons_y
+        clear_array = BJT_leadership_text_x
+        clear_array = BJT_leadership_text_y
+
+        add_to_array = { BJT_house_leader_control = 1 }
+		add_to_array = { BJT_leadership_icons_x = 140 }
+		add_to_array = { BJT_leadership_icons_y = -500 }
+		add_to_array = { BJT_leadership_text_x = 160 }
+		add_to_array = { BJT_leadership_text_y = -435 }	
+		
+        add_to_array = { BJT_house_leader_control = 2 }
+		add_to_array = { BJT_leadership_icons_x = 225 }
+		add_to_array = { BJT_leadership_icons_y = -500 }
+		add_to_array = { BJT_leadership_text_x = 245 }
+		add_to_array = { BJT_leadership_text_y = -435 }	
+		
+        add_to_array = { BJT_house_leader_control = 3 }
+		add_to_array = { BJT_leadership_icons_x = 315 }
+		add_to_array = { BJT_leadership_icons_y = -500 }
+		add_to_array = { BJT_leadership_text_x = 335 }
+		add_to_array = { BJT_leadership_text_y = -435 }	
+		
+        add_to_array = { BJT_house_leader_control = 4 }
+		add_to_array = { BJT_leadership_icons_x = 140 }
+		add_to_array = { BJT_leadership_icons_y = -415 }
+		add_to_array = { BJT_leadership_text_x = 160 }
+		add_to_array = { BJT_leadership_text_y = -350 }	
+		
+		if = {
+		  limit = {
+		     has_country_flag = PT_win_2023 
+		  }
+          add_to_array = { BJT_house_leader_control = 5 }
+		  add_to_array = { BJT_leadership_icons_x = 225 }
+		  add_to_array = { BJT_leadership_icons_y = -415 }
+		  add_to_array = { BJT_leadership_text_x = 245 }
+		  add_to_array = { BJT_leadership_text_y = -350 }	
+		}
+		
+        add_to_array = { BJT_house_leader_control = 6 }
+		add_to_array = { BJT_leadership_icons_x = 315 }
+		add_to_array = { BJT_leadership_icons_y = -415 }
+		add_to_array = { BJT_leadership_text_x = 335 }
+		add_to_array = { BJT_leadership_text_y = -350 }
+}
+
+BJT_add_to_total = {
+        set_temp_variable = { BJT_s_control_area_v = control_target_temp }
+		add_to_variable = { BJT_s_control_area_v:control_count = 1 }
+		BJT_calculate_clamp_value = yes
+}
+
+BJT_calculate_clamp_value = {
+    for_each_loop = {
+		array = BJT_senate_area_control
+	    var:v = {
+			      if = {
+				    limit = {
+					    OR = {
+						  check_variable = { BJT_s_control_area_v = 2 }
+						  check_variable = { BJT_s_control_area_v = 4 }
+						  check_variable = { BJT_s_control_area_v = 5 }
+					    }
+					}
+					clamp_variable = {
+					    var = BJT_s_control_area_v:control_count
+						min = 0
+						max = 7
+					}
+				  }
+			      if = {
+				    limit = {
+					    OR = {
+						  check_variable = { BJT_s_control_area_v = 1 }
+						  check_variable = { BJT_s_control_area_v = 3 }
+					    }
+					}
+					clamp_variable = {
+					    var = BJT_s_control_area_v:control_count
+						min = 0
+						max = 9
+					}
+				  }
+			      if = {
+				    limit = {
+						  check_variable = { BJT_s_control_area_v = 6 }
+					}
+					clamp_variable = {
+					    var = BJT_s_control_area_v:control_count
+						min = 0
+						max = 3
+					}
+				  }
+	    }
+	}
 }

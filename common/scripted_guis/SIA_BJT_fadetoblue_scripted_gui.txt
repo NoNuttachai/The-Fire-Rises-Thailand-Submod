@@ -12,19 +12,84 @@ scripted_gui = {
 			original_tag = SIA
 		}
 		triggers = {
-		    Newin_Advisor_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
-		    Anutin_Advisor_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
-		    monkolit_circle_visible = { check_variable = { SIA_fadetoblue_tab = 2 } }
-		    nantana_circle_visible = { check_variable = { SIA_fadetoblue_tab = 2 } }
-			newin_title_gui_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
-			anutin_title_gui_visible = { check_variable = { SIA_fadetoblue_tab = 1 } }
+		    #------------------ House --------------------
+		    Newin_Advisor_visible = { SIA_BJT_house_tab = yes }
+		    Anutin_Advisor_visible = { SIA_BJT_house_tab = yes }
+			newin_title_gui_visible = { SIA_BJT_house_tab = yes }
+			anutin_title_gui_visible = { SIA_BJT_house_tab = yes }
+			BJT_leadership_icons_visible = { SIA_BJT_house_tab = yes }
+			BJT_leadership_text_visible = { SIA_BJT_house_tab = yes }
 			
+			#------------------ Senate --------------------
+		    monkolit_circle_visible = { SIA_BJT_senate_tab = yes }
+		    nantana_circle_visible = { SIA_BJT_senate_tab = yes }
+			BJT_institution_icon_visible = { SIA_BJT_senate_tab = yes }
+			BJT_institution_text_visible = { SIA_BJT_senate_tab = yes }
 		}
 		effects = {
+		    BJT_focus_left_click = {
+			      if = {
+				    limit = {
+					   check_variable = { SIA_fadetoblue_tab = 2 }
+					}
+					set_variable = { SIA_fadetoblue_tab = 1 }
+				  }
+				  else = {
+				    set_variable = { SIA_fadetoblue_tab = 2 }
+				  }
+			}
+		    BJT_focus_right_click = {
+			      if = {
+				    limit = {
+					   check_variable = { SIA_fadetoblue_tab = 2 }
+					}
+					set_variable = { SIA_fadetoblue_tab = 1 }
+				  }
+				  else = {
+				    set_variable = { SIA_fadetoblue_tab = 2 }
+				  }
+			}
+		}
+		dynamic_lists = {
+		    #------------------ House --------------------
+			BJT_house_leaders = {
+			    array = BJT_house_leader_control
+				entry_container = leadership_view
+				value = BJT_house_leader_view_v
+				index = BJT_house_leader_view_i
+			}
+			#------------------ Senate --------------------
+		    BJT_institutions = {
+			    array = BJT_senate_area_control 
+				entry_container = institution_window
+				value = BJT_s_control_area_v
+				index = BJT_s_control_area_i
+			}
 		}
 		properties = {
+		    #------------------ House --------------------
 			Anutin_Advisor = {
 				image = "[Anutin_scriptedloc]"
+			}
+			BJT_leadership_icons = {
+			    frame = BJT_house_leader_view_v:current_leader
+				image = "GFX_SIA_BJT_advisor_[?BJT_house_leader_view_v]"
+				x = BJT_leadership_icons_x^BJT_house_leader_view_i
+				y = BJT_leadership_icons_y^BJT_house_leader_view_i
+			}
+			BJT_leadership_text = {
+				x = BJT_leadership_text_x^BJT_house_leader_view_i
+				y = BJT_leadership_text_y^BJT_house_leader_view_i
+			}
+			#------------------ Senate --------------------
+			BJT_institution_icon = { 
+				image = "GFX_SIA_BJT_senate_transparent_[?BJT_s_control_area_v]"
+				x = BJT_institution_icon_x^BJT_s_control_area_i
+				y = BJT_institution_icon_y^BJT_s_control_area_i
+			}
+			BJT_institution_text = {
+				x = BJT_institution_text_x^BJT_s_control_area_i
+				y = BJT_institution_text_y^BJT_s_control_area_i
 			}
 		}
 	}
