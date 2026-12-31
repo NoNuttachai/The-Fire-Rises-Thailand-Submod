@@ -248,3 +248,18 @@
 			localization_key = BJT_leadership_tt_6B
 		}
 	}
+	defined_text = {
+	    name = get_focus_text
+		text = {
+		    trigger = {
+			   SIA_BJT_house_tab = yes
+			}
+			localization_key = focus_house
+		}
+		text = {
+		    trigger = {
+			   SIA_BJT_senate_tab = yes
+			}
+			localization_key = focus_senate
+		}
+	}

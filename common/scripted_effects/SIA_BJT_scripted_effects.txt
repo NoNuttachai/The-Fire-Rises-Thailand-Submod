@@ -32,7 +32,7 @@ set_up_fadetoblue = {
 			   set_variable = { SIA_fadetoblue_drift_defence_factor_var = -0.25 }
 			   set_variable = { SIA_fadetoblue_stability_weekly_factor_var = -0.01 }
 			   setup_institution_control = yes
-			   BJT_house_thing = yes
+			   setup_house_leader_control = yes
 			   set_country_flag = sihasak_enabled
 			   set_country_flag = phiphat_enabled 
 			}
@@ -85,7 +85,7 @@ setup_institution_control = {
 		#House
 }
 
-BJT_house_thing = {
+setup_house_leader_control = {
         clear_array = BJT_house_leader_control
         clear_array = BJT_leadership_icons_x
         clear_array = BJT_leadership_icons_y
@@ -94,27 +94,27 @@ BJT_house_thing = {
 
         add_to_array = { BJT_house_leader_control = 1 }
 		add_to_array = { BJT_leadership_icons_x = 140 }
-		add_to_array = { BJT_leadership_icons_y = -500 }
+		add_to_array = { BJT_leadership_icons_y = -490 }
 		add_to_array = { BJT_leadership_text_x = 160 }
-		add_to_array = { BJT_leadership_text_y = -435 }	
+		add_to_array = { BJT_leadership_text_y = -425 }	
 		
         add_to_array = { BJT_house_leader_control = 2 }
 		add_to_array = { BJT_leadership_icons_x = 225 }
-		add_to_array = { BJT_leadership_icons_y = -500 }
+		add_to_array = { BJT_leadership_icons_y = -490 }
 		add_to_array = { BJT_leadership_text_x = 245 }
-		add_to_array = { BJT_leadership_text_y = -435 }	
+		add_to_array = { BJT_leadership_text_y = -425 }	
 		
         add_to_array = { BJT_house_leader_control = 3 }
 		add_to_array = { BJT_leadership_icons_x = 315 }
-		add_to_array = { BJT_leadership_icons_y = -500 }
+		add_to_array = { BJT_leadership_icons_y = -490 }
 		add_to_array = { BJT_leadership_text_x = 335 }
-		add_to_array = { BJT_leadership_text_y = -435 }	
+		add_to_array = { BJT_leadership_text_y = -425 }	
 		
         add_to_array = { BJT_house_leader_control = 4 }
 		add_to_array = { BJT_leadership_icons_x = 140 }
-		add_to_array = { BJT_leadership_icons_y = -415 }
+		add_to_array = { BJT_leadership_icons_y = -405 }
 		add_to_array = { BJT_leadership_text_x = 160 }
-		add_to_array = { BJT_leadership_text_y = -350 }	
+		add_to_array = { BJT_leadership_text_y = -340 }	
 		
 		if = {
 		  limit = {
@@ -122,16 +122,16 @@ BJT_house_thing = {
 		  }
           add_to_array = { BJT_house_leader_control = 5 }
 		  add_to_array = { BJT_leadership_icons_x = 225 }
-		  add_to_array = { BJT_leadership_icons_y = -415 }
+		  add_to_array = { BJT_leadership_icons_y = -405 }
 		  add_to_array = { BJT_leadership_text_x = 245 }
-		  add_to_array = { BJT_leadership_text_y = -350 }	
+		  add_to_array = { BJT_leadership_text_y = -340 }	
 		}
 		
         add_to_array = { BJT_house_leader_control = 6 }
 		add_to_array = { BJT_leadership_icons_x = 315 }
-		add_to_array = { BJT_leadership_icons_y = -415 }
+		add_to_array = { BJT_leadership_icons_y = -405 }
 		add_to_array = { BJT_leadership_text_x = 335 }
-		add_to_array = { BJT_leadership_text_y = -350 }
+		add_to_array = { BJT_leadership_text_y = -340 }
 }
 
 BJT_add_to_total = {

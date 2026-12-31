@@ -19,6 +19,7 @@ scripted_gui = {
 			anutin_title_gui_visible = { SIA_BJT_house_tab = yes }
 			BJT_leadership_icons_visible = { SIA_BJT_house_tab = yes }
 			BJT_leadership_text_visible = { SIA_BJT_house_tab = yes }
+			house_leader_text_visible = { SIA_BJT_house_tab = yes }
 			
 			#------------------ Senate --------------------
 		    monkolit_circle_visible = { SIA_BJT_senate_tab = yes }

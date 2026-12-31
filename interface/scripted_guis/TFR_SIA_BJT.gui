@@ -3,6 +3,15 @@ guiTypes = {
 		name = "SIA_Fade_to_Blue_mechanics_container"
 		clipping = no
 		#House part
+        instantTextboxType = {
+			name = "BJT_focus_check"
+			position = { x = 170 y = -550 }
+			maxWidth = 167
+			maxHeight = 43
+			format = center
+			font = "VCR02_18"
+			text = "focus_text"
+		}
 		buttonType = {
 			name = "BJT_focus_left" 
 			position = { x = 55 y = -550 }
@@ -43,6 +52,15 @@ guiTypes = {
 			format = center
 			font = "VCR02_10"
 			text = "Anutin_name"
+		}
+        instantTextboxType = {
+			name = "house_leader_text"
+			position = { x = 170 y = -515 }
+			maxWidth = 167
+			maxHeight = 43
+			format = center
+			font = "VCR02_14"
+			text = "baan_yaai_text"
 		}
 		gridboxType = {
 		    name = "BJT_house_leaders"
