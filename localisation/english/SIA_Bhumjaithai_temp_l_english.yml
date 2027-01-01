@@ -154,6 +154,8 @@
  focus_house: "The House"
  baan_yaai_text: "Baan Yaai"
  
+ Anutin_advisor_tt: "[fadetobluescriptloc_Anutin]"
+ 
  BJT_icon_tt: "[GetInstitutionName]"
  BJT_institution_1: "Constitutional Court\n\n\n\n\n£GFX_SIA_BJT_senate_1\n\n\n\n\n\ntest"
  BJT_institution_2: "National Human Rights Commission\n\n\n\n\n£GFX_SIA_BJT_senate_2\n\n\n\n\n\ntest"

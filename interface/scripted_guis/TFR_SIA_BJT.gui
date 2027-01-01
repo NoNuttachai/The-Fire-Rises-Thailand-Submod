@@ -29,6 +29,7 @@ guiTypes = {
 			position = { x = 375 y = -500 }
 			spriteType = "GFX_SIA_BJT_Newin_texticon"
 			scale = 0.7
+			pdx_tooltip = SIA_fadetoblue_characters_newin
 		}
         instantTextboxType = {
 			name = "newin_title_gui"
@@ -43,6 +44,7 @@ guiTypes = {
 			name = "Anutin_Advisor"
 			position = { x = 15 y = -500 }
 			scale = 0.7
+			pdx_tooltip = Anutin_advisor_tt
 		}
         instantTextboxType = {
 			name = "anutin_title_gui"

@@ -184,3 +184,98 @@ BJT_calculate_clamp_value = {
 	    }
 	}
 }
+
+calculate_senate_institution_dynamic_modifier = {
+    clear_variable = SIA_fadetoblue_political_power_factor_var
+	
+	#Senator
+    set_temp_variable = { senate_multp_temp = SIA_BJT_senator }
+	divide_temp_variable = { senate_multp_temp = 10 }
+	round_temp_variable = senate_multp_temp
+	divide_temp_variable = { senate_multp_temp = 100 }
+	add_to_variable = { SIA_fadetoblue_political_power_factor_var = senate_multp_temp }
+	
+	#Institution
+	for_each_loop = {
+	    array = BJT_senate_area_control
+		var:v = {
+		    if = {
+			  limit = {
+			     OR = { # X / 7
+					check_variable = { BJT_s_control_area_v = 2 }
+					check_variable = { BJT_s_control_area_v = 4 }
+					check_variable = { BJT_s_control_area_v = 5 }
+				 }
+			  }
+			  if = {
+			    limit = { #>5 get full credits
+				  check_variable = { control_count > 4 }
+				}
+				add_to_variable = { SIA_fadetoblue_political_power_factor_var = 0.05 }
+			  }
+			  if = {
+			    limit = { #3-4 get partial credits
+				  check_variable = { control_count < 5 }
+				  check_variable = { control_count > 2 }
+				}
+				add_to_variable = { SIA_fadetoblue_political_power_factor_var = 0.025 }
+			  }
+			}
+			if = {
+			    limit = { # X / 9
+				  OR = {
+				    check_variable = { BJT_s_control_area_v = 1 }
+				    check_variable = { BJT_s_control_area_v = 3 }
+				  }
+			    }
+				if = {
+				   limit = { #7 get full credits
+				      check_variable = { control_count > 6 }
+				   }
+				   add_to_variable = { SIA_fadetoblue_political_power_factor_var = 0.05 }
+				}
+				if = {
+				   limit = { #4-6 get partial credits
+				      check_variable = { control_count < 7 }
+					  check_variable = { control_count > 3 }
+				   }
+				   add_to_variable = { SIA_fadetoblue_political_power_factor_var = 0.025 }
+				}
+			}
+			if = {
+			    limit = { # X / 3
+				    check_variable = { BJT_s_control_area_v = 6 }
+			    }
+				if = {
+				   limit = { #3 get full credits
+				      check_variable = { control_count = 3 }
+				   }
+				   add_to_variable = { SIA_fadetoblue_political_power_factor_var = 0.05 }
+				}
+				if = {
+				   limit = { #2 get partial credit
+				      check_variable = { control_count = 2 }
+				   }
+				   add_to_variable = { SIA_fadetoblue_political_power_factor_var = 0.025 }
+				}
+			}
+		}
+	}
+}
+
+#50% political power factors
+#30% institution, maybe majority in each position will net you 5% polpower for each institution at majority, this might incentivize player to increase ombudsman first so who know really?
+#20% senate, 200 senators so 1% for 10 senators
+
+#Basic Guide to BJT dynamic modifiers
+#SIA_fadetoblue_political_power_factor_var - This come from the amount of senators and independent institution that you control 
+
+#SIA_fadetoblue_resistance_political_power_factor_var - this one come from the amount of resistance to the blue regime there is, being a counter-balance to the senate's polpower boosts
+#SIA_fadetoblue_opposition_pp_drift_var
+#SIA_fadetoblue_opposition_pt_drift_var - these 3 correspond to the resistance as well, but need to do calculation on how appropriate each % actually are
+#SIA_fadetoblue_opposition_dp_drift_var
+
+#SIA_fadetoblue_drift_defence_factor_var - these two correspond to media's interests in the BJT's projects, these are more-so miscellanous debuffs, the harsher debuff from this is boosting the increase of resistance and the above percentiles
+#SIA_fadetoblue_stability_weekly_factor_var
+
+#-Logi

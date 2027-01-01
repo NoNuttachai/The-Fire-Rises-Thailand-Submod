@@ -9,10 +9,7 @@ SIA_fade_to_blue_dynamic_modifier = {
 			is_puppet = yes
 		}
 	}
-	#conservative_drift = SIA_fadetoblue_conservative_drift_var
-	#authoritarian_democrat_drift = SIA_fadetoblue_paternalist_drift_var
 	party_popularity_stability_factor = SIA_fadetoblue_popularity_stability_var
-	#stability_factor = SIA_fadetoblue_stability_factor_var
 	academic_development_monthly = SIA_fadetoblue_academic_development_monthly_var
 	society_development_monthly = SIA_fadetoblue_society_development_monthly_var
 	income_growth_factor = SIA_fadetoblue_income_growth_factor_var
