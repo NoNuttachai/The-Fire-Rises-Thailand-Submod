@@ -263,6 +263,86 @@ calculate_senate_institution_dynamic_modifier = {
 	}
 }
 
+add_to_resistance = {
+    add_to_variable = { BJT_resistance_meter = add_resistance_temp }
+	clamp_variable = {
+	     var = BJT_resistance_meter
+		 min = 0
+		 max = 100
+	}
+	calculate_resistance_damage = yes
+}
+
+calculate_resistance_damage = {
+    clear_variable = SIA_fadetoblue_resistance_political_power_factor_var
+	clear_variable = SIA_fadetoblue_opposition_pp_drift_var
+	clear_variable = SIA_fadetoblue_opposition_pt_drift_var
+	clear_variable = SIA_fadetoblue_opposition_dp_drift_var
+	
+    custom_effect_tooltip = Resistance_add_tt
+	
+    #Calculate resistance polpower 
+    set_temp_variable = { resistance_temp = BJT_resistance_meter }
+    multiply_temp_variable = { resistance_temp = 0.25 }
+	multiply_temp_variable = { resistance_temp = -1 }
+	set_variable = { SIA_fadetoblue_resistance_political_power_factor_var = resistance_temp }
+	
+	#Calculate Opposition's ideology growth
+	set_temp_variable = { opposition_growth_temp = BJT_resistance_meter }
+	multiply_temp_variable = { opposition_growth_temp = 0.0005 }
+	set_variable = { SIA_fadetoblue_opposition_pp_drift_var = resistance_temp }
+	
+	custom_effect_tooltip = Opp_growth_tt
+	
+	if = {
+	  limit = {
+	     AND = {
+		   has_country_flag = BJT_democrat_joined
+		   has_country_flag = BJT_pt_joined
+		 }
+	  }
+	  custom_effect_tooltip = Everyone_resistance_growth_bonus
+	  add_to_variable = { SIA_fadetoblue_opposition_pp_drift_var = 0.01 }
+	  add_to_variable = { SIA_fadetoblue_opposition_pt_drift_var = 0.01 }
+	  add_to_variable = { SIA_fadetoblue_opposition_dp_drift_var = 0.01 }
+	}
+	else = {
+	   if = {
+	     limit = {
+		   has_country_flag = BJT_democrat_joined
+		 }
+		 set_variable = { SIA_fadetoblue_opposition_dp_drift_var = resistance_temp }
+	   }
+	   if = {
+	     limit = {
+		   has_country_flag = BJT_pt_joined
+		 }
+		 set_variable = { SIA_fadetoblue_opposition_pt_drift_var = resistance_temp }
+	   }
+	}
+	#Failsafe
+	clamp_variable = {
+	    var = SIA_fadetoblue_resistance_political_power_factor_var
+		min = -0.25
+		max = 0
+	}
+	clamp_variable = {
+	    var = SIA_fadetoblue_opposition_pp_drift_var
+		min = -0.05
+		max = 0
+	}
+	clamp_variable = {
+	    var = SIA_fadetoblue_opposition_pt_drift_var
+		min = -0.05
+		max = 0
+	}
+	clamp_variable = {
+	    var = SIA_fadetoblue_opposition_dp_drift_var
+		min = -0.05
+		max = 0
+	}
+}
+
 #50% political power factors
 #30% institution, maybe majority in each position will net you 5% polpower for each institution at majority, this might incentivize player to increase ombudsman first so who know really?
 #20% senate, 200 senators so 1% for 10 senators

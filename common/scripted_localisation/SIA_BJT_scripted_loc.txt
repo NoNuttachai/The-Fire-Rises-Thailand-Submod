@@ -105,7 +105,7 @@
 		text = { 
 			trigger = {
 			   has_country_flag = BJT_democrat_joined
-			   has_country_flag = UTN_pt_joined
+			   has_country_flag = BJT_pt_joined
 			}
 			localization_key = "SIA_fadetoblue_resistance_all_logo"
 		}
@@ -117,7 +117,7 @@
 		}
 		text = { 
 			trigger = {
-			   has_country_flag = UTN_pt_joined
+			   has_country_flag = BJT_pt_joined
 			}
 			localization_key = "SIA_fadetoblue_resistance_pt_logo"
 		}
@@ -132,7 +132,7 @@
 		text = { 
 			trigger = {
 			   has_country_flag = BJT_democrat_joined
-			   has_country_flag = UTN_pt_joined
+			   has_country_flag = BJT_pt_joined
 			}
 			localization_key = "SIA_fadetoblue_resistance_with_everyone"
 		}
@@ -144,7 +144,7 @@
 		}
 		text = { 
 			trigger = {
-			   has_country_flag = UTN_pt_joined
+			   has_country_flag = BJT_pt_joined
 			}
 			localization_key = "SIA_fadetoblue_resistance_withpt"
 		}
